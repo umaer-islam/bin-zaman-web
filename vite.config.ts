@@ -9,8 +9,8 @@ export default defineConfig({
     rollupOptions: {
       output: {
         manualChunks: {
-          vendor: ["react", "react-dom", "react-router-dom", "react-helmet-async"],
-          motion: ["framer-motion", "gsap", "lenis"],
+          vendor: ["react", "react-dom"],
+          motion: ["framer-motion"],
         },
       },
     },
