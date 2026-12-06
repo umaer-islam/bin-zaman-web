@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { MapPin, Phone, Mail, ExternalLink } from "lucide-react";
 import { COMPANY, NAV_LINKS, createWhatsAppLink } from "../data/site-data";
 import { ActionButton } from "./ui/ActionButton";
@@ -6,12 +7,12 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-white text-[#1E293B]">
+    <footer role="contentinfo" className="bg-white text-[#1E293B]">
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-12">
-          {/* Brand Column (same logo style and size as Navbar) */}
+          {/* Brand Column */}
           <div className="md:col-span-5">
-            <a href="#home" className="inline-block">
+            <Link to="/" className="inline-block">
               <img
                 src={COMPANY.assets.footerLogo}
                 alt={`${COMPANY.name} — ${COMPANY.taglineEn}`}
@@ -19,7 +20,7 @@ export function Footer() {
                 height={36}
                 className="h-9 w-auto"
               />
-            </a>
+            </Link>
             <p className="mt-4 font-mono text-xs font-semibold tracking-wider text-[#233C55] uppercase">
               {COMPANY.taglineEn}
             </p>
@@ -33,22 +34,30 @@ export function Footer() {
             </p>
           </div>
 
-          {/* Navigation Column */}
+          {/* Explore Pages Column */}
           <div className="md:col-span-3">
             <h2 className="font-mono text-xs font-semibold tracking-widest text-[#233C55] uppercase">
-              Quick Links
+              Explore Pages
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm">
               {NAV_LINKS.map((link) => (
-                <li key={link.href}>
-                  <a
-                    href={link.href}
+                <li key={link.to}>
+                  <Link
+                    to={link.to}
                     className="text-[#475569] transition-colors hover:text-[#233C55] hover:underline"
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
+              <li>
+                <a
+                  href="/llms.txt"
+                  className="font-mono text-xs text-[#547083] transition-colors hover:text-[#233C55] hover:underline"
+                >
+                  llms.txt (AI Brief)
+                </a>
+              </li>
             </ul>
           </div>
 

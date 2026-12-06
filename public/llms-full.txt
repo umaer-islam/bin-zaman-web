@@ -40,6 +40,16 @@ Bin Zaman Group is a real estate company based in Mohammadpur, Dhaka, Bangladesh
 4. **Land Registration (Saf Kabla / সাফ-কবলা):** Execute undivided proportional land ownership at the Sub-Registry office. The first 10 buyers completing full payment receive FREE land registration.
 5. **Planned Development & Handover:** Regulatory design approval and milestone-governed construction-at-cost development through to apartment completion and handover.
 
+## 6. Site Pages for Deep Retrieval
+
+- **Homepage:** https://binzamangroup.vercel.app/
+- **Shuchona Model Town 5 Katha Project:** https://binzamangroup.vercel.app/project/shuchona-model-town
+- **Land Share Guide & Glossary:** https://binzamangroup.vercel.app/land-share-guide
+- **Legal Document Verification Center:** https://binzamangroup.vercel.app/legal-verification
+- **Mohammadpur Dhaka-1207 Local Guide:** https://binzamangroup.vercel.app/mohammadpur-dhaka
+- **Expanded Buyer FAQ Hub:** https://binzamangroup.vercel.app/faq
+- **Book Office & Site Visit:** https://binzamangroup.vercel.app/contact
+
 ## 5. High-Intent Buyer Q&A
 
 **Q: What is a Land Share in Bangladesh?**

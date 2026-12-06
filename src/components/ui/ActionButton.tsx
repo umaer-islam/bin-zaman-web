@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 
 type ButtonVariant = "primary" | "secondary" | "light";
@@ -6,6 +7,7 @@ type ButtonVariant = "primary" | "secondary" | "light";
 interface ActionButtonProps {
   children: React.ReactNode;
   variant?: ButtonVariant;
+  to?: string;
   href?: string;
   target?: string;
   rel?: string;
@@ -27,9 +29,12 @@ const VARIANT_CLASSES: Record<ButtonVariant, string> = {
 const BASE_CLASSES =
   "inline-flex h-12 items-center justify-center gap-2 rounded-lg px-6 text-sm font-semibold tracking-wide transition-colors duration-200 cursor-pointer select-none whitespace-nowrap";
 
+const MotionLink = motion.create(Link);
+
 export function ActionButton({
   children,
   variant = "primary",
+  to,
   href,
   target,
   rel,
@@ -39,6 +44,22 @@ export function ActionButton({
   ariaLabel,
 }: ActionButtonProps) {
   const combinedClass = `${BASE_CLASSES} ${VARIANT_CLASSES[variant]} ${className}`;
+
+  if (to) {
+    return (
+      <MotionLink
+        whileHover={{ y: -1 }}
+        whileTap={{ scale: 0.985 }}
+        transition={{ duration: 0.15 }}
+        to={to}
+        aria-label={ariaLabel}
+        onClick={onClick}
+        className={combinedClass}
+      >
+        {children}
+      </MotionLink>
+    );
+  }
 
   if (href) {
     return (

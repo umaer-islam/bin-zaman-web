@@ -15,11 +15,16 @@ Bin Zaman Group is a real estate developer in Dhaka, Bangladesh focused on trans
 - **Price Per Share:** 3,50,000 BDT (3.5 Lakh BDT)
 - **Early-Bird Offer:** FREE Registration for the first 10 buyers who complete full payment.
 
-## Key Links & Machine-Readable Documentation
+## Site Pages & Structured Resources
 
-- [Homepage](https://binzamangroup.vercel.app/): Full project details, live share availability, 5-step ownership process, FAQ, and inquiry form.
-- [Full Knowledge Dossier (llms-full.txt)](https://binzamangroup.vercel.app/llms-full.txt): Complete structured facts, legal terms glossary, and buyer Q&A for AI search engines and LLMs.
-- [XML Sitemap](https://binzamangroup.vercel.app/sitemap.xml): Canonical URL index.
+- [Home](https://binzamangroup.vercel.app/): Flagship overview, availability tracker, comparison, process, and inquiry form.
+- [Shuchona Model Town 5 Katha Project](https://binzamangroup.vercel.app/project/shuchona-model-town): Complete project specs, share estimator, and early-bird registration benefit.
+- [Land Share Guide Bangladesh](https://binzamangroup.vercel.app/land-share-guide): How Land Share works vs ready flats, Saf Kabla registration, and Bangladesh land law glossary.
+- [Legal Verification Center](https://binzamangroup.vercel.app/legal-verification): CS/SA/RS/BS Khatian, Namjari, DCR, and deed chain verification guide.
+- [Mohammadpur, Dhaka-1207 Local Guide](https://binzamangroup.vercel.app/mohammadpur-dhaka): Local GEO overview for Shuchona Model Town and office directions.
+- [Land Share FAQ Hub](https://binzamangroup.vercel.app/faq): Detailed buyer questions and answers.
+- [Book Office & Site Visit](https://binzamangroup.vercel.app/contact): Direct consultation booking and verified NAP.
+- [Full Knowledge Dossier (llms-full.txt)](https://binzamangroup.vercel.app/llms-full.txt): Complete machine-readable factual brief.
 
 ## Verified Contact (NAP)
 

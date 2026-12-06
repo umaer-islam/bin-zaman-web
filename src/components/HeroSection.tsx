@@ -3,9 +3,12 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { motion } from "framer-motion";
 import { ArrowRight, MessageCircle, MapPin, ShieldCheck } from "lucide-react";
-import { COMPANY, FLAGSHIP_PROJECT, createWhatsAppLink } from "../data/site-data";
+import { COMPANY, FLAGSHIP_PROJECT, MARQUEE_ITEMS, createWhatsAppLink } from "../data/site-data";
 import { SplitText } from "./reactbits/SplitText";
 import { BlurText } from "./reactbits/BlurText";
+import { ShinyText } from "./reactbits/ShinyText";
+import { Magnet } from "./reactbits/Magnet";
+import { KineticMarquee } from "./motionbrew/KineticMarquee";
 import { ActionButton } from "./ui/ActionButton";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -104,10 +107,12 @@ export function HeroSection() {
               transition={{ duration: 0.45, delay: 0.4 }}
               className="mt-9 flex flex-col gap-3.5 sm:flex-row sm:items-center"
             >
-              <ActionButton variant="primary" href="#current-project">
-                <span>View Share Details</span>
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </ActionButton>
+              <Magnet strength={0.14}>
+                <ActionButton variant="primary" to="/project/shuchona-model-town">
+                  <span>View Share Details</span>
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </ActionButton>
+              </Magnet>
 
               <ActionButton
                 variant="secondary"
@@ -178,14 +183,17 @@ export function HeroSection() {
                 <span className="font-medium text-[#475569]">
                   Early-Bird Full Payment Benefit
                 </span>
-                <span className="font-mono font-bold text-[#233C55]">
-                  FREE REGISTRATION
-                </span>
+                <ShinyText
+                  text="FREE REGISTRATION"
+                  className="font-mono text-xs tracking-wide"
+                />
               </div>
             </div>
           </motion.div>
         </div>
       </div>
+
+      <KineticMarquee items={MARQUEE_ITEMS} />
     </section>
   );
 }
