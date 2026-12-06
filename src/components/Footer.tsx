@@ -1,139 +1,130 @@
-import { Link } from "react-router-dom";
-import { MapPin, Phone, Mail, ExternalLink } from "lucide-react";
-import { COMPANY, NAV_LINKS, createWhatsAppLink } from "../data/site-data";
-import { ActionButton } from "./ui/ActionButton";
+import { NAV_LINKS, SITE_INFO } from "../data/site-data";
 
 export function Footer() {
-  const year = new Date().getFullYear();
-
   return (
-    <footer role="contentinfo" className="bg-white text-[#1E293B]">
-      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="grid gap-10 md:grid-cols-12">
-          {/* Brand Column */}
-          <div className="md:col-span-5">
-            <Link to="/" className="inline-block">
-              <img
-                src={COMPANY.assets.footerLogo}
-                alt={`${COMPANY.name} — ${COMPANY.taglineEn}`}
-                width={246}
-                height={36}
-                className="h-9 w-auto"
-              />
-            </Link>
-            <p className="mt-4 font-mono text-xs font-semibold tracking-wider text-[#233C55] uppercase">
-              {COMPANY.taglineEn}
-            </p>
-            <p className="font-bangla mt-1 text-sm font-medium text-[#547083]">
-              {COMPANY.taglineBn}
-            </p>
-            <p className="mt-4 max-w-md text-sm leading-[1.7] text-[#475569]">
-              Modern residential Land Share development in Dhaka grounded in
-              open document verification, direct Saf Kabla (সাফ-কবলা) land
-              registration, and transparent construction-at-cost governance.
-            </p>
-          </div>
-
-          {/* Explore Pages Column */}
-          <div className="md:col-span-3">
-            <h2 className="font-mono text-xs font-semibold tracking-widest text-[#233C55] uppercase">
-              Explore Pages
-            </h2>
-            <ul className="mt-4 space-y-2.5 text-sm">
-              {NAV_LINKS.map((link) => (
-                <li key={link.to}>
-                  <Link
-                    to={link.to}
-                    className="text-[#475569] transition-colors hover:text-[#233C55] hover:underline"
-                  >
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-              <li>
-                <a
-                  href="/llms.txt"
-                  className="font-mono text-xs text-[#547083] transition-colors hover:text-[#233C55] hover:underline"
-                >
-                  llms.txt (AI Brief)
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          {/* Corporate Office NAP Column */}
-          <div className="md:col-span-4">
-            <h2 className="font-mono text-xs font-semibold tracking-widest text-[#233C55] uppercase">
-              Corporate Office
-            </h2>
-            <ul className="mt-4 space-y-3 text-sm text-[#475569]">
-              <li className="flex items-start gap-2.5">
-                <MapPin
-                  className="mt-0.5 h-4 w-4 shrink-0 text-[#233C55]"
-                  aria-hidden="true"
-                />
-                <span>{COMPANY.address}</span>
-              </li>
-              <li className="flex items-center gap-2.5">
-                <Phone
-                  className="h-4 w-4 shrink-0 text-[#233C55]"
-                  aria-hidden="true"
-                />
-                <a
-                  href={COMPANY.phoneHref}
-                  className="font-semibold text-[#233C55] hover:underline"
-                >
-                  {COMPANY.phoneDisplay}
-                </a>
-              </li>
-              <li className="flex items-center gap-2.5">
-                <Mail
-                  className="h-4 w-4 shrink-0 text-[#233C55]"
-                  aria-hidden="true"
-                />
-                <a
-                  href={COMPANY.emailHref}
-                  className="text-[#233C55] hover:underline"
-                >
-                  {COMPANY.email}
-                </a>
-              </li>
-            </ul>
-
-            <div className="mt-6 flex flex-wrap gap-3">
-              <ActionButton
-                variant="secondary"
-                href={createWhatsAppLink()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="h-10 px-4 text-xs"
-              >
-                <span>WhatsApp</span>
-                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-              </ActionButton>
-              <ActionButton
-                variant="secondary"
-                href={COMPANY.facebookUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="h-10 px-4 text-xs"
-              >
-                <span>Facebook</span>
-                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-              </ActionButton>
+    <footer
+      className="footer closing footer--dark ground-inverse"
+      id="contact"
+      aria-labelledby="close-h"
+    >
+      <div className="wrap">
+        <div className="closing__cta close--photo">
+          <div className="section-head--split">
+            <div>
+              <h2 id="close-h">Inspect the plot in Mohammadpur</h2>
+              <p className="t-lead">
+                25 shares open at {SITE_INFO.sharePriceFormatted} with free
+                registration for the first 10 buyers on full payment.
+              </p>
             </div>
+            <a className="btn btn--primary" href="#visit">
+              {SITE_INFO.primaryCta}
+              <svg className="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
+                <path className="m-arrow__stem" d="M1 6h8" />
+                <path className="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" />
+              </svg>
+            </a>
+          </div>
+          <div className="close__media">
+            <img
+              src="/assets/img/photo-887.jpg"
+              srcSet="/assets/img/photo-887-500.jpg 500w, /assets/img/photo-887-960.jpg 960w, /assets/img/photo-887.jpg 1280w"
+              sizes="(max-width: 639px) 188vw, 100vw"
+              width={1280}
+              height={853}
+              alt="Clean multi-storey residential concrete facade with rhythmic balconies"
+              loading="lazy"
+              decoding="async"
+              data-source="library-057"
+              data-subject="building"
+            />
           </div>
         </div>
-      </div>
-
-      <div className="border-t border-[#E2E8F0] bg-[#233C55] text-white">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-[#E2E8F0] sm:flex-row sm:px-6 lg:px-8">
-          <p>
-            © {year} {COMPANY.name}. All rights reserved.
-          </p>
-          <p className="font-mono text-[11px] tracking-wider text-[#CBD5E1]">
-            {COMPANY.taglineEn}
-          </p>
+        <div className="closing__links">
+          <div className="grid">
+            <div className="span-4 stack-4">
+              <a className="footer__logo-plate" href="#top">
+                <img
+                  src="/brand/footer-logo.svg"
+                  alt={SITE_INFO.brandName}
+                  width={170}
+                  height={24}
+                />
+              </a>
+              <p className="footer__lede">
+                Registered residential land share ownership in Shuchona Model
+                Town, Dhaka.
+              </p>
+            </div>
+            <div className="span-2 footer__col">
+              <h3>Project</h3>
+              <ul>
+                {NAV_LINKS.slice(0, 2).map((link) => (
+                  <li key={link.href}>
+                    <a href={link.href}>{link.label}</a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="span-2 footer__col">
+              <h3>Process</h3>
+              <ul>
+                {NAV_LINKS.slice(2).map((link) => (
+                  <li key={link.href}>
+                    <a href={link.href}>{link.label}</a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="span-2 footer__col">
+              <h3>Office</h3>
+              <ul>
+                <li>House 10, Road 04</li>
+                <li>Mohammadpur, Dhaka-1207</li>
+              </ul>
+            </div>
+            <div className="span-2 footer__col">
+              <h3>Direct</h3>
+              <ul>
+                <li>
+                  <a href={SITE_INFO.phoneHref}>{SITE_INFO.phoneDisplay}</a>
+                </li>
+                <li>
+                  <a href={`mailto:${SITE_INFO.email}`}>{SITE_INFO.email}</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div className="footer__legal">
+            <div className="footer__legal-meta">
+              <span>&copy; 2026 {SITE_INFO.brandName}</span>
+              <span className="footer__policy">
+                <a href="/privacy.html">Privacy</a>
+                <a href="/terms.html">Terms</a>
+              </span>
+            </div>
+            <div className="socials">
+              <a
+                href={SITE_INFO.facebookUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Bin Zaman Group on Facebook"
+              >
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path d="M13.5 21v-8h2.6l.4-3h-3V8.2c0-.9.3-1.5 1.5-1.5h1.6V4a21 21 0 0 0-2.4-.1c-2.4 0-4 1.4-4 4.1V10H7.5v3h2.7v8h3.3Z" />
+                </svg>
+              </a>
+            </div>
+            <a className="credits" href="/credits.html">
+              Photographs via Unsplash and Wikimedia Commons
+            </a>
+          </div>
         </div>
       </div>
     </footer>

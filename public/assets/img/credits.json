@@ -1,0 +1,134 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-c823-960.jpg",
+   "files": [
+    "photo-c823-500.jpg",
+    "photo-c823-960.jpg"
+   ],
+   "id": "c823",
+   "alt": "Overlapping sheets of pale grey-green card scattered at angles, seen from above, with soft shadows along their edges",
+   "by": "Brandi Redd",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Scattered_white_paper_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-c877.jpg",
+   "files": [
+    "photo-c877-500.jpg",
+    "photo-c877-960.jpg",
+    "photo-c877.jpg"
+   ],
+   "id": "c877",
+   "alt": "Close-up of soft-focus stacked books showing page edges and covers with no readable spines",
+   "by": "Nenad Stojkovic",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Close-up_of_stacked_books._(51539890528).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-d183.jpg",
+   "files": [
+    "photo-d183-500.jpg",
+    "photo-d183-960.jpg",
+    "photo-d183.jpg"
+   ],
+   "id": "d183",
+   "alt": "Open blank notebook with a ribbon marker and a pencil lying across the pages on a dark wooden table",
+   "by": "Jan Kahánek",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tabel_day_1_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f165523075-500.jpg",
+   "files": [
+    "photo-f165523075-500.jpg"
+   ],
+   "id": "f165523075",
+   "alt": "Contemporary Three-Storey Residential Building with External Staircase – Urban Design in India",
+   "by": "ArchitectsHive",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Contemporary_Three-Storey_Residential_Building_with_External_Staircase_%E2%80%93_Urban_Design_in_India.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f148625861-960.jpg",
+   "files": [
+    "photo-f148625861-500.jpg",
+    "photo-f148625861-960.jpg"
+   ],
+   "id": "f148625861",
+   "alt": "Länsiranta apartment buildings in Tornio 20240521 001",
+   "by": "Mikko J. Putkonen (Methem)",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:L%C3%A4nsiranta_apartment_buildings_in_Tornio_20240521_001.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f203321350-960.jpg",
+   "files": [
+    "photo-f203321350-500.jpg",
+    "photo-f203321350-960.jpg"
+   ],
+   "id": "f203321350",
+   "alt": "Building under construction along KUET–Fulbarigate Road Khulna",
+   "by": "TanvirSdq",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Building_under_construction_along_KUET%E2%80%93Fulbarigate_Road_Khulna.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f13334076.jpg",
+   "files": [
+    "photo-f13334076-500.jpg",
+    "photo-f13334076-960.jpg",
+    "photo-f13334076.jpg"
+   ],
+   "id": "f13334076",
+   "alt": "One Farragut Square South - Washington, DC - concrete ribbing detail",
+   "by": "Tim1965",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:One_Farragut_Square_South_-_Washington,_DC_-_concrete_ribbing_detail.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f191807060-960.jpg",
+   "files": [
+    "photo-f191807060-500.jpg",
+    "photo-f191807060-960.jpg"
+   ],
+   "id": "f191807060",
+   "alt": "Cais de secil (55241052082)",
+   "by": "Michael Gaylard from Horsham, UK",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cais_de_secil_(55241052082).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-887.jpg",
+   "files": [
+    "photo-887-500.jpg",
+    "photo-887-960.jpg",
+    "photo-887.jpg"
+   ],
+   "id": "887",
+   "alt": "White apartment block facade with repeating balconies and windows",
+   "by": "Roman Kraft",
+   "licence": "Unsplash License",
+   "licenceUrl": "https://unsplash.com/license",
+   "page": "https://unsplash.com/photos/7sMHTVJ0OTA",
+   "source": "Unsplash"
+  }
+ ]
+}

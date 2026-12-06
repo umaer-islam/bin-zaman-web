@@ -1,30 +1,27 @@
 # Bin Zaman Group
 
-> "Where Groundwork Meets Greatness." | "শক্ত ভিত্তি থেকেই বড় অর্জনের শুরু"
-
-Bin Zaman Group is a real estate developer in Dhaka, Bangladesh focused on transparent residential Land Share ownership with open document verification and direct Saf Kabla (সাফ-কবলা) land registration.
+Bin Zaman Group offers registered residential land share ownership in Mohammadpur, Dhaka, Bangladesh with open document verification and direct Saf Kabla (সাফ-কবলা) land registration.
 
 ## Active Flagship Land Share Project
 
-- **Project Type:** Residential Land Share Project
+- **Project:** Shuchona Model Town Residential Land Share
 - **Location:** Shuchona Model Town, Mohammadpur, Dhaka-1207, Bangladesh
 - **Land Area:** 5 Katha
 - **Total Shares:** 30 Shares
-- **Shares Sold:** 5 Shares Already Sold
-- **Shares Remaining:** 25 Shares Remaining
+- **Shares Sold:** 5 Shares Sold
+- **Shares Remaining:** 25 Shares Open
 - **Price Per Share:** 3,50,000 BDT (3.5 Lakh BDT)
-- **Early-Bird Offer:** FREE Registration for the first 10 buyers who complete full payment.
+- **Early-Buyer Offer:** Free Sub-Registry registration for the first 10 buyers who complete full payment.
 
-## Site Pages & Structured Resources
+## Page Sections & Static Resources
 
-- [Home](https://binzamangroup.vercel.app/): Flagship overview, availability tracker, comparison, process, and inquiry form.
-- [Shuchona Model Town 5 Katha Project](https://binzamangroup.vercel.app/project/shuchona-model-town): Complete project specs, share estimator, and early-bird registration benefit.
-- [Land Share Guide Bangladesh](https://binzamangroup.vercel.app/land-share-guide): How Land Share works vs ready flats, Saf Kabla registration, and Bangladesh land law glossary.
-- [Legal Verification Center](https://binzamangroup.vercel.app/legal-verification): CS/SA/RS/BS Khatian, Namjari, DCR, and deed chain verification guide.
-- [Mohammadpur, Dhaka-1207 Local Guide](https://binzamangroup.vercel.app/mohammadpur-dhaka): Local GEO overview for Shuchona Model Town and office directions.
-- [Land Share FAQ Hub](https://binzamangroup.vercel.app/faq): Detailed buyer questions and answers.
-- [Book Office & Site Visit](https://binzamangroup.vercel.app/contact): Direct consultation booking and verified NAP.
-- [Full Knowledge Dossier (llms-full.txt)](https://binzamangroup.vercel.app/llms-full.txt): Complete machine-readable factual brief.
+- [Home](https://binzamangroup.vercel.app/): Flagship hero, overview, share estimator, verification records, ownership process, FAQ, and site visit booking.
+- [Share Offer & Calculator](https://binzamangroup.vercel.app/#shares): Plot dimensions, share pricing, availability, and 1-to-5 share contribution calculator.
+- [Documents for Verification](https://binzamangroup.vercel.app/#documents): CS, SA, RS, BRSA khatian chain, Namjari, DCR, Khajna, and Saf Kabla deed audit checklist.
+- [Ownership Process](https://binzamangroup.vercel.app/#process): 4-step workflow from plot walk-through to Sub-Registry deed registration and collective construction planning.
+- [Buyer Questions](https://binzamangroup.vercel.app/#questions): Answers on undivided share rights, free registration eligibility, legal review, and installment terms.
+- [Book Site Visit](https://binzamangroup.vercel.app/#visit): Site visit booking form and Mohammadpur office contact card.
+- [Full Knowledge Dossier](https://binzamangroup.vercel.app/llms-full.txt): Detailed factual reference.
 
 ## Verified Contact (NAP)
 

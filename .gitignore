@@ -20,6 +20,10 @@ coverage
 *.tsbuildinfo
 *.local
 
+# Skill Work & Checker Output
+.taste-skill
+shots
+
 # Editor & OS
 .vscode/*
 !.vscode/extensions.json
