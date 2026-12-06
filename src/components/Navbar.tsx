@@ -25,10 +25,10 @@ export function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-50 w-full transition-all duration-300 ${
+      className={`sticky top-0 z-40 w-full transition-all duration-300 ${
         scrolled
-          ? "border-b border-[#CBD5E1]/90 bg-white/95 shadow-xs backdrop-blur-md"
-          : "border-b border-[#E2E8F0] bg-white/88 backdrop-blur-md"
+          ? "border-b border-[#E2E8F0] bg-white/95 shadow-2xs backdrop-blur-md"
+          : "border-b border-[#E2E8F0]/80 bg-white/85 backdrop-blur-md"
       }`}
     >
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8">
@@ -42,7 +42,7 @@ export function Navbar() {
             alt={`${COMPANY.name} — ${COMPANY.taglineEn}`}
             width={269}
             height={36}
-            className="h-9 w-auto"
+            className="h-8 w-auto sm:h-9"
           />
         </a>
 
@@ -54,7 +54,7 @@ export function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="rounded-md px-3 py-2 text-sm font-medium text-[#1E293B] transition-colors hover:bg-[#F8FAFC] hover:text-[#233C55]"
+              className="rounded-md px-3.5 py-2 text-sm font-medium text-[#475569] transition-colors hover:text-[#233C55]"
             >
               {link.label}
             </a>
@@ -110,7 +110,7 @@ export function Navbar() {
                   {link.label}
                 </a>
               ))}
-              <div className="mt-3 pt-2 border-t border-[#E2E8F0]">
+              <div className="mt-3 border-t border-[#E2E8F0] pt-3">
                 <ActionButton
                   variant="primary"
                   href="#contact"

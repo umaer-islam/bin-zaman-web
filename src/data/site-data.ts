@@ -10,7 +10,7 @@ export const COMPANY = {
   address:
     "House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207, Bangladesh",
   facebookUrl: "https://www.facebook.com/binzamangroup",
-  siteUrl: "https://binzamangroup.com",
+  siteUrl: "https://binzamangroup.vercel.app",
   assets: {
     navLogo: "/brand/nav-logo.svg",
     footerLogo: "/brand/footer-logo.svg",
@@ -37,10 +37,9 @@ export const FLAGSHIP_PROJECT = {
 } as const;
 
 export const NAV_LINKS = [
-  { href: "#home", label: "Home" },
-  { href: "#current-project", label: "Current Project" },
+  { href: "#home", label: "Overview" },
+  { href: "#current-project", label: "Active Project" },
   { href: "#how-land-share-works", label: "Why Land Share" },
-  { href: "#site-gallery", label: "Site Slots" },
   { href: "#ownership-process", label: "Process" },
   { href: "#faq", label: "FAQ" },
   { href: "#contact", label: "Contact" },
@@ -169,6 +168,12 @@ export const FAQ_LIST = [
       "How can I verify the land documents at the Mohammadpur office?",
     answer:
       "Visit our corporate office at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207. You can examine the deed chain, CS/SA/RS/BS Khatians, mutation (নামজারি), and tax receipts in person and take copies for independent verification by your own lawyer. Message us on WhatsApp at +880 1954-220792 to book your visit.",
+  },
+  {
+    id: "installment-vs-full-payment",
+    question: "Are installment options available alongside full payment?",
+    answer:
+      "Yes. While the Free Registration early-bird benefit applies exclusively to the first 10 buyers who complete full payment, prospective buyers may also submit an installment inquiry during consultation or via WhatsApp at +880 1954-220792.",
   },
 ] as const;
 

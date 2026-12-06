@@ -2,13 +2,7 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { motion } from "framer-motion";
-import {
-  ArrowRight,
-  MessageCircle,
-  MapPin,
-  ShieldCheck,
-  Sparkles,
-} from "lucide-react";
+import { ArrowRight, MessageCircle, MapPin, ShieldCheck } from "lucide-react";
 import { COMPANY, FLAGSHIP_PROJECT, createWhatsAppLink } from "../data/site-data";
 import { SplitText } from "./reactbits/SplitText";
 import { BlurText } from "./reactbits/BlurText";
@@ -19,7 +13,6 @@ gsap.registerPlugin(ScrollTrigger);
 export function HeroSection() {
   const sectionRef = useRef<HTMLElement>(null);
   const frameRef = useRef<HTMLDivElement>(null);
-  const whatsappHref = createWhatsAppLink();
 
   useEffect(() => {
     const prefersReducedMotion = window.matchMedia(
@@ -29,13 +22,13 @@ export function HeroSection() {
 
     const ctx = gsap.context(() => {
       gsap.to(frameRef.current, {
-        y: -24,
+        y: -20,
         ease: "none",
         scrollTrigger: {
           trigger: sectionRef.current,
           start: "top top",
           end: "bottom top",
-          scrub: 0.6,
+          scrub: 0.5,
         },
       });
     }, sectionRef);
@@ -47,69 +40,69 @@ export function HeroSection() {
     <section
       ref={sectionRef}
       id="home"
-      className="relative overflow-hidden border-b border-[#E2E8F0] bg-[#F8FAFC] architectural-grid"
+      aria-labelledby="hero-heading"
+      className="relative overflow-hidden border-b border-[#E2E8F0] bg-white"
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-28 right-0 h-112 w-112 rounded-full bg-[#547083]/10 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute bottom-0 left-0 h-72 w-72 rounded-full bg-[#233C55]/6 blur-3xl"
+        className="pointer-events-none absolute inset-0 bg-linear-to-b from-[#F8FAFC] via-white to-white"
       />
 
-      <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-22 lg:px-8 lg:py-28">
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-14">
-          {/* Left Column: Editorial Headline & Unified Action Buttons */}
+      <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8 lg:py-30">
+        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+          {/* Left: Minimal Editorial Typography */}
           <div className="lg:col-span-7">
-            <motion.div
-              initial={{ opacity: 0, y: 12 }}
+            <motion.p
+              initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-              className="inline-flex flex-wrap items-center gap-2 rounded-full border border-[#CBD5E1] bg-white px-4 py-1.5 text-xs font-semibold text-[#233C55] shadow-2xs"
+              transition={{ duration: 0.45 }}
+              className="inline-flex items-center gap-2 rounded-full border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-1.5 font-mono text-[11px] font-semibold tracking-[0.14em] text-[#233C55] uppercase"
             >
-              <Sparkles
-                className="h-3.5 w-3.5 shrink-0 text-[#547083]"
+              <span
+                className="h-1.5 w-1.5 rounded-full bg-[#233C55]"
                 aria-hidden="true"
               />
               <span>
-                5 Katha • 3.5 Lakh BDT / Share • Free Registration for First 10
-                Full-Payment Buyers
+                5 Katha • 3.5 Lakh BDT / Share • Free Registration (First 10 Full
+                Payment)
               </span>
-            </motion.div>
+            </motion.p>
 
-            <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-[#233C55] leading-[1.08] sm:text-5xl lg:text-[3.35rem]">
-              <SplitText text="Transparent Land Share Ownership in Mohammadpur, Dhaka." />
+            <h1
+              id="hero-heading"
+              className="mt-7 text-4xl font-extrabold tracking-tight text-[#233C55] leading-[1.06] sm:text-5xl lg:text-[3.5rem]"
+            >
+              <SplitText text="Own Your Land Share First. Build in Dhaka at Cost." />
             </h1>
 
-            <p className="mt-5 max-w-2xl text-base leading-[1.7] text-[#475569] sm:text-[17px]">
+            <p className="mt-6 max-w-xl text-base leading-[1.75] text-[#475569] sm:text-[17px]">
               <BlurText
-                delay={0.28}
-                text="Acquire direct undivided land ownership in Shuchona Model Town, Mohammadpur (Dhaka-1207) on a 5 Katha residential plot divided into 30 shares at 3,50,000 BDT per share—with verified documents and open Saf Kabla registration."
+                delay={0.25}
+                text="Bin Zaman Group brings transparent residential Land Share ownership to Shuchona Model Town, Mohammadpur, Dhaka-1207. Verify every document in person and secure direct Saf Kabla land registration before construction begins."
               />
             </p>
 
-            {/* Taglines EN + BN */}
+            {/* Clean EN / BN Tagline Rule */}
             <motion.div
-              initial={{ opacity: 0, y: 10 }}
+              initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.45, delay: 0.36 }}
-              className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-1 border-l-2 border-[#233C55] pl-4"
+              transition={{ duration: 0.45, delay: 0.34 }}
+              className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 border-l-2 border-[#233C55] pl-4"
             >
               <span className="font-mono text-xs font-semibold tracking-wider text-[#233C55] uppercase">
                 {COMPANY.taglineEn}
               </span>
-              <span className="font-bangla text-sm font-semibold text-[#547083]">
+              <span className="font-bangla text-sm font-medium text-[#547083]">
                 {COMPANY.taglineBn}
               </span>
             </motion.div>
 
-            {/* Unified Action Buttons */}
+            {/* Dual Unified CTAs */}
             <motion.div
-              initial={{ opacity: 0, y: 14 }}
+              initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.42 }}
-              className="mt-8 flex flex-col gap-3.5 sm:flex-row sm:items-center"
+              transition={{ duration: 0.45, delay: 0.4 }}
+              className="mt-9 flex flex-col gap-3.5 sm:flex-row sm:items-center"
             >
               <ActionButton variant="primary" href="#current-project">
                 <span>View Share Details</span>
@@ -118,7 +111,7 @@ export function HeroSection() {
 
               <ActionButton
                 variant="secondary"
-                href={whatsappHref}
+                href={createWhatsAppLink()}
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -126,15 +119,15 @@ export function HeroSection() {
                   className="h-4 w-4 text-[#547083]"
                   aria-hidden="true"
                 />
-                <span>WhatsApp Now ({COMPANY.phoneDisplay})</span>
+                <span>WhatsApp ({COMPANY.phoneDisplay})</span>
               </ActionButton>
             </motion.div>
 
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
-              transition={{ duration: 0.45, delay: 0.5 }}
-              className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2.5 border-t border-[#E2E8F0] pt-5 text-xs font-medium text-[#475569]"
+              transition={{ duration: 0.45, delay: 0.48 }}
+              className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-[#E2E8F0] pt-5 text-xs font-medium text-[#475569]"
             >
               <span className="inline-flex items-center gap-1.5">
                 <MapPin className="h-3.5 w-3.5 text-[#233C55]" aria-hidden="true" />
@@ -145,34 +138,33 @@ export function HeroSection() {
                   className="h-3.5 w-3.5 text-[#233C55]"
                   aria-hidden="true"
                 />
-                Direct {FLAGSHIP_PROJECT.registrationTermBn} Registration
+                Direct {FLAGSHIP_PROJECT.registrationTermBn} Title
               </span>
             </motion.div>
           </div>
 
-          {/* Right Column: Parallax Architectural Project Frame */}
+          {/* Right: Clean Minimal Architectural Monolith */}
           <motion.div
-            initial={{ opacity: 0, y: 22 }}
+            initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.6, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
             className="lg:col-span-5"
           >
             <div
               ref={frameRef}
-              className="rounded-2xl border border-[#CBD5E1] bg-white p-6 shadow-sm sm:p-7"
+              className="rounded-2xl border border-[#CBD5E1] bg-white p-6 shadow-xs sm:p-8"
             >
               <div className="flex items-center justify-between border-b border-[#E2E8F0] pb-4">
                 <span className="font-mono text-[11px] font-semibold tracking-widest text-[#547083] uppercase">
-                  ACTIVE PROJECT BRIEF
+                  SHUCHONA MODEL TOWN
                 </span>
                 <span className="rounded-md bg-[#233C55] px-2.5 py-1 font-mono text-[11px] font-semibold text-white">
-                  {FLAGSHIP_PROJECT.sharesRemaining} OF{" "}
-                  {FLAGSHIP_PROJECT.totalShares} AVAILABLE
+                  {FLAGSHIP_PROJECT.sharesRemaining} / {FLAGSHIP_PROJECT.totalShares}{" "}
+                  OPEN
                 </span>
               </div>
 
-              {/* Uniform 16:10 Architectural Emblem Frame */}
-              <div className="my-5 flex aspect-[16/10] w-full items-center justify-center rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-6 architectural-grid-fine">
+              <div className="my-6 flex aspect-[16/10] w-full items-center justify-center rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-6 architectural-grid-fine">
                 <img
                   src={COMPANY.assets.iconSvg}
                   alt="Bin Zaman Group Architectural Emblem"
@@ -182,41 +174,13 @@ export function HeroSection() {
                 />
               </div>
 
-              {/* Equal-height 2x2 Telemetry Grid */}
-              <dl className="grid grid-cols-2 gap-3 text-xs">
-                <div className="flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-3.5">
-                  <dt className="font-medium text-[#64748B]">Land Area</dt>
-                  <dd className="mt-1 font-mono text-sm font-bold text-[#233C55]">
-                    {FLAGSHIP_PROJECT.landArea}
-                  </dd>
-                </div>
-                <div className="flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-3.5">
-                  <dt className="font-medium text-[#64748B]">Price Per Share</dt>
-                  <dd className="mt-1 font-mono text-sm font-bold text-[#233C55]">
-                    {FLAGSHIP_PROJECT.priceFormatted}
-                  </dd>
-                </div>
-                <div className="flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-3.5">
-                  <dt className="font-medium text-[#64748B]">Shares Sold</dt>
-                  <dd className="mt-1 font-mono text-sm font-bold text-[#1E293B]">
-                    {FLAGSHIP_PROJECT.sharesSold} Shares
-                  </dd>
-                </div>
-                <div className="flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-3.5">
-                  <dt className="font-medium text-[#64748B]">Remaining</dt>
-                  <dd className="mt-1 font-mono text-sm font-bold text-[#233C55]">
-                    {FLAGSHIP_PROJECT.sharesRemaining} Shares
-                  </dd>
-                </div>
-              </dl>
-
-              <div className="mt-4 rounded-lg border border-[#233C55]/20 bg-[#233C55]/5 p-4">
-                <p className="font-mono text-[11px] font-bold tracking-wider text-[#233C55] uppercase">
-                  {FLAGSHIP_PROJECT.earlyBirdOfferTitle}
-                </p>
-                <p className="mt-1 text-xs leading-relaxed text-[#1E293B]">
-                  {FLAGSHIP_PROJECT.earlyBirdOfferDetail}
-                </p>
+              <div className="flex items-center justify-between border-t border-[#E2E8F0] pt-4 text-xs">
+                <span className="font-medium text-[#475569]">
+                  Early-Bird Full Payment Benefit
+                </span>
+                <span className="font-mono font-bold text-[#233C55]">
+                  FREE REGISTRATION
+                </span>
               </div>
             </div>
           </motion.div>

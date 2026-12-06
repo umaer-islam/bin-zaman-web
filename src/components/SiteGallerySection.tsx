@@ -22,10 +22,10 @@ export function SiteGallerySection() {
 
     const ctx = gsap.context(() => {
       gsap.from(".site-slot-card", {
-        y: 24,
+        y: 22,
         opacity: 0,
         duration: 0.6,
-        stagger: 0.12,
+        stagger: 0.1,
         ease: "power3.out",
         scrollTrigger: {
           trigger: sectionRef.current,
@@ -48,8 +48,8 @@ export function SiteGallerySection() {
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <SectionHeader
             eyebrow="SITE VISUALS & ARCHITECTURAL SLOTS"
-            title="Verified Plot Inspection & Layout Documentation"
-            description="We never publish fabricated 3D building renders. Each uniform frame below is reserved for authentic Shuchona Model Town plot photography, survey alignment, and architectural floor schematics."
+            title="Verified Plot Inspection & Layout Slots"
+            description="Authentic site photography and survey schematics are published only after field verification—never fabricated 3D renders."
           />
 
           <ActionButton variant="secondary" href="#contact">
@@ -69,7 +69,6 @@ export function SiteGallerySection() {
               >
                 <div className="flex h-full flex-col justify-between">
                   <div>
-                    {/* Uniform 16:10 Image/Blueprint Frame across all cards */}
                     <div className="relative flex aspect-[16/10] w-full flex-col justify-between overflow-hidden rounded-xl border border-dashed border-[#CBD5E1] bg-white p-4 architectural-grid-fine">
                       <div className="flex items-center justify-between gap-2">
                         <span className="rounded border border-[#E2E8F0] bg-[#F8FAFC] px-2.5 py-1 font-mono text-[10px] font-semibold tracking-wider text-[#547083]">
@@ -80,15 +79,15 @@ export function SiteGallerySection() {
                         </div>
                       </div>
 
-                      <div className="my-auto flex flex-col items-center justify-center text-center px-2">
-                        <span className="rounded-md bg-[#233C55]/6 px-3 py-1.5 font-mono text-[11px] font-semibold tracking-wide text-[#233C55]">
+                      <div className="my-auto text-center">
+                        <span className="inline-block rounded-md bg-[#233C55]/6 px-3 py-1.5 font-mono text-[11px] font-semibold tracking-wide text-[#233C55]">
                           {slot.slotLabel}
                         </span>
                       </div>
 
                       <div className="flex items-center justify-between border-t border-[#F1F5F9] pt-2 font-mono text-[10px] text-[#64748B]">
                         <span>SHUCHONA MODEL TOWN</span>
-                        <span>5 KATHA • 30 SHARES</span>
+                        <span>5 KATHA</span>
                       </div>
                     </div>
 
