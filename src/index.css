@@ -1,60 +1,83 @@
 @import "tailwindcss";
 
 @theme {
-  --color-navy-primary: #162b44;
-  --color-navy-hover: #0f1f33;
-  --color-slate-accent: #2e4a68;
-  --color-stone-bg: #f5f6f8;
-  --color-hairline: #dce2e8;
-  --color-ink-heading: #0f172a;
-  --color-ink-body: #475569;
+  --color-brand-navy: #233c55;
+  --color-brand-navy-dark: #192b3e;
+  --color-brand-navy-light: #315272;
+  --color-brand-slate: #547083;
+  --color-brand-slate-dark: #3f5767;
+  --color-brand-slate-light: #7690a1;
+
+  --color-surface-white: #ffffff;
+  --color-surface-offwhite: #f8fafc;
+  --color-surface-muted: #f1f5f9;
+
+  --color-ink-primary: #1e293b;
+  --color-ink-secondary: #475569;
+  --color-ink-muted: #64748b;
+
+  --color-border-subtle: #e2e8f0;
+  --color-border-metallic: #cbd5e1;
 
   --font-sans: "Plus Jakarta Sans", "Hind Siliguri", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-bangla: "Hind Siliguri", "Plus Jakarta Sans", ui-sans-serif, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
-html {
-  scroll-behavior: smooth;
-  background-color: #ffffff;
-  color: #0f172a;
+:root {
+  --brand-navy: #233c55;
+  --brand-slate: #547083;
+  --surface-white: #ffffff;
+  --surface-offwhite: #f8fafc;
+  --ink-charcoal: #1e293b;
+  --border-slate: #cbd5e1;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
 }
 
 body {
   background-color: #ffffff;
-  color: #0f172a;
+  color: #1e293b;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
 }
 
-.tabular-specs {
-  font-variant-numeric: tabular-nums;
+.font-bangla {
+  font-family: var(--font-bangla);
 }
 
-/* Restrained architectural blueprint hairline grid on deep navy */
-.hero-blueprint-grid {
+.architectural-grid {
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
-  background-size: 64px 64px;
+    linear-gradient(to right, rgba(35, 60, 85, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(35, 60, 85, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
 }
 
-/* Subtle light drafting grid for real-photo placeholder frame */
-.frame-drafting-grid {
+.architectural-grid-fine {
   background-image:
-    linear-gradient(to right, rgba(22, 43, 68, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(22, 43, 68, 0.05) 1px, transparent 1px);
-  background-size: 32px 32px;
+    linear-gradient(to right, rgba(84, 112, 131, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(84, 112, 131, 0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
 }
 
 :focus-visible {
-  outline: 2px solid #2e4a68;
+  outline: 2px solid #233c55;
   outline-offset: 2px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
 }
