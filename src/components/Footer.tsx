@@ -69,6 +69,8 @@ export function Footer() {
                 {SITE_INFO.officeAddress}
                 <br />
                 <a href={SITE_INFO.phoneHref}>{SITE_INFO.phoneDisplay}</a> ·{" "}
+                <a href={SITE_INFO.altPhoneHref}>{SITE_INFO.altPhoneDisplay}</a>
+                <br />
                 <a href={`mailto:${SITE_INFO.email}`}>{SITE_INFO.email}</a>
               </p>
             </div>

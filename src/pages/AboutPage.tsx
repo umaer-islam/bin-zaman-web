@@ -73,6 +73,8 @@ export function AboutPage() {
                     <br />
                     <strong>Phone / WhatsApp:</strong> {SITE_INFO.phoneDisplay}
                     <br />
+                    <strong>Alt Phone:</strong> {SITE_INFO.altPhoneDisplay}
+                    <br />
                     <strong>Email:</strong> {SITE_INFO.email}
                   </p>
                 </div>

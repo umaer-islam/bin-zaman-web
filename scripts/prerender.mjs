@@ -21,6 +21,22 @@ const ORGANIZATION_NODE = {
   image: `${BASE_URL}/og-image.png`,
   email: "binzamangroup@gmail.com",
   telephone: "+880 1954-220792",
+  contactPoint: [
+    {
+      "@type": "ContactPoint",
+      telephone: "+880 1954-220792",
+      contactType: "sales",
+      areaServed: "BD",
+      availableLanguage: ["en", "bn"],
+    },
+    {
+      "@type": "ContactPoint",
+      telephone: "+880 1840-465778",
+      contactType: "customer service",
+      areaServed: "BD",
+      availableLanguage: ["en", "bn"],
+    },
+  ],
   sameAs: ["https://www.facebook.com/binzamangroup"],
   address: {
     "@type": "PostalAddress",

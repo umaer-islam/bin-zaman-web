@@ -116,6 +116,10 @@ export function ContactPage() {
                       {SITE_INFO.phoneDisplay}
                     </a>{" "}
                     ·{" "}
+                    <a className="link" href={SITE_INFO.altPhoneHref}>
+                      {SITE_INFO.altPhoneDisplay} (Alt)
+                    </a>
+                    <br />
                     <a
                       className="link"
                       href={buildWhatsAppLink()}

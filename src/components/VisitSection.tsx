@@ -191,6 +191,10 @@ export function VisitSection() {
                 <a className="link" href={SITE_INFO.phoneHref}>
                   {SITE_INFO.phoneDisplay}
                 </a>
+                <br />
+                <a className="link" href={SITE_INFO.altPhoneHref}>
+                  {SITE_INFO.altPhoneDisplay} (Alt)
+                </a>
               </div>
               <div className="visit__col">
                 <p className="t-label muted">Email</p>

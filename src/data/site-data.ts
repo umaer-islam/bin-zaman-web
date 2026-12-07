@@ -41,6 +41,8 @@ export const SITE_INFO = {
     "https://maps.google.com/maps?q=Shuchona%20Model%20Town,Mohammadpur,Dhaka-1207&t=&z=15&ie=UTF8&iwloc=&output=embed",
   phoneDisplay: "+880 1954-220792",
   phoneHref: "tel:+8801954220792",
+  altPhoneDisplay: "+880 1840-465778",
+  altPhoneHref: "tel:+8801840465778",
   whatsappUrl: "https://wa.me/8801954220792",
   email: "binzamangroup@gmail.com",
   facebookUrl: "https://www.facebook.com/binzamangroup",
