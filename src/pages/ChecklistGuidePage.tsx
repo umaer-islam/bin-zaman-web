@@ -25,7 +25,7 @@ export function ChecklistGuidePage() {
       />
 
       <section className="section">
-        <div className="wrap grid grid--top split-balanced">
+        <div className="wrap grid grid--top">
           <ScrollSettle className="span-7">
             <div className="legal-notice">
               <Scale size={18} aria-hidden="true" />
@@ -61,7 +61,7 @@ export function ChecklistGuidePage() {
             </div>
           </ScrollSettle>
 
-          <ScrollSettle className="span-5" delay={0.08}>
+          <ScrollSettle className="span-5 guide-sidebar" delay={0.08}>
             <VerificationAuditCard />
             <div className="info-card" style={{ marginTop: "var(--s-5)" }}>
               <div>

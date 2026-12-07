@@ -24,7 +24,7 @@ export function BuyingGuidePage() {
       />
 
       <section className="section">
-        <div className="wrap grid grid--top split-balanced">
+        <div className="wrap grid grid--top">
           <ScrollSettle className="span-7 guide-article">
             <div className="prose-block">
               <h2>What is a Land Share and How Saf Kabla Co-Ownership Works</h2>
@@ -118,7 +118,7 @@ export function BuyingGuidePage() {
             </div>
           </ScrollSettle>
 
-          <ScrollSettle className="span-5" delay={0.08}>
+          <ScrollSettle className="span-5 guide-sidebar" delay={0.08}>
             <div className="bangla-box" lang="bn">
               <div className="bangla-box__head">
                 <BookOpenCheck size={18} aria-hidden="true" />

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { motion } from "motion/react";
 import { FileCheck2, ShieldCheck, ArrowUpRight } from "lucide-react";
 import { DOCUMENT_ROWS } from "../../data/site-data";
@@ -10,6 +10,9 @@ import { DOCUMENT_ROWS } from "../../data/site-data";
  */
 export function VerificationAuditCard() {
   const [selectedIdx, setSelectedIdx] = useState(0);
+  const { pathname } = useLocation();
+  const isChecklistPage =
+    pathname === "/guides/land-document-verification-checklist-bangladesh";
   const current = DOCUMENT_ROWS[selectedIdx] ?? DOCUMENT_ROWS[0];
 
   return (
@@ -64,10 +67,16 @@ export function VerificationAuditCard() {
           before payment.
         </p>
         <Link
-          to="/guides/land-document-verification-checklist-bangladesh"
+          to={
+            isChecklistPage
+              ? "/contact"
+              : "/guides/land-document-verification-checklist-bangladesh"
+          }
           className="link inline-link"
         >
-          Read full verification checklist
+          {isChecklistPage
+            ? "Book in-person record inspection"
+            : "Read full verification checklist"}
           <ArrowUpRight size={15} aria-hidden="true" />
         </Link>
       </div>

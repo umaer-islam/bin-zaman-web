@@ -991,8 +991,8 @@ header.nav.nav--floating.is-over-dark .nav__phone-link:hover {
   border: 1px solid var(--line);
   display: grid;
   gap: 20px;
-  height: 100%;
-  align-content: space-between;
+  height: auto;
+  align-content: start;
 }
 
 .audit-card__head {
@@ -1125,8 +1125,19 @@ header.nav.nav--floating.is-over-dark .nav__phone-link:hover {
   border: 1px solid var(--line);
   display: grid;
   gap: 18px;
-  height: 100%;
+  height: auto;
   align-content: start;
+}
+
+.guide-sidebar {
+  align-self: start;
+}
+
+@media (min-width: 1024px) {
+  .guide-sidebar {
+    position: sticky;
+    top: 92px;
+  }
 }
 
 .process-panel__head h3 {
