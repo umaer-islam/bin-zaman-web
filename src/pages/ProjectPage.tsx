@@ -157,7 +157,7 @@ export function ProjectPage() {
               <p>
                 Our site office sits directly at House 10, Road 04, Shuchona
                 Model Town, Mohammadpur, Dhaka-1207. Walk the 5-katha residential
-                plot with our team Sat–Thu from 10:00 to 18:00.
+                plot with our team Sat–Thu from 10:00 AM to 10:00 PM.
               </p>
             </div>
             <ul className="plain-check-list">

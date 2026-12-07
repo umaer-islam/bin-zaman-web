@@ -177,9 +177,9 @@ export function VisitSection() {
               </div>
               <div className="visit__col">
                 <p className="t-label muted">Office hours</p>
-                <dl className="hours" data-tz="Asia/Dhaka" data-assumed="">
+                <dl className="hours" data-tz="Asia/Dhaka">
                   <dt>Sat to Thu</dt>
-                  <dd>10:00 to 18:00</dd>
+                  <dd>10:00 AM – 10:00 PM</dd>
                   <dt>Fri</dt>
                   <dd>By appointment</dd>
                 </dl>

@@ -175,7 +175,7 @@ export const HOME_QUESTIONS: readonly QuestionItem[] = [
   {
     question: "Where is the Shuchona Model Town office and how do I visit?",
     answer:
-      "Visit House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207 (Sat–Thu, 10:00–18:00), or call/WhatsApp +880 1954-220792.",
+      "Visit House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207 (Sat–Thu, 10:00 AM–10:00 PM), or call/WhatsApp +880 1954-220792.",
   },
 ];
 

@@ -30,7 +30,7 @@ export function ContactPage() {
   return (
     <article>
       <PageHeader
-        eyebrow="Mohammadpur Office · Sat–Thu 10:00–18:00"
+        eyebrow="Mohammadpur Office · Sat–Thu 10:00 AM–10:00 PM"
         title="Contact Bin Zaman Group & Book a Site Visit"
         summary="Visit Bin Zaman Group at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207 to inspect our 5-katha residential land share plot and review property documents in person. Call or WhatsApp +880 1954-220792 or email binzamangroup@gmail.com to arrange an appointment."
         highlights={[
@@ -159,7 +159,7 @@ export function ContactPage() {
                   <p>
                     <strong>Address:</strong> {SITE_INFO.officeAddress}
                     <br />
-                    <strong>Hours:</strong> Sat to Thu, 10:00–18:00 (Friday by
+                    <strong>Hours:</strong> Sat to Thu, 10:00 AM–10:00 PM (Friday by
                     appointment). Please bring your preferred schedule when requesting
                     lawyer review of property documents.
                   </p>
