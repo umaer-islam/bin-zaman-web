@@ -193,6 +193,8 @@ header.nav.nav--floating.is-scrolled {
 
 .nav--floating .nav__capsule {
   pointer-events: auto;
+  position: relative;
+  z-index: 2;
   width: 100%;
   min-height: 60px;
   padding: 6px 6px 6px 22px;
@@ -384,16 +386,27 @@ header.nav.nav--floating.is-over-dark .nav__capsule {
 
   .nav__drawer {
     pointer-events: auto;
+    position: relative;
+    z-index: 1;
     margin-top: 10px;
     padding: var(--s-4) var(--s-5) var(--s-5);
+    max-height: calc(100dvh - 88px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
     border-radius: 18px;
-    background: rgba(255, 255, 255, 0.86);
+    background: rgba(255, 255, 255, 0.72);
     backdrop-filter: blur(26px) saturate(185%);
     -webkit-backdrop-filter: blur(26px) saturate(185%);
     border: 1px solid rgba(35, 60, 85, 0.14);
     box-shadow: 0 24px 48px -16px rgba(15, 23, 42, 0.22);
     display: grid;
     gap: var(--s-4);
+  }
+
+  header.nav.nav--floating.is-over-dark .nav__drawer {
+    background: rgba(15, 23, 42, 0.78);
+    border-color: rgba(255, 255, 255, 0.16);
+    box-shadow: 0 24px 48px -16px rgba(0, 0, 0, 0.45);
   }
 
   .nav__drawer-links {
@@ -411,10 +424,20 @@ header.nav.nav--floating.is-over-dark .nav__capsule {
     transition: color 160ms ease;
   }
 
+  header.nav.nav--floating.is-over-dark .nav__drawer-link {
+    color: rgba(255, 255, 255, 0.88);
+    border-bottom-color: rgba(255, 255, 255, 0.12);
+  }
+
   .nav__drawer-link.is-active,
   .nav__drawer-link:hover {
     color: var(--p-accent);
     font-weight: 500;
+  }
+
+  header.nav.nav--floating.is-over-dark .nav__drawer-link.is-active,
+  header.nav.nav--floating.is-over-dark .nav__drawer-link:hover {
+    color: #ffffff;
   }
 
   .nav__drawer-footer {
@@ -438,6 +461,10 @@ header.nav.nav--floating.is-over-dark .nav__capsule {
     font-size: 15px;
     font-variant-numeric: tabular-nums;
     color: var(--p-muted);
+  }
+
+  header.nav.nav--floating.is-over-dark .nav__drawer-phone {
+    color: rgba(255, 255, 255, 0.72);
   }
 }
 

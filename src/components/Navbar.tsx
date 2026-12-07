@@ -82,18 +82,25 @@ export function Navbar() {
     const onDesktop = (e: MediaQueryListEvent) => {
       if (e.matches) setMobileOpen(false);
     };
+    const onPointerDown = (e: PointerEvent) => {
+      if (
+        mobileOpen &&
+        headerRef.current &&
+        e.target instanceof Node &&
+        !headerRef.current.contains(e.target)
+      ) {
+        setMobileOpen(false);
+      }
+    };
 
     document.addEventListener("keydown", onKeyDown);
+    document.addEventListener("pointerdown", onPointerDown);
     mq.addEventListener("change", onDesktop);
     return () => {
       document.removeEventListener("keydown", onKeyDown);
+      document.removeEventListener("pointerdown", onPointerDown);
       mq.removeEventListener("change", onDesktop);
     };
-  }, []);
-
-  useEffect(() => {
-    document.body.classList.toggle("nav-locked", mobileOpen);
-    return () => document.body.classList.remove("nav-locked");
   }, [mobileOpen]);
 
   useGSAP(
@@ -178,7 +185,7 @@ export function Navbar() {
       ref={headerRef}
       className={`nav nav--centre nav--floating${isScrolled ? " is-scrolled" : ""}${
         isOverDark ? " is-over-dark" : ""
-      }${mobileOpen ? " is-open" : ""}`}
+      }${mobileOpen ? " is-drawer-open" : ""}`}
     >
       <div className="wrap nav__shell">
         <div ref={capsuleRef} className="nav__bar nav__capsule">
