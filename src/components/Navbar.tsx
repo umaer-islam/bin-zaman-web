@@ -1,7 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
-import { motion, useMotionValueEvent, useScroll } from "framer-motion";
+import {
+  AnimatePresence,
+  motion,
+  useMotionValueEvent,
+  useScroll,
+} from "framer-motion";
 import { NAV_LINKS, SITE_INFO } from "../data/site-data";
 
 gsap.registerPlugin(useGSAP);
@@ -15,6 +20,8 @@ export function Navbar() {
   const ctaRef = useRef<HTMLAnchorElement | null>(null);
 
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isOverDark, setIsOverDark] = useState(false);
+  const [mobileOpen, setMobileOpen] = useState(false);
   const [activeHref, setActiveHref] = useState<string>("#top");
   const [hoveredHref, setHoveredHref] = useState<string | null>(null);
 
@@ -33,7 +40,7 @@ export function Navbar() {
 
     if (!sections.length) return;
 
-    const observer = new IntersectionObserver(
+    const sectionObserver = new IntersectionObserver(
       (entries) => {
         if (window.scrollY < 240) return;
         const visible = entries
@@ -47,9 +54,47 @@ export function Navbar() {
       { rootMargin: "-28% 0px -52% 0px", threshold: [0.15, 0.4, 0.7] }
     );
 
-    sections.forEach((sec) => observer.observe(sec));
-    return () => observer.disconnect();
+    sections.forEach((sec) => sectionObserver.observe(sec));
+
+    const darkFooter = document.querySelector("footer.ground-inverse");
+    let darkObserver: IntersectionObserver | null = null;
+    if (darkFooter) {
+      darkObserver = new IntersectionObserver(
+        ([entry]) => {
+          setIsOverDark(Boolean(entry?.isIntersecting));
+        },
+        { rootMargin: "0px 0px -88% 0px", threshold: 0 }
+      );
+      darkObserver.observe(darkFooter);
+    }
+
+    return () => {
+      sectionObserver.disconnect();
+      darkObserver?.disconnect();
+    };
   }, []);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setMobileOpen(false);
+    };
+    const mq = window.matchMedia("(min-width: 1024px)");
+    const onDesktop = (e: MediaQueryListEvent) => {
+      if (e.matches) setMobileOpen(false);
+    };
+
+    document.addEventListener("keydown", onKeyDown);
+    mq.addEventListener("change", onDesktop);
+    return () => {
+      document.removeEventListener("keydown", onKeyDown);
+      mq.removeEventListener("change", onDesktop);
+    };
+  }, []);
+
+  useEffect(() => {
+    document.body.classList.toggle("nav-locked", mobileOpen);
+    return () => document.body.classList.remove("nav-locked");
+  }, [mobileOpen]);
 
   useGSAP(
     (_context, contextSafe) => {
@@ -131,7 +176,9 @@ export function Navbar() {
   return (
     <header
       ref={headerRef}
-      className={`nav nav--centre nav--floating${isScrolled ? " is-scrolled" : ""}`}
+      className={`nav nav--centre nav--floating${isScrolled ? " is-scrolled" : ""}${
+        isOverDark ? " is-over-dark" : ""
+      }${mobileOpen ? " is-open" : ""}`}
     >
       <div className="wrap nav__shell">
         <div ref={capsuleRef} className="nav__bar nav__capsule">
@@ -140,7 +187,7 @@ export function Navbar() {
           </a>
           <a ref={logoRef} className="nav__logo gsap-nav-item" href="#top">
             <img
-              src="/brand/nav-logo.svg"
+              src={isOverDark ? "/brand/footer-logo.svg" : "/brand/nav-logo.svg"}
               alt={SITE_INFO.brandName}
               width={185}
               height={24}
@@ -194,21 +241,86 @@ export function Navbar() {
             </a>
           </div>
           <button
-            className="nav__toggle"
+            className="nav__burger"
             type="button"
-            aria-expanded="false"
-            aria-label="Menu"
+            aria-expanded={mobileOpen}
+            aria-controls="mobile-nav-sheet"
+            aria-label={mobileOpen ? "Close menu" : "Open menu"}
+            onClick={() => setMobileOpen((prev) => !prev)}
           >
             <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
-              <path
-                d="M2 5h14M2 13h14"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeLinecap="round"
-              />
+              {mobileOpen ? (
+                <path
+                  d="M4 4l10 10M14 4L4 14"
+                  stroke="currentColor"
+                  strokeWidth="1.7"
+                  strokeLinecap="round"
+                />
+              ) : (
+                <path
+                  d="M2.5 5.5h13M2.5 12.5h13"
+                  stroke="currentColor"
+                  strokeWidth="1.7"
+                  strokeLinecap="round"
+                />
+              )}
             </svg>
           </button>
         </div>
+
+        <AnimatePresence>
+          {mobileOpen && (
+            <motion.div
+              id="mobile-nav-sheet"
+              className="nav__drawer"
+              initial={{ opacity: 0, y: -12, scale: 0.98 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: -10, scale: 0.98 }}
+              transition={{ type: "spring", stiffness: 380, damping: 30 }}
+            >
+              <nav className="nav__drawer-links" aria-label="Mobile navigation">
+                {NAV_ITEMS.map((item, idx) => (
+                  <motion.a
+                    key={item.href}
+                    href={item.href}
+                    className={`nav__drawer-link${
+                      activeHref === item.href ? " is-active" : ""
+                    }`}
+                    initial={{ opacity: 0, x: -8 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: 0.03 * idx, duration: 0.22 }}
+                    onClick={() => setMobileOpen(false)}
+                  >
+                    {item.label}
+                  </motion.a>
+                ))}
+              </nav>
+              <div className="nav__drawer-footer">
+                <a
+                  className="btn btn--primary nav__drawer-cta"
+                  href="#visit"
+                  onClick={() => setMobileOpen(false)}
+                >
+                  {SITE_INFO.primaryCta}
+                  <svg
+                    className="m-arrow"
+                    viewBox="0 0 12 12"
+                    aria-hidden="true"
+                  >
+                    <path className="m-arrow__stem" d="M1 6h8" />
+                    <path
+                      className="m-arrow__head"
+                      d="M4.5 2.5 8 6l-3.5 3.5"
+                    />
+                  </svg>
+                </a>
+                <a className="nav__drawer-phone" href={SITE_INFO.phoneHref}>
+                  {SITE_INFO.phoneDisplay}
+                </a>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
       </div>
     </header>
   );
