@@ -104,8 +104,13 @@ const STYLES = `
   font-weight: var(--display-weight, 400);
   letter-spacing: var(--display-tracking-xl, -0.025em);
   color: transparent;
-  -webkit-text-stroke: 1px rgba(35, 60, 85, 0.08);
-  background: linear-gradient(180deg, rgba(35, 60, 85, 0.085) 0%, transparent 74%);
+  -webkit-text-stroke: 1px rgba(35, 60, 85, 0.16);
+  background: linear-gradient(
+    180deg,
+    rgba(35, 60, 85, 0.18) 0%,
+    rgba(35, 60, 85, 0.09) 62%,
+    rgba(35, 60, 85, 0.025) 100%
+  );
   -webkit-background-clip: text;
   background-clip: text;
 }
