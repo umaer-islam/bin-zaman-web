@@ -101,13 +101,15 @@ export function Footer() {
               <span className="footer__policy">
                 <a href="/privacy.html">Privacy</a>
                 <a href="/terms.html">Terms</a>
+                <a href="/llms.txt">AI Profile</a>
+                <a href="/sitemap.xml">Sitemap</a>
               </span>
             </div>
             <div className="socials">
               <a
                 href={SITE_INFO.facebookUrl}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 aria-label="Bin Zaman Group on Facebook"
               >
                 <svg

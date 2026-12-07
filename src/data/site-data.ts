@@ -149,4 +149,14 @@ export const QUESTION_ITEMS: readonly QuestionItem[] = [
     answer:
       "Full payment qualifies the first 10 buyers for free registration. Installment schedules can be reviewed during an office consultation.",
   },
+  {
+    question: "How is a land share different from buying a ready apartment?",
+    answer:
+      "Buying a land share gives you a direct registered land title (Saf Kabla) before construction begins, lowering entry cost on Mohammadpur residential property while co-owners approve the apartment building design together.",
+  },
+  {
+    question: "Where is the Shuchona Model Town plot located and how do I visit?",
+    answer:
+      "Our office is at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207 (Sat–Thu, 10:00–18:00). Call +880 1954-220792 or book below to walk the 5-katha site in person.",
+  },
 ];
