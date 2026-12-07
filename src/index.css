@@ -133,7 +133,23 @@
 
 /* Open FAQ spans the container width cleanly for SR-6 compliance */
 .faq--full .faq__item {
-  padding: var(--s-5) 0;
+  padding: var(--s-4) 0;
+}
+
+.closing__links .footer__col {
+  min-width: 0;
+}
+
+.closing__links .footer__col a,
+.closing__links .footer__col li {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+@media (max-width: 1023px) {
+  .footer .grid > .footer__brand {
+    grid-column: 1 / -1;
+  }
 }
 
 .form .field textarea.field__notes {

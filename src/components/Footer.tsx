@@ -42,7 +42,7 @@ export function Footer() {
         </div>
         <div className="closing__links">
           <div className="grid">
-            <div className="span-4 stack-4">
+            <div className="span-3 footer__brand stack-4">
               <a className="footer__logo-plate" href="#top">
                 <img
                   src="/brand/footer-logo.svg"
@@ -83,7 +83,7 @@ export function Footer() {
                 <li>Mohammadpur, Dhaka-1207</li>
               </ul>
             </div>
-            <div className="span-2 footer__col">
+            <div className="span-3 footer__col">
               <h3>Direct</h3>
               <ul>
                 <li>

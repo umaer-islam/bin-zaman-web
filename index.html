@@ -61,11 +61,12 @@
     />
     <meta name="twitter:image" content="https://binzamangroup.vercel.app/favicon.png" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&family=Hanken+Grotesk:wght@400..600&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="/fonts/after-regular.otf"
+      as="font"
+      type="font/otf"
+      crossorigin
     />
 
     <link rel="stylesheet" href="/assets/system.css" />
@@ -77,6 +78,14 @@
     <link rel="stylesheet" href="/assets/moments/word-highlight/moment.css" />
 
     <style>
+      @font-face {
+        font-family: "After";
+        src: url("/fonts/after-regular.otf") format("opentype");
+        font-weight: 400 700;
+        font-style: normal;
+        font-display: swap;
+      }
+
       :root {
         --p-bg: #ffffff;
         --p-surface: #f8fafc;
@@ -94,8 +103,8 @@
         --p-inv-accent-ink: #1e293b;
         --p-inv-action: #ffffff;
         --p-inv-action-ink: #1e293b;
-        --font-display: "Newsreader", Georgia, serif;
-        --font-text: "Hanken Grotesk", system-ui, sans-serif;
+        --font-display: "After", Georgia, serif;
+        --font-text: "After", system-ui, sans-serif;
         --display-weight: 400;
         --display-tracking: -0.018em;
         --display-tracking-xl: -0.025em;
