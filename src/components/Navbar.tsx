@@ -44,10 +44,11 @@ export function Navbar() {
   }, [location.pathname]);
 
   useEffect(() => {
-    const darkFooter = document.querySelector(
-      "[data-footer-curtain], footer.ground-inverse"
-    );
-    if (!darkFooter) return;
+    const darkFooter = document.querySelector("footer.ground-inverse");
+    if (!darkFooter) {
+      setIsOverDark(false);
+      return;
+    }
     const darkObserver = new IntersectionObserver(
       ([entry]) => {
         setIsOverDark(Boolean(entry?.isIntersecting));
