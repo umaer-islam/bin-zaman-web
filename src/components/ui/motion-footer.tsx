@@ -115,13 +115,14 @@ const STYLES = `
 }
 
 .footer-giant-bg-text {
-  font-size: 21vw;
-  line-height: 0.78;
-  font-weight: 900;
-  letter-spacing: -0.05em;
+  font-family: var(--font-display, "After", "HindSiliguri-SemiBold", sans-serif);
+  font-size: 17.5vw;
+  line-height: 0.84;
+  font-weight: var(--display-weight, 400);
+  letter-spacing: var(--display-tracking-xl, -0.025em);
   color: transparent;
-  -webkit-text-stroke: 1px rgba(147, 197, 253, 0.08);
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.1) 0%, transparent 68%);
+  -webkit-text-stroke: 1px rgba(147, 197, 253, 0.1);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.11) 0%, transparent 72%);
   -webkit-background-clip: text;
   background-clip: text;
 }
