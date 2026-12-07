@@ -44,7 +44,9 @@ export function Navbar() {
   }, [location.pathname]);
 
   useEffect(() => {
-    const darkFooter = document.querySelector("footer.ground-inverse");
+    const darkFooter = document.querySelector(
+      "[data-footer-curtain], footer.ground-inverse"
+    );
     if (!darkFooter) return;
     const darkObserver = new IntersectionObserver(
       ([entry]) => {
