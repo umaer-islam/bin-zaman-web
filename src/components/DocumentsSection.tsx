@@ -1,4 +1,7 @@
+import { Link } from "react-router-dom";
 import { DOCUMENT_ROWS } from "../data/site-data";
+import { VerificationAuditCard } from "./ui/VerificationAuditCard";
+import { ScrollSettle } from "./motion/ScrollSettle";
 
 export function DocumentsSection() {
   return (
@@ -8,12 +11,18 @@ export function DocumentsSection() {
       aria-labelledby="documents-h"
     >
       <div className="wrap grid split-balanced">
-        <div className="span-6">
+        <ScrollSettle className="span-6">
           <div className="section-head">
             <h2 id="documents-h">Documents for land verification</h2>
             <p>
-              Inspect copies of the full survey and mutation file at the office
-              with your legal advisor.
+              Inspect copies of the full survey and mutation file at our
+              Mohammadpur office with your legal advisor.{" "}
+              <Link
+                to="/guides/land-document-verification-checklist-bangladesh"
+                className="link"
+              >
+                Open full Bangladesh document checklist
+              </Link>
             </p>
           </div>
           <ul className="rows">
@@ -27,23 +36,10 @@ export function DocumentsSection() {
               </li>
             ))}
           </ul>
-        </div>
-        <div className="span-6 start-7">
-          <div className="counter__photo counter__photo--top">
-            <img
-              src="/assets/img/photo-c823-960.jpg"
-              srcSet="/assets/img/photo-c823-500.jpg 500w, /assets/img/photo-c823-960.jpg 960w"
-              sizes="(max-width: 639px) 188vw, (max-width: 1023px) 100vw, 50vw"
-              width={960}
-              height={1379}
-              alt="Overlapping pale archival card sheets arranged neatly for property record classification"
-              loading="lazy"
-              decoding="async"
-              data-source="library-057"
-              data-subject="texture"
-            />
-          </div>
-        </div>
+        </ScrollSettle>
+        <ScrollSettle className="span-6 start-7" delay={0.08}>
+          <VerificationAuditCard />
+        </ScrollSettle>
       </div>
     </section>
   );

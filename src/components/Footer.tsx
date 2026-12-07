@@ -1,4 +1,6 @@
-import { NAV_LINKS, SITE_INFO } from "../data/site-data";
+import { Link } from "react-router-dom";
+import { SITE_INFO, buildWhatsAppLink } from "../data/site-data";
+import { SITE_ROUTE_HUB } from "../data/pages-data";
 
 export function Footer() {
   return (
@@ -13,17 +15,25 @@ export function Footer() {
             <div>
               <h2 id="close-h">Inspect the plot in Mohammadpur</h2>
               <p className="t-lead">
-                25 shares open at {SITE_INFO.sharePriceFormatted} with free
-                registration for the first 10 buyers on full payment.
+                {SITE_INFO.remainingShares} shares remaining at{" "}
+                {SITE_INFO.sharePriceFormatted} with free registration for the
+                first {SITE_INFO.freeRegistrationLimit} buyers on full payment.
               </p>
             </div>
-            <a className="btn btn--primary" href="#visit">
-              {SITE_INFO.primaryCta}
-              <svg className="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
-                <path className="m-arrow__stem" d="M1 6h8" />
-                <path className="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" />
-              </svg>
-            </a>
+            <div className="btn-row">
+              <a
+                className="btn btn--primary"
+                href={buildWhatsAppLink()}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {SITE_INFO.primaryCta}
+                <svg className="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
+                  <path className="m-arrow__stem" d="M1 6h8" />
+                  <path className="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" />
+                </svg>
+              </a>
+            </div>
           </div>
           <div className="close__media">
             <img
@@ -32,69 +42,51 @@ export function Footer() {
               sizes="(max-width: 639px) 188vw, 100vw"
               width={1280}
               height={853}
-              alt="Clean multi-storey residential concrete facade with rhythmic balconies"
+              alt="Clean multi-storey residential concrete facade representing collective apartment development"
               loading="lazy"
               decoding="async"
-              data-source="library-057"
-              data-subject="building"
             />
           </div>
         </div>
+
         <div className="closing__links">
-          <div className="grid">
+          <div className="grid footer-hub-grid">
             <div className="span-3 footer__brand stack-4">
-              <a className="footer__logo" href="#top">
+              <Link className="footer__logo" to="/">
                 <img
                   src="/brand/footer-logo.svg"
                   alt={SITE_INFO.brandName}
                   width={205}
                   height={30}
                 />
-              </a>
+              </Link>
               <p className="footer__lede">
-                Registered residential land share ownership in Shuchona Model
-                Town, Dhaka.
+                {SITE_INFO.tagline}
+                <br />
+                <span lang="bn">{SITE_INFO.taglineBn}</span>
+              </p>
+              <p className="footer__nap">
+                {SITE_INFO.officeAddress}
+                <br />
+                <a href={SITE_INFO.phoneHref}>{SITE_INFO.phoneDisplay}</a> ·{" "}
+                <a href={`mailto:${SITE_INFO.email}`}>{SITE_INFO.email}</a>
               </p>
             </div>
-            <div className="span-2 footer__col">
-              <h3>Project</h3>
-              <ul>
-                {NAV_LINKS.slice(0, 2).map((link) => (
-                  <li key={link.href}>
-                    <a href={link.href}>{link.label}</a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="span-2 footer__col">
-              <h3>Process</h3>
-              <ul>
-                {NAV_LINKS.slice(2).map((link) => (
-                  <li key={link.href}>
-                    <a href={link.href}>{link.label}</a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="span-2 footer__col">
-              <h3>Office</h3>
-              <ul>
-                <li>House 10, Road 04</li>
-                <li>Mohammadpur, Dhaka-1207</li>
-              </ul>
-            </div>
-            <div className="span-3 footer__col">
-              <h3>Direct</h3>
-              <ul>
-                <li>
-                  <a href={SITE_INFO.phoneHref}>{SITE_INFO.phoneDisplay}</a>
-                </li>
-                <li>
-                  <a href={`mailto:${SITE_INFO.email}`}>{SITE_INFO.email}</a>
-                </li>
-              </ul>
-            </div>
+
+            {SITE_ROUTE_HUB.map((group) => (
+              <div className="span-3 footer__col" key={group.group}>
+                <h3>{group.group}</h3>
+                <ul>
+                  {group.links.map((item) => (
+                    <li key={item.to}>
+                      <Link to={item.to}>{item.label}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
+
           <div className="footer__legal">
             <div className="footer__legal-meta">
               <span>&copy; 2026 {SITE_INFO.brandName}</span>

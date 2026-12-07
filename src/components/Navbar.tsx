@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import {
@@ -6,14 +7,22 @@ import {
   motion,
   useMotionValueEvent,
   useScroll,
-} from "framer-motion";
-import { NAV_LINKS, SITE_INFO } from "../data/site-data";
+} from "motion/react";
+import { Phone } from "lucide-react";
+import { SITE_INFO, TOP_NAV_LINKS } from "../data/site-data";
 
-gsap.registerPlugin(useGSAP);
+if (typeof window !== "undefined") {
+  gsap.registerPlugin(useGSAP);
+}
 
-const NAV_ITEMS = [{ label: "Home", href: "#top" }, ...NAV_LINKS] as const;
+function isRouteActive(currentPath: string, itemPath: string): boolean {
+  if (itemPath === "/") return currentPath === "/";
+  if (itemPath.startsWith("/guides")) return currentPath.startsWith("/guides");
+  return currentPath === itemPath;
+}
 
 export function Navbar() {
+  const location = useLocation();
   const headerRef = useRef<HTMLElement | null>(null);
   const capsuleRef = useRef<HTMLDivElement | null>(null);
   const logoRef = useRef<HTMLAnchorElement | null>(null);
@@ -22,57 +31,30 @@ export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isOverDark, setIsOverDark] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [activeHref, setActiveHref] = useState<string>("#top");
-  const [hoveredHref, setHoveredHref] = useState<string | null>(null);
+  const [hoveredPath, setHoveredPath] = useState<string | null>(null);
 
   const { scrollY } = useScroll();
   useMotionValueEvent(scrollY, "change", (latest) => {
     setIsScrolled(latest > 24);
-    if (latest < 240) {
-      setActiveHref("#top");
-    }
   });
 
   useEffect(() => {
-    const sections = NAV_LINKS.map((item) =>
-      document.querySelector(item.href)
-    ).filter((el): el is HTMLElement => el instanceof HTMLElement);
+    setMobileOpen(false);
+    setHoveredPath(null);
+  }, [location.pathname]);
 
-    if (!sections.length) return;
-
-    const sectionObserver = new IntersectionObserver(
-      (entries) => {
-        if (window.scrollY < 240) return;
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-
-        if (visible?.target.id) {
-          setActiveHref(`#${visible.target.id}`);
-        }
-      },
-      { rootMargin: "-28% 0px -52% 0px", threshold: [0.15, 0.4, 0.7] }
-    );
-
-    sections.forEach((sec) => sectionObserver.observe(sec));
-
+  useEffect(() => {
     const darkFooter = document.querySelector("footer.ground-inverse");
-    let darkObserver: IntersectionObserver | null = null;
-    if (darkFooter) {
-      darkObserver = new IntersectionObserver(
-        ([entry]) => {
-          setIsOverDark(Boolean(entry?.isIntersecting));
-        },
-        { rootMargin: "0px 0px -88% 0px", threshold: 0 }
-      );
-      darkObserver.observe(darkFooter);
-    }
-
-    return () => {
-      sectionObserver.disconnect();
-      darkObserver?.disconnect();
-    };
-  }, []);
+    if (!darkFooter) return;
+    const darkObserver = new IntersectionObserver(
+      ([entry]) => {
+        setIsOverDark(Boolean(entry?.isIntersecting));
+      },
+      { rootMargin: "0px 0px -88% 0px", threshold: 0 }
+    );
+    darkObserver.observe(darkFooter);
+    return () => darkObserver.disconnect();
+  }, [location.pathname]);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -107,27 +89,6 @@ export function Navbar() {
     (_context, contextSafe) => {
       const safe =
         contextSafe ?? (<T extends (...args: never[]) => void>(fn: T) => fn);
-
-      const mm = gsap.matchMedia();
-      mm.add("(prefers-reduced-motion: no-preference)", () => {
-        gsap.from(capsuleRef.current, {
-          y: -14,
-          opacity: 0,
-          duration: 0.55,
-          ease: "power3.out",
-          clearProps: "transform,opacity",
-        });
-
-        gsap.from(".gsap-nav-item", {
-          y: -6,
-          opacity: 0,
-          duration: 0.45,
-          stagger: 0.045,
-          delay: 0.08,
-          ease: "power3.out",
-          clearProps: "transform,opacity",
-        });
-      });
 
       const attachMagnet = (el: HTMLElement | null, strength = 0.2) => {
         if (!el) return undefined;
@@ -172,52 +133,56 @@ export function Navbar() {
       return () => {
         detachLogo?.();
         detachCta?.();
-        mm.revert();
       };
     },
     { scope: headerRef }
   );
 
-  const indicatorTarget = hoveredHref ?? activeHref;
+  const activeItem =
+    TOP_NAV_LINKS.find((item) => isRouteActive(location.pathname, item.to))
+      ?.to ?? null;
+  const indicatorTarget = hoveredPath ?? activeItem;
 
   return (
     <header
       ref={headerRef}
-      className={`nav nav--centre nav--floating${isScrolled ? " is-scrolled" : ""}${
-        isOverDark ? " is-over-dark" : ""
-      }${mobileOpen ? " is-drawer-open" : ""}`}
+      className={`nav nav--centre nav--floating${
+        isScrolled ? " is-scrolled" : ""
+      }${isOverDark ? " is-over-dark" : ""}${
+        mobileOpen ? " is-drawer-open" : ""
+      }`}
     >
       <div className="wrap nav__shell">
         <div ref={capsuleRef} className="nav__bar nav__capsule">
           <a className="skip-link" href="#top">
             Skip to content
           </a>
-          <a ref={logoRef} className="nav__logo gsap-nav-item" href="#top">
+          <Link ref={logoRef} className="nav__logo gsap-nav-item" to="/">
             <img
               src={isOverDark ? "/brand/footer-logo.svg" : "/brand/nav-logo.svg"}
               alt={SITE_INFO.brandName}
               width={185}
               height={24}
             />
-          </a>
+          </Link>
           <nav
             className="nav__links gsap-nav-item"
-            aria-label="Main"
-            onMouseLeave={() => setHoveredHref(null)}
+            aria-label="Main navigation"
+            onMouseLeave={() => setHoveredPath(null)}
           >
-            {NAV_ITEMS.map((item) => {
-              const isHighlighted = indicatorTarget === item.href;
-              const isActiveSection = activeHref === item.href;
+            {TOP_NAV_LINKS.map((item) => {
+              const isCurrent = isRouteActive(location.pathname, item.to);
+              const isHighlighted = indicatorTarget === item.to;
               return (
-                <div className="nav__item" key={item.href}>
-                  <a
-                    className={`nav__link${isActiveSection ? " is-active" : ""}${
+                <div className="nav__item" key={item.to}>
+                  <Link
+                    className={`nav__link${isCurrent ? " is-active" : ""}${
                       isHighlighted ? " is-line-on" : ""
                     }`}
-                    href={item.href}
-                    onMouseEnter={() => setHoveredHref(item.href)}
-                    onFocus={() => setHoveredHref(item.href)}
-                    onBlur={() => setHoveredHref(null)}
+                    to={item.to}
+                    onMouseEnter={() => setHoveredPath(item.to)}
+                    onFocus={() => setHoveredPath(item.to)}
+                    onBlur={() => setHoveredPath(null)}
                   >
                     <span className="nav__label">{item.label}</span>
                     {isHighlighted && (
@@ -233,19 +198,27 @@ export function Navbar() {
                         }}
                       />
                     )}
-                  </a>
+                  </Link>
                 </div>
               );
             })}
           </nav>
           <div className="nav__actions gsap-nav-item">
-            <a ref={ctaRef} className="btn btn--primary nav__cta" href="#visit">
+            <a
+              className="nav__phone-link"
+              href={SITE_INFO.phoneHref}
+              aria-label={`Call ${SITE_INFO.phoneDisplay}`}
+            >
+              <Phone size={14} aria-hidden="true" />
+              <span>{SITE_INFO.phoneDisplay}</span>
+            </a>
+            <Link ref={ctaRef} className="btn btn--primary nav__cta" to="/contact">
               {SITE_INFO.primaryCta}
               <svg className="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
                 <path className="m-arrow__stem" d="M1 6h8" />
                 <path className="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" />
               </svg>
-            </a>
+            </Link>
           </div>
           <button
             className="nav__burger"
@@ -280,47 +253,46 @@ export function Navbar() {
             <motion.div
               id="mobile-nav-sheet"
               className="nav__drawer"
-              initial={{ opacity: 0, y: -12, scale: 0.98 }}
+              initial={{ opacity: 0.9, y: -10, scale: 0.99 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
-              exit={{ opacity: 0, y: -10, scale: 0.98 }}
-              transition={{ type: "spring", stiffness: 380, damping: 30 }}
+              exit={{ opacity: 0, y: -8, scale: 0.99 }}
+              transition={{ type: "spring", stiffness: 380, damping: 32 }}
             >
               <nav className="nav__drawer-links" aria-label="Mobile navigation">
-                {NAV_ITEMS.map((item, idx) => (
-                  <motion.a
-                    key={item.href}
-                    href={item.href}
+                {TOP_NAV_LINKS.map((item) => (
+                  <Link
+                    key={item.to}
+                    to={item.to}
                     className={`nav__drawer-link${
-                      activeHref === item.href ? " is-active" : ""
+                      isRouteActive(location.pathname, item.to) ? " is-active" : ""
                     }`}
-                    initial={{ opacity: 0, x: -8 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: 0.03 * idx, duration: 0.22 }}
                     onClick={() => setMobileOpen(false)}
                   >
                     {item.label}
-                  </motion.a>
+                  </Link>
                 ))}
+                <Link
+                  to="/faq"
+                  className={`nav__drawer-link${
+                    location.pathname === "/faq" ? " is-active" : ""
+                  }`}
+                  onClick={() => setMobileOpen(false)}
+                >
+                  FAQ (EN &amp; বাংলা)
+                </Link>
               </nav>
               <div className="nav__drawer-footer">
-                <a
+                <Link
                   className="btn btn--primary nav__drawer-cta"
-                  href="#visit"
+                  to="/contact"
                   onClick={() => setMobileOpen(false)}
                 >
                   {SITE_INFO.primaryCta}
-                  <svg
-                    className="m-arrow"
-                    viewBox="0 0 12 12"
-                    aria-hidden="true"
-                  >
+                  <svg className="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
                     <path className="m-arrow__stem" d="M1 6h8" />
-                    <path
-                      className="m-arrow__head"
-                      d="M4.5 2.5 8 6l-3.5 3.5"
-                    />
+                    <path className="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" />
                   </svg>
-                </a>
+                </Link>
                 <a className="nav__drawer-phone" href={SITE_INFO.phoneHref}>
                   {SITE_INFO.phoneDisplay}
                 </a>

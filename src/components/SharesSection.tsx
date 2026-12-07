@@ -1,8 +1,11 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { PROJECT_ROWS, SITE_INFO } from "../data/site-data";
+import { ShareAvailabilityWidget } from "./ui/ShareAvailabilityWidget";
+import { ScrollSettle } from "./motion/ScrollSettle";
 
 function formatBdt(amount: number): string {
-  return new Intl.NumberFormat("en-IN").format(amount) + " BDT";
+  return "৳" + new Intl.NumberFormat("en-IN").format(amount);
 }
 
 export function SharesSection() {
@@ -16,12 +19,18 @@ export function SharesSection() {
       aria-labelledby="shares-h"
     >
       <div className="wrap grid split-balanced">
-        <div className="span-6">
+        <ScrollSettle className="span-6">
           <div className="section-head">
             <h2 id="shares-h">Shares in Shuchona Model Town</h2>
             <p>
-              Fixed plot dimensions, open share inventory, and clear pricing per
-              undivided stake in Dhaka-1207.
+              Fixed plot dimensions, transparent 5/30 share allocation, and clear
+              direct pricing in Dhaka-1207.{" "}
+              <Link
+                to="/projects/shuchona-model-town-land-share"
+                className="link"
+              >
+                Inspect full project details
+              </Link>
             </p>
           </div>
           <ul className="rows">
@@ -57,23 +66,10 @@ export function SharesSection() {
               </span>
             </div>
           </div>
-        </div>
-        <div className="span-6 start-7">
-          <div className="counter__photo">
-            <img
-              src="/assets/img/photo-d183.jpg"
-              srcSet="/assets/img/photo-d183-500.jpg 500w, /assets/img/photo-d183-960.jpg 960w, /assets/img/photo-d183.jpg 1280w"
-              sizes="(max-width: 639px) 188vw, (max-width: 1023px) 100vw, 50vw"
-              width={1280}
-              height={853}
-              alt="Open blank ledger notebook and pencil on a wooden office desk for reviewing land share allocation"
-              loading="lazy"
-              decoding="async"
-              data-source="library-057"
-              data-subject="desk"
-            />
-          </div>
-        </div>
+        </ScrollSettle>
+        <ScrollSettle className="span-6 start-7" delay={0.08}>
+          <ShareAvailabilityWidget linkToProject />
+        </ScrollSettle>
       </div>
     </section>
   );

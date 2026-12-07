@@ -1,15 +1,18 @@
+import { Link } from "react-router-dom";
+import { CheckCircle2, ArrowRight } from "lucide-react";
 import { PROCESS_ROWS } from "../data/site-data";
+import { ScrollSettle } from "./motion/ScrollSettle";
 
 export function ProcessSection() {
   return (
     <section className="section" id="process" aria-labelledby="process-h">
       <div className="wrap grid split-balanced">
-        <div className="span-6">
+        <ScrollSettle className="span-6">
           <div className="section-head">
             <h2 id="process-h">Process from inspection to deed</h2>
             <p>
-              Every buyer follows one clear sequence from plot walk-through to
-              Sub-Registry execution.
+              Every buyer follows one clear sequence from plot walk-through in
+              Mohammadpur to Sub-Registry Saf Kabla execution.
             </p>
           </div>
           <ul className="rows">
@@ -23,23 +26,59 @@ export function ProcessSection() {
               </li>
             ))}
           </ul>
-        </div>
-        <div className="span-6 start-7">
-          <div className="counter__photo">
-            <img
-              src="/assets/img/photo-c877.jpg"
-              srcSet="/assets/img/photo-c877-500.jpg 500w, /assets/img/photo-c877-960.jpg 960w, /assets/img/photo-c877.jpg 1280w"
-              sizes="(max-width: 639px) 188vw, (max-width: 1023px) 100vw, 50vw"
-              width={1280}
-              height={854}
-              alt="Stacked bound volumes representing structured deed and legal archive files"
-              loading="lazy"
-              decoding="async"
-              data-source="library-057"
-              data-subject="desk"
-            />
+        </ScrollSettle>
+        <ScrollSettle className="span-6 start-7" delay={0.08}>
+          <div className="process-panel">
+            <div className="process-panel__head">
+              <p className="t-label muted">Local &amp; Buyer Resources</p>
+              <h3>Explore how land shares work before booking</h3>
+            </div>
+            <ul className="process-panel__links">
+              <li>
+                <Link to="/land-share-mohammadpur" className="guide-row-link">
+                  <div>
+                    <CheckCircle2 size={16} aria-hidden="true" />
+                    <span>
+                      <strong>Land Share in Mohammadpur</strong>
+                      <small>Why Shuchona Model Town &amp; local site access matter</small>
+                    </span>
+                  </div>
+                  <ArrowRight size={15} aria-hidden="true" />
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/guides/land-share-buying-guide-dhaka"
+                  className="guide-row-link"
+                >
+                  <div>
+                    <CheckCircle2 size={16} aria-hidden="true" />
+                    <span>
+                      <strong>Dhaka Land Share Buying Guide</strong>
+                      <small>Saf Kabla co-ownership &amp; Bangla summary</small>
+                    </span>
+                  </div>
+                  <ArrowRight size={15} aria-hidden="true" />
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/guides/land-share-vs-ready-flat-dhaka"
+                  className="guide-row-link"
+                >
+                  <div>
+                    <CheckCircle2 size={16} aria-hidden="true" />
+                    <span>
+                      <strong>Land Share vs. Ready Flat Comparison</strong>
+                      <small>Side-by-side table on deed, cost &amp; timeline</small>
+                    </span>
+                  </div>
+                  <ArrowRight size={15} aria-hidden="true" />
+                </Link>
+              </li>
+            </ul>
           </div>
-        </div>
+        </ScrollSettle>
       </div>
     </section>
   );

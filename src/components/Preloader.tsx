@@ -1,15 +1,27 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 
 gsap.registerPlugin(useGSAP);
 
 export function Preloader() {
-  const [visible, setVisible] = useState(true);
+  const [visible, setVisible] = useState(false);
   const rootRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    try {
+      if (!sessionStorage.getItem("bz_preloaded")) {
+        sessionStorage.setItem("bz_preloaded", "1");
+        setVisible(true);
+      }
+    } catch {
+      setVisible(true);
+    }
+  }, []);
 
   useGSAP(
     () => {
+      if (!visible) return;
       const container = rootRef.current;
       if (!container) return;
 
@@ -103,7 +115,7 @@ export function Preloader() {
           "-=0.14"
         );
     },
-    { scope: rootRef }
+    { scope: rootRef, dependencies: [visible] }
   );
 
   if (!visible) return null;

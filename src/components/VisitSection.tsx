@@ -1,6 +1,28 @@
-import { SITE_INFO } from "../data/site-data";
+import { FormEvent, useState } from "react";
+import { SITE_INFO, buildWhatsAppLink } from "../data/site-data";
+import { ScrollSettle } from "./motion/ScrollSettle";
 
 export function VisitSection() {
+  const [name, setName] = useState("");
+  const [phone, setPhone] = useState("");
+  const [shares, setShares] = useState("1 Share (৳3,50,000)");
+  const [visitDay, setVisitDay] = useState("");
+  const [notes, setNotes] = useState("");
+  const [statusMsg, setStatusMsg] = useState("");
+
+  const handleSubmit = (e: FormEvent) => {
+    e.preventDefault();
+    if (!name.trim() || !phone.trim()) {
+      setStatusMsg("Please enter your name and phone number first.");
+      return;
+    }
+    const text = `Assalamu Alaikum Bin Zaman Group, my name is ${name.trim()} (${phone.trim()}). I would like to book a site visit & document review for ${shares}${
+      visitDay.trim() ? ` on ${visitDay.trim()}` : ""
+    }.${notes.trim() ? ` Notes: ${notes.trim()}` : ""}`;
+    setStatusMsg("Opening WhatsApp with your booking details...");
+    window.open(buildWhatsAppLink(text), "_blank", "noopener,noreferrer");
+  };
+
   return (
     <section
       className="section"
@@ -9,22 +31,15 @@ export function VisitSection() {
       aria-labelledby="visit-h"
     >
       <div className="wrap grid grid--top split-balanced">
-        <div className="span-6">
+        <ScrollSettle className="span-6">
           <div className="section-head">
             <h2 id="visit-h">Book a plot and record review</h2>
             <p>
-              Send your preferred visit day to review the 5-katha site and title
-              folder in Mohammadpur.
+              Schedule your visit to review the 5-katha site and title folder at
+              Shuchona Model Town, Mohammadpur.
             </p>
           </div>
-          <form
-            className="form"
-            action={`mailto:${SITE_INFO.email}?subject=Site%20Visit%20Request%20-%20Bin%20Zaman%20Group`}
-            method="post"
-            encType="text/plain"
-            data-endpoint=""
-            noValidate
-          >
+          <form className="form" onSubmit={handleSubmit} noValidate>
             <div className="field">
               <label htmlFor="f-name">Full name</label>
               <input
@@ -32,12 +47,10 @@ export function VisitSection() {
                 name="name"
                 type="text"
                 autoComplete="name"
+                value={name}
+                onChange={(e) => setName(e.target.value)}
                 required
-                aria-describedby="f-name-err"
               />
-              <p className="field__error" id="f-name-err" hidden>
-                Write the name for your visit booking.
-              </p>
             </div>
             <div className="field">
               <label htmlFor="f-phone">Phone number</label>
@@ -47,12 +60,10 @@ export function VisitSection() {
                 type="tel"
                 inputMode="tel"
                 autoComplete="tel"
+                value={phone}
+                onChange={(e) => setPhone(e.target.value)}
                 required
-                aria-describedby="f-phone-err"
               />
-              <p className="field__error" id="f-phone-err" hidden>
-                Write a phone number where our office can reach you.
-              </p>
             </div>
             <div className="field">
               <label htmlFor="f-date">Preferred visit day</label>
@@ -61,20 +72,31 @@ export function VisitSection() {
                 name="date"
                 type="text"
                 autoComplete="off"
-                required
-                aria-describedby="f-date-err"
+                placeholder="e.g. Saturday 11:00 AM"
+                value={visitDay}
+                onChange={(e) => setVisitDay(e.target.value)}
               />
-              <p className="field__error" id="f-date-err" hidden>
-                Write the day or date you would like to visit.
-              </p>
             </div>
             <div className="field">
               <label htmlFor="f-shares">Shares to discuss</label>
-              <select id="f-shares" name="shares" defaultValue="1 Share">
-                <option value="1 Share">1 Share (3,50,000 BDT)</option>
-                <option value="2 Shares">2 Shares (7,00,000 BDT)</option>
-                <option value="3 Shares">3 Shares (10,50,000 BDT)</option>
-                <option value="Installment Inquiry">Installment Inquiry</option>
+              <select
+                id="f-shares"
+                name="shares"
+                value={shares}
+                onChange={(e) => setShares(e.target.value)}
+              >
+                <option value="1 Share (৳3,50,000)">
+                  1 Share (৳3,50,000)
+                </option>
+                <option value="2 Shares (৳7,00,000)">
+                  2 Shares (৳7,00,000)
+                </option>
+                <option value="3 Shares (৳10,50,000)">
+                  3 Shares (৳10,50,000)
+                </option>
+                <option value="Installment Consultation">
+                  Installment Consultation
+                </option>
               </select>
             </div>
             <div className="field field--full">
@@ -84,21 +106,30 @@ export function VisitSection() {
                 name="notes"
                 type="text"
                 autoComplete="off"
+                value={notes}
+                onChange={(e) => setNotes(e.target.value)}
               />
             </div>
             <div className="btn-row form__actions-row">
               <button className="btn btn--primary" type="submit">
-                {SITE_INFO.primaryCta}
+                Send via WhatsApp
                 <svg className="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
                   <path className="m-arrow__stem" d="M1 6h8" />
                   <path className="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" />
                 </svg>
               </button>
+              <a className="btn btn--secondary" href={SITE_INFO.phoneHref}>
+                Call {SITE_INFO.phoneDisplay}
+              </a>
             </div>
-            <p className="form__status" role="status" data-form-status="" />
+            {statusMsg && (
+              <p className="form__status" role="status">
+                {statusMsg}
+              </p>
+            )}
           </form>
-        </div>
-        <div className="span-6 start-7">
+        </ScrollSettle>
+        <ScrollSettle className="span-6 start-7" delay={0.08}>
           <div className="visit visit--card">
             <div className="visit__head">
               <p className="t-label muted">Mohammadpur Office</p>
@@ -154,39 +185,32 @@ export function VisitSection() {
                 </dl>
               </div>
             </div>
-            <ul className="visit__rows">
-              <li>
-                <span>Phone &amp; WhatsApp</span>
-                <span>
-                  <a
-                    className="link"
-                    href={SITE_INFO.whatsappUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {SITE_INFO.phoneDisplay}
-                  </a>
-                </span>
-              </li>
-              <li>
-                <span>Email</span>
-                <span>
-                  <a className="link" href={`mailto:${SITE_INFO.email}`}>
-                    {SITE_INFO.email}
-                  </a>
-                </span>
-              </li>
-              <li>
-                <span>Verification files</span>
-                <span>CS, SA, RS, BRSA &amp; Namjari</span>
-              </li>
-              <li>
-                <span>Early-buyer term</span>
+            <div className="visit__cols">
+              <div className="visit__col">
+                <p className="t-label muted">Phone &amp; WhatsApp</p>
+                <a className="link" href={SITE_INFO.phoneHref}>
+                  {SITE_INFO.phoneDisplay}
+                </a>
+              </div>
+              <div className="visit__col">
+                <p className="t-label muted">Email</p>
+                <a className="link" href={`mailto:${SITE_INFO.email}`}>
+                  {SITE_INFO.email}
+                </a>
+              </div>
+            </div>
+            <div className="visit__cols">
+              <div className="visit__col">
+                <p className="t-label muted">Verification files</p>
+                <span>CS, SA, RS, BS/BRSA &amp; Namjari</span>
+              </div>
+              <div className="visit__col">
+                <p className="t-label muted">Early-buyer term</p>
                 <span>Free registration for first 10 buyers</span>
-              </li>
-            </ul>
+              </div>
+            </div>
           </div>
-        </div>
+        </ScrollSettle>
       </div>
     </section>
   );

@@ -1,30 +1,53 @@
-import { SITE_INFO } from "../data/site-data";
+import { Link } from "react-router-dom";
+import { AnnotationText } from "./motion-brew/AnnotationText";
+import { BlurText } from "./motion-brew/BlurText";
+import { SITE_INFO, buildWhatsAppLink } from "../data/site-data";
+import { CountTicker } from "./motion/ScrollSettle";
 
 export function HeroSection() {
   return (
-    <section className="hero hero--split" data-enter aria-labelledby="hero-h">
+    <section className="hero hero--split" aria-labelledby="hero-h">
       <div className="wrap">
         <div className="hero-text grid hero__grid">
           <div className="hero__text hero__text--balanced span-5">
             <div className="hero__top">
               <p className="hero__kicker">
                 <span className="dot" aria-hidden="true" />
-                25 of 30 shares open · {SITE_INFO.sharePriceFormatted} per share
+                {SITE_INFO.remainingShares} of {SITE_INFO.totalShares} shares
+                open · {SITE_INFO.sharePriceFormatted} per share
               </p>
-              <h1 id="hero-h">Residential land shares in Mohammadpur</h1>
+              <BlurText
+                as="h1"
+                text="Residential land shares in Mohammadpur"
+                by="word"
+                blur={6}
+                duration={0.55}
+                stagger={0.045}
+                trigger="mount"
+                className="text-balance"
+              />
               <p className="hero__lead">
                 Own a registered undivided share in a 5-katha residential plot
-                at Shuchona Model Town. Direct deed transfer and free
-                registration for the first 10 buyers on full payment.
+                at{" "}
+                <AnnotationText
+                  type="underline"
+                  color="#233c55"
+                  strokeWidth={1.6}
+                >
+                  Shuchona Model Town
+                </AnnotationText>
+                . Direct Saf Kabla transfer and free registration for the first
+                10 buyers on full payment.
               </p>
               <div className="btn-row">
-                <a className="btn btn--primary" href="#visit">
+                <a
+                  className="btn btn--primary"
+                  href={buildWhatsAppLink()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   {SITE_INFO.primaryCta}
-                  <svg
-                    className="m-arrow"
-                    viewBox="0 0 12 12"
-                    aria-hidden="true"
-                  >
+                  <svg className="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
                     <path className="m-arrow__stem" d="M1 6h8" />
                     <path
                       className="m-arrow__head"
@@ -32,9 +55,12 @@ export function HeroSection() {
                     />
                   </svg>
                 </a>
-                <a className="btn btn--secondary" href="#shares">
-                  View shares
-                </a>
+                <Link
+                  className="btn btn--secondary"
+                  to="/projects/shuchona-model-town-land-share"
+                >
+                  Project specs
+                </Link>
               </div>
             </div>
             <dl className="hero-facts hero-facts--ruled">
@@ -43,11 +69,14 @@ export function HeroSection() {
                 <dd>{SITE_INFO.plotArea}</dd>
               </div>
               <div>
-                <dt>Availability</dt>
-                <dd>25 of 30 shares</dd>
+                <dt>Available now</dt>
+                <dd>
+                  <CountTicker value={SITE_INFO.remainingShares} /> of{" "}
+                  {SITE_INFO.totalShares} shares
+                </dd>
               </div>
               <div>
-                <dt>Early offer</dt>
+                <dt>First 10 offer</dt>
                 <dd>Free registration</dd>
               </div>
             </dl>
@@ -59,10 +88,7 @@ export function HeroSection() {
               sizes="(max-width: 639px) 100vw, 90vw"
               width={1280}
               height={853}
-              alt="Multi-storey concrete facade in clear daylight representing residential development quality"
-              fetchPriority="high"
-              data-source="stand-in"
-              data-subject="stand-in"
+              alt="Multi-storey concrete facade in clear daylight representing residential development quality in Mohammadpur, Dhaka"
             />
             <div className="ly-float">
               <div className="ly-float__row">
