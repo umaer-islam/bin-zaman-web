@@ -24,8 +24,20 @@
       content="Bin Zaman Group, Land Share Bangladesh, Land Share Mohammadpur Dhaka, Shuchona Model Town Land Share, 5 Katha Land Share Dhaka-1207, 3.5 Lakh BDT Land Share, Saf Kabla Land Registration"
     />
     <meta name="author" content="Bin Zaman Group" />
+    <meta name="application-name" content="Bin Zaman Group" />
+    <meta name="format-detection" content="telephone=yes" />
+    <meta name="geo.region" content="BD-C" />
+    <meta name="geo.placename" content="Mohammadpur, Dhaka" />
     <meta
       name="robots"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
+    <meta
+      name="googlebot"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
+    <meta
+      name="bingbot"
       content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
     />
     <link rel="canonical" href="https://binzamangroup.vercel.app/" />
@@ -36,9 +48,11 @@
       href="https://binzamangroup.vercel.app/llms.txt"
     />
 
-    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="icon" type="image/svg+xml" href="/brand/icon.svg" />
+    <link rel="icon" type="image/png" href="/favicon.png" sizes="300x300" />
     <link rel="shortcut icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/favicon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_US" />
@@ -52,7 +66,15 @@
       property="og:description"
       content="5 Katha residential plot in Shuchona Model Town, Mohammadpur, Dhaka-1207. 3,50,000 BDT per share (25 of 30 remaining). Free registration for the first 10 full-payment buyers."
     />
-    <meta property="og:image" content="https://binzamangroup.vercel.app/favicon.png" />
+    <meta property="og:image" content="https://binzamangroup.vercel.app/og-image.png" />
+    <meta property="og:image:secure_url" content="https://binzamangroup.vercel.app/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Bin Zaman Group — Residential Land Shares in Shuchona Model Town, Mohammadpur, Dhaka"
+    />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta
@@ -63,7 +85,11 @@
       name="twitter:description"
       content="5 Katha residential plot, 30 shares (25 remaining) at 3,50,000 BDT per share. Free registration for the first 10 full-payment buyers."
     />
-    <meta name="twitter:image" content="https://binzamangroup.vercel.app/favicon.png" />
+    <meta name="twitter:image" content="https://binzamangroup.vercel.app/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Bin Zaman Group — Residential Land Shares in Shuchona Model Town, Mohammadpur, Dhaka"
+    />
 
     <link
       rel="preload"
@@ -154,10 +180,24 @@
             "@id": "https://binzamangroup.vercel.app/#organization",
             "name": "Bin Zaman Group",
             "url": "https://binzamangroup.vercel.app/",
-            "logo": "https://binzamangroup.vercel.app/brand/nav-logo.svg",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://binzamangroup.vercel.app/favicon.png",
+              "width": 300,
+              "height": 300
+            },
+            "image": "https://binzamangroup.vercel.app/og-image.png",
             "email": "binzamangroup@gmail.com",
             "telephone": "+880 1954-220792",
             "sameAs": ["https://www.facebook.com/binzamangroup"],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+880 1954-220792",
+              "email": "binzamangroup@gmail.com",
+              "contactType": "sales",
+              "areaServed": "BD",
+              "availableLanguage": ["en", "bn"]
+            },
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "House 10, Road 04, Shuchona Model Town, Mohammadpur",
@@ -173,11 +213,26 @@
             "name": "Bin Zaman Group",
             "description": "Residential land share development firm offering registered undivided share ownership and open legal document verification in Mohammadpur, Dhaka.",
             "url": "https://binzamangroup.vercel.app/",
-            "image": "https://binzamangroup.vercel.app/brand/icon.svg",
+            "image": "https://binzamangroup.vercel.app/og-image.png",
             "telephone": "+880 1954-220792",
             "email": "binzamangroup@gmail.com",
-            "priceRange": "350000 BDT per share",
+            "priceRange": "3,50,000 BDT per share",
             "sameAs": ["https://www.facebook.com/binzamangroup"],
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                  "Saturday",
+                  "Sunday",
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday"
+                ],
+                "opens": "10:00",
+                "closes": "18:00"
+              }
+            ],
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "House 10, Road 04, Shuchona Model Town, Mohammadpur",
@@ -186,17 +241,24 @@
               "postalCode": "1207",
               "addressCountry": "BD"
             },
-            "areaServed": {
-              "@type": "City",
-              "name": "Dhaka"
-            }
+            "areaServed": [
+              {
+                "@type": "Place",
+                "name": "Mohammadpur, Dhaka"
+              },
+              {
+                "@type": "City",
+                "name": "Dhaka"
+              }
+            ]
           },
           {
             "@type": "RealEstateListing",
             "@id": "https://binzamangroup.vercel.app/#shuchona-land-share",
             "name": "Shuchona Model Town 5 Katha Residential Land Share",
-            "description": "5 Katha residential plot in Shuchona Model Town, Mohammadpur, Dhaka-1207 divided into 30 shares (5 sold, 25 remaining) at 3,50,000 BDT per share, with free registration for the first 10 buyers on full payment.",
+            "description": "5 Katha residential plot in Shuchona Model Town, Mohammadpur, Dhaka-1207 divided into 30 shares (5 booked, 25 open) at 3,50,000 BDT per share, with free registration for the first 10 buyers on full payment.",
             "url": "https://binzamangroup.vercel.app/#shares",
+            "image": "https://binzamangroup.vercel.app/og-image.png",
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "Shuchona Model Town, Mohammadpur",
@@ -215,6 +277,38 @@
             }
           },
           {
+            "@type": "HowTo",
+            "@id": "https://binzamangroup.vercel.app/#process",
+            "name": "How to Purchase and Register a Land Share at Shuchona Model Town",
+            "description": "Step-by-step process from inspecting the Mohammadpur plot and reviewing CS, SA, RS, and BRSA records to Saf Kabla deed registration.",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "position": 1,
+                "name": "Visit the plot",
+                "text": "Walk the 5-katha residential land in Mohammadpur and verify road access."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 2,
+                "name": "Verify records",
+                "text": "Review CS, SA, RS, BRSA khatians and mutation files with your advisor."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 3,
+                "name": "Register share",
+                "text": "Lock 1 to 5 undivided shares; first 10 full-payment buyers pay zero registration fee."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 4,
+                "name": "Plan construction",
+                "text": "Shareholders jointly approve layout drawings and build collectively."
+              }
+            ]
+          },
+          {
             "@type": "FAQPage",
             "@id": "https://binzamangroup.vercel.app/#questions",
             "mainEntity": [
@@ -223,7 +317,7 @@
                 "name": "What does one land share include?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "One share at Shuchona Model Town carries a 1/30th undivided ownership stake in the 5-katha residential plot, registered directly in your name by Saf Kabla deed."
+                  "text": "Each share transfers a registered 1/30th undivided ownership stake in the 5-katha Shuchona Model Town plot directly in your name."
                 }
               },
               {
@@ -231,23 +325,23 @@
                 "name": "Who qualifies for free land registration?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "The first 10 buyers who complete full payment of 3,50,000 BDT per share receive free Sub-Registry registration."
+                  "text": "The first 10 buyers who complete full payment of 3,50,000 BDT per share receive Sub-Registry registration free of charge."
                 }
               },
               {
                 "@type": "Question",
-                "name": "Can a lawyer verify the title files before payment?",
+                "name": "Can my lawyer inspect land records first?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes. Buyers and independent legal advisors can inspect original deeds, CS, SA, RS, and BRSA khatians, mutation, and tax receipts at the Mohammadpur office prior to payment."
+                  "text": "Yes. You and your legal counsel can examine copies of all CS, SA, RS, BRSA khatians, mutation files, and tax receipts at our Mohammadpur office first."
                 }
               },
               {
                 "@type": "Question",
-                "name": "How are construction costs managed later?",
+                "name": "Are installment terms available for land shares?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "After land registration closes, co-owners jointly review and approve the residential building design and construction budget based on actual execution cost."
+                  "text": "Full payment qualifies the first 10 buyers for free registration. Installment schedules can be reviewed during an office consultation."
                 }
               }
             ]

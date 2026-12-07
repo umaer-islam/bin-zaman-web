@@ -1,0 +1,25 @@
+{
+  "name": "Bin Zaman Group — Residential Land Shares in Mohammadpur",
+  "short_name": "Bin Zaman Group",
+  "description": "Own a registered undivided share in a 5-katha residential plot at Shuchona Model Town, Mohammadpur, Dhaka-1207.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#233C55",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "300x300",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
