@@ -12,7 +12,7 @@
 
       .cls-2, .cls-3 {
         fill: none;
-        stroke: #233c55;
+        stroke: #ffffff;
         stroke-miterlimit: 10;
       }
 
@@ -21,7 +21,7 @@
       }
 
       .cls-5 {
-        fill: #233c55;
+        fill: #ffffff;
       }
 
       .cls-6 {
@@ -37,7 +37,7 @@
       }
 
       .cls-9 {
-        fill: #547083;
+        fill: #a1b5c8;
       }
 
       .cls-10 {
@@ -57,25 +57,25 @@
       }
     </style>
     <linearGradient id="linear-gradient" x1="291.26" y1="30.42" x2="587.77" y2="48.95" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#233c55"/>
-      <stop offset="1" stop-color="#547083"/>
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a1b5c8"/>
     </linearGradient>
     <linearGradient id="linear-gradient-2" x1="291.43" y1="27.65" x2="587.94" y2="46.19" xlink:href="#linear-gradient"/>
     <linearGradient id="linear-gradient-3" x1="291.72" y1="22.94" x2="588.23" y2="41.47" xlink:href="#linear-gradient"/>
     <linearGradient id="linear-gradient-4" x1="291.94" y1="19.52" x2="588.45" y2="38.05" xlink:href="#linear-gradient"/>
     <linearGradient id="linear-gradient-5" x1="292.21" y1="15.18" x2="588.72" y2="33.71" xlink:href="#linear-gradient"/>
     <linearGradient id="linear-gradient-6" x1="87.97" y1="-22.64" x2="86.95" y2="44.67" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#233c55"/>
-      <stop offset=".51" stop-color="#547083"/>
-      <stop offset="1" stop-color="#233c55"/>
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".51" stop-color="#a1b5c8"/>
+      <stop offset="1" stop-color="#ffffff"/>
     </linearGradient>
     <linearGradient id="linear-gradient-7" x1="-20.98" y1="71.76" x2="107.96" y2="78.63" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#233c55"/>
-      <stop offset="1" stop-color="#547083"/>
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a1b5c8"/>
     </linearGradient>
     <linearGradient id="linear-gradient-8" x1="102.25" y1="52.93" x2="118.13" y2="52.93" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#233c55"/>
-      <stop offset="1" stop-color="#547083"/>
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a1b5c8"/>
     </linearGradient>
   </defs>
   <g>

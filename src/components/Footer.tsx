@@ -43,12 +43,12 @@ export function Footer() {
         <div className="closing__links">
           <div className="grid">
             <div className="span-3 footer__brand stack-4">
-              <a className="footer__logo-plate" href="#top">
+              <a className="footer__logo" href="#top">
                 <img
                   src="/brand/footer-logo.svg"
                   alt={SITE_INFO.brandName}
-                  width={170}
-                  height={24}
+                  width={205}
+                  height={30}
                 />
               </a>
               <p className="footer__lede">

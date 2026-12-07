@@ -375,20 +375,18 @@ footer.closing > .wrap {
   }
 }
 
-.footer__logo-plate {
+.footer__logo {
   display: inline-flex;
   align-items: center;
-  padding: 8px 14px;
-  border-radius: var(--r-sm);
-  background: #ffffff;
+  min-height: 44px;
   width: fit-content;
 }
 
-.footer__logo-plate img {
+.footer__logo img {
   display: block;
-  height: 24px;
+  height: 30px;
   width: auto;
-  max-width: 170px;
+  max-width: 205px;
 }
 
 .footer__legal-meta {
@@ -407,10 +405,6 @@ footer.closing > .wrap {
 @media (max-width: 639px) {
   .form__actions-row > .btn {
     width: 100%;
-  }
-
-  .footer__logo-plate {
-    min-height: 44px;
   }
 
   .closing__links {
