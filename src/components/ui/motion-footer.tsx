@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -14,6 +14,7 @@ import {
   Phone,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
+import MoltenMetal from "@/components/ui/MoltenMetal";
 import { SITE_INFO, buildWhatsAppLink } from "@/data/site-data";
 
 if (typeof window !== "undefined") {
@@ -256,6 +257,20 @@ export function CinematicFooter() {
   const giantTextRef = useRef<HTMLDivElement>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const linksRef = useRef<HTMLDivElement>(null);
+  const [isCurtainNear, setIsCurtainNear] = useState(false);
+
+  useEffect(() => {
+    const el = wrapperRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        setIsCurtainNear(Boolean(entry?.isIntersecting));
+      },
+      { rootMargin: "200px 0px", threshold: 0 }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
 
   useEffect(() => {
     if (typeof window === "undefined" || !wrapperRef.current) return;
@@ -318,9 +333,39 @@ export function CinematicFooter() {
           id="contact"
           className="ground-inverse relative flex w-full flex-col justify-between overflow-hidden bg-[#0a1017] text-[#f8fafc] cinematic-footer-wrapper md:fixed md:bottom-0 md:left-0 md:h-screen"
         >
-          {/* Ambient Light & Architectural Grid Background */}
-          <div className="footer-aurora pointer-events-none absolute left-1/2 top-1/2 z-0 h-[60vh] w-[80vw] -translate-x-1/2 -translate-y-1/2 rounded-[50%] blur-[80px] animate-footer-breathe" />
-          <div className="footer-bg-grid pointer-events-none absolute inset-0 z-0" />
+          {/* Interactive WebGL MoltenMetal Background + Contrast Scrim & Grid */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 z-0"
+          >
+            <MoltenMetal
+              colors={["#1e3a5f", "#233c55", "#3b74ad", "#60a5fa"]}
+              coreColor="#93c5fd"
+              backgroundColor="transparent"
+              colorMode="frost"
+              speed={0.32}
+              scale={3.4}
+              detail={3}
+              glow={1.8}
+              thickness={1.05}
+              haze={0.8}
+              brightness={1.3}
+              grain={0.04}
+              opacity={0.72}
+              intro={false}
+              mouseInteraction
+              mouseStrength={0.5}
+              flareOnClick
+              paused={!isCurtainNear}
+              dpr={1.5}
+              className="h-full w-full"
+            />
+          </div>
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(circle_at_50%_46%,rgba(10,16,23,0.1)_0%,rgba(10,16,23,0.48)_90%)]"
+          />
+          <div className="footer-bg-grid pointer-events-none absolute inset-0 z-0 opacity-50" />
 
           {/* Giant background wordmark */}
           <div
