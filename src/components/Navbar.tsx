@@ -6,20 +6,22 @@ import { NAV_LINKS, SITE_INFO } from "../data/site-data";
 
 gsap.registerPlugin(useGSAP);
 
+const PILL_ITEMS = [{ label: "Home", href: "#top" }, ...NAV_LINKS] as const;
+
 export function Navbar() {
   const headerRef = useRef<HTMLElement | null>(null);
   const logoRef = useRef<HTMLAnchorElement | null>(null);
   const ctaRef = useRef<HTMLAnchorElement | null>(null);
 
   const [isScrolled, setIsScrolled] = useState(false);
-  const [activeHref, setActiveHref] = useState<string | null>(null);
+  const [activeHref, setActiveHref] = useState<string>("#top");
   const [hoveredHref, setHoveredHref] = useState<string | null>(null);
 
   const { scrollY } = useScroll();
   useMotionValueEvent(scrollY, "change", (latest) => {
     setIsScrolled(latest > 24);
     if (latest < 240) {
-      setActiveHref(null);
+      setActiveHref("#top");
     }
   });
 
@@ -32,6 +34,7 @@ export function Navbar() {
 
     const observer = new IntersectionObserver(
       (entries) => {
+        if (window.scrollY < 240) return;
         const visible = entries
           .filter((entry) => entry.isIntersecting)
           .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
@@ -40,7 +43,7 @@ export function Navbar() {
           setActiveHref(`#${visible.target.id}`);
         }
       },
-      { rootMargin: "-30% 0px -50% 0px", threshold: [0.15, 0.4, 0.7] }
+      { rootMargin: "-28% 0px -52% 0px", threshold: [0.15, 0.4, 0.7] }
     );
 
     sections.forEach((sec) => observer.observe(sec));
@@ -55,10 +58,10 @@ export function Navbar() {
       const mm = gsap.matchMedia();
       mm.add("(prefers-reduced-motion: no-preference)", () => {
         gsap.from(".gsap-nav-item", {
-          y: -8,
+          y: -10,
           opacity: 0,
-          duration: 0.48,
-          stagger: 0.05,
+          duration: 0.52,
+          stagger: 0.055,
           ease: "power3.out",
           clearProps: "transform,opacity",
         });
@@ -138,13 +141,15 @@ export function Navbar() {
           onMouseLeave={() => setHoveredHref(null)}
         >
           <div className="nav__track">
-            {NAV_LINKS.map((item) => {
+            {PILL_ITEMS.map((item) => {
               const isCurrent = pillTarget === item.href;
               const isActiveSection = activeHref === item.href;
               return (
                 <div className="nav__item" key={item.href}>
                   <a
-                    className={`nav__link${isActiveSection ? " is-active" : ""}`}
+                    className={`nav__link${isActiveSection ? " is-active" : ""}${
+                      isCurrent ? " is-pill-on" : ""
+                    }`}
                     href={item.href}
                     onMouseEnter={() => setHoveredHref(item.href)}
                     onFocus={() => setHoveredHref(item.href)}
@@ -171,12 +176,11 @@ export function Navbar() {
           </div>
         </nav>
         <div className="nav__actions gsap-nav-item">
+          <a className="nav__phone" href={SITE_INFO.phoneHref}>
+            {SITE_INFO.phoneDisplay}
+          </a>
           <a ref={ctaRef} className="btn btn--primary nav__cta" href="#visit">
             {SITE_INFO.primaryCta}
-            <svg className="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
-              <path className="m-arrow__stem" d="M1 6h8" />
-              <path className="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" />
-            </svg>
           </a>
         </div>
         <button

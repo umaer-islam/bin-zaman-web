@@ -122,23 +122,22 @@ main > .hero.hero--split {
   }
 }
 
-/* Frosted Glass Navbar with React Bits magnet & Framer Motion pill track */
+/* Houz X inspired 3-zone transparent glass Navbar + floating smoked pill track */
 header.nav.nav--glass {
-  background: rgba(255, 255, 255, 0.72);
-  backdrop-filter: blur(18px) saturate(165%);
-  -webkit-backdrop-filter: blur(18px) saturate(165%);
-  border-bottom: 1px solid rgba(30, 41, 59, 0.08);
+  background: transparent;
+  border-bottom: 1px solid transparent;
   transition:
-    background-color 280ms cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 280ms cubic-bezier(0.22, 1, 0.36, 1),
-    box-shadow 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    background-color 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    backdrop-filter 300ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 header.nav.nav--glass.is-scrolled {
-  background: rgba(255, 255, 255, 0.86);
-  backdrop-filter: blur(24px) saturate(185%);
-  -webkit-backdrop-filter: blur(24px) saturate(185%);
-  border-bottom-color: rgba(35, 60, 85, 0.14);
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(22px) saturate(180%);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  border-bottom-color: rgba(30, 41, 59, 0.08);
   box-shadow: 0 10px 30px -14px rgba(15, 23, 42, 0.12);
 }
 
@@ -146,20 +145,44 @@ header.nav.nav--glass .nav__bar {
   transition: height 280ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+.nav--glass .nav__phone {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  font-size: 14px;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--p-ink);
+  transition: color 180ms ease;
+}
+
+.nav--glass .nav__phone:hover {
+  color: var(--p-accent);
+}
+
 @media (min-width: 1024px) {
   header.nav.nav--glass.is-scrolled .nav__bar {
-    height: 62px;
+    height: 64px;
+  }
+
+  .nav--glass .nav__actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
   }
 
   .nav--glass .nav__track {
     display: inline-flex;
     align-items: center;
     gap: 2px;
-    padding: 4px;
+    padding: 5px;
     border-radius: 999px;
-    background: rgba(248, 250, 252, 0.78);
-    border: 1px solid rgba(30, 41, 59, 0.08);
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+    background: rgba(30, 41, 59, 0.78);
+    backdrop-filter: blur(20px) saturate(175%);
+    -webkit-backdrop-filter: blur(20px) saturate(175%);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 12px 30px -12px rgba(15, 23, 42, 0.35);
   }
 
   .nav--glass .nav__item {
@@ -175,14 +198,14 @@ header.nav.nav--glass .nav__bar {
     border-radius: 999px;
     font-size: 14px;
     font-weight: 400;
-    color: var(--p-ink);
+    color: rgba(255, 255, 255, 0.86);
     background-image: none !important;
     transition: color 180ms ease;
   }
 
-  .nav--glass .nav__link.is-active,
-  .nav--glass .nav__link:hover {
-    color: var(--p-accent);
+  .nav--glass .nav__link:hover,
+  .nav--glass .nav__link.is-pill-on {
+    color: #1e293b;
   }
 
   .nav--glass .nav__pill {
@@ -191,13 +214,14 @@ header.nav.nav--glass .nav__bar {
     z-index: -1;
     border-radius: 999px;
     background: #ffffff;
-    border: 1px solid rgba(35, 60, 85, 0.1);
-    box-shadow: 0 2px 8px -2px rgba(15, 23, 42, 0.08);
+    box-shadow: 0 2px 8px -2px rgba(15, 23, 42, 0.18);
   }
 
   .nav--glass .nav__cta {
+    height: 40px;
     border-radius: 999px;
     padding-inline: 20px;
+    font-size: 14px;
   }
 }
 
@@ -215,10 +239,24 @@ header.nav.nav--glass .nav__bar {
     display: none;
   }
 
+  .nav--glass .nav__phone {
+    display: none;
+  }
+
+  .nav--glass .nav__cta {
+    border-radius: 999px;
+  }
+
   header.nav.nav--glass.is-open .nav__links {
     background: rgba(255, 255, 255, 0.96);
     backdrop-filter: blur(22px) saturate(180%);
     -webkit-backdrop-filter: blur(22px) saturate(180%);
+  }
+
+  header.nav.nav--glass.is-open .nav__actions .nav__phone {
+    display: inline-flex;
+    justify-content: center;
+    order: 2;
   }
 }
 
