@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import { Preloader } from "./components/Preloader";
 import { Navbar } from "./components/Navbar";
 import { HeroSection } from "./components/HeroSection";
 import { SharesSection } from "./components/SharesSection";
@@ -55,6 +56,7 @@ export function App() {
 
   return (
     <>
+      <Preloader />
       <Navbar />
       <main id="top">
         <HeroSection />
