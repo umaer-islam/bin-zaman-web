@@ -6,10 +6,11 @@ import { NAV_LINKS, SITE_INFO } from "../data/site-data";
 
 gsap.registerPlugin(useGSAP);
 
-const PILL_ITEMS = [{ label: "Home", href: "#top" }, ...NAV_LINKS] as const;
+const NAV_ITEMS = [{ label: "Home", href: "#top" }, ...NAV_LINKS] as const;
 
 export function Navbar() {
   const headerRef = useRef<HTMLElement | null>(null);
+  const capsuleRef = useRef<HTMLDivElement | null>(null);
   const logoRef = useRef<HTMLAnchorElement | null>(null);
   const ctaRef = useRef<HTMLAnchorElement | null>(null);
 
@@ -57,11 +58,20 @@ export function Navbar() {
 
       const mm = gsap.matchMedia();
       mm.add("(prefers-reduced-motion: no-preference)", () => {
-        gsap.from(".gsap-nav-item", {
-          y: -10,
+        gsap.from(capsuleRef.current, {
+          y: -14,
           opacity: 0,
-          duration: 0.52,
-          stagger: 0.055,
+          duration: 0.55,
+          ease: "power3.out",
+          clearProps: "transform,opacity",
+        });
+
+        gsap.from(".gsap-nav-item", {
+          y: -6,
+          opacity: 0,
+          duration: 0.45,
+          stagger: 0.045,
+          delay: 0.08,
           ease: "power3.out",
           clearProps: "transform,opacity",
         });
@@ -116,88 +126,89 @@ export function Navbar() {
     { scope: headerRef }
   );
 
-  const pillTarget = hoveredHref ?? activeHref;
+  const indicatorTarget = hoveredHref ?? activeHref;
 
   return (
     <header
       ref={headerRef}
-      className={`nav nav--centre nav--glass${isScrolled ? " is-scrolled" : ""}`}
+      className={`nav nav--centre nav--floating${isScrolled ? " is-scrolled" : ""}`}
     >
-      <div className="wrap nav__bar">
-        <a className="skip-link" href="#top">
-          Skip to content
-        </a>
-        <a ref={logoRef} className="nav__logo gsap-nav-item" href="#top">
-          <img
-            src="/brand/nav-logo.svg"
-            alt={SITE_INFO.brandName}
-            width={195}
-            height={26}
-          />
-        </a>
-        <nav
-          className="nav__links gsap-nav-item"
-          aria-label="Main"
-          onMouseLeave={() => setHoveredHref(null)}
-        >
-          <div className="nav__track">
-            {PILL_ITEMS.map((item) => {
-              const isCurrent = pillTarget === item.href;
+      <div className="wrap nav__shell">
+        <div ref={capsuleRef} className="nav__bar nav__capsule">
+          <a className="skip-link" href="#top">
+            Skip to content
+          </a>
+          <a ref={logoRef} className="nav__logo gsap-nav-item" href="#top">
+            <img
+              src="/brand/nav-logo.svg"
+              alt={SITE_INFO.brandName}
+              width={185}
+              height={24}
+            />
+          </a>
+          <nav
+            className="nav__links gsap-nav-item"
+            aria-label="Main"
+            onMouseLeave={() => setHoveredHref(null)}
+          >
+            {NAV_ITEMS.map((item) => {
+              const isHighlighted = indicatorTarget === item.href;
               const isActiveSection = activeHref === item.href;
               return (
                 <div className="nav__item" key={item.href}>
                   <a
                     className={`nav__link${isActiveSection ? " is-active" : ""}${
-                      isCurrent ? " is-pill-on" : ""
+                      isHighlighted ? " is-line-on" : ""
                     }`}
                     href={item.href}
                     onMouseEnter={() => setHoveredHref(item.href)}
                     onFocus={() => setHoveredHref(item.href)}
                     onBlur={() => setHoveredHref(null)}
                   >
-                    {isCurrent && (
+                    <span className="nav__label">{item.label}</span>
+                    {isHighlighted && (
                       <motion.span
-                        layoutId="nav-active-pill"
-                        className="nav__pill"
+                        layoutId="nav-active-underline"
+                        className="nav__underline"
                         aria-hidden="true"
                         transition={{
                           type: "spring",
-                          stiffness: 440,
-                          damping: 34,
+                          stiffness: 460,
+                          damping: 36,
                           mass: 0.75,
                         }}
                       />
                     )}
-                    <span className="nav__label">{item.label}</span>
                   </a>
                 </div>
               );
             })}
+          </nav>
+          <div className="nav__actions gsap-nav-item">
+            <a ref={ctaRef} className="btn btn--primary nav__cta" href="#visit">
+              {SITE_INFO.primaryCta}
+              <svg className="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
+                <path className="m-arrow__stem" d="M1 6h8" />
+                <path className="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" />
+              </svg>
+            </a>
           </div>
-        </nav>
-        <div className="nav__actions gsap-nav-item">
-          <a className="nav__phone" href={SITE_INFO.phoneHref}>
-            {SITE_INFO.phoneDisplay}
-          </a>
-          <a ref={ctaRef} className="btn btn--primary nav__cta" href="#visit">
-            {SITE_INFO.primaryCta}
-          </a>
+          <button
+            className="nav__toggle"
+            type="button"
+            aria-expanded="false"
+            aria-label="Menu"
+          >
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+              <path
+                d="M2 5h14M2 13h14"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="round"
+              />
+            </svg>
+          </button>
         </div>
-        <button
-          className="nav__toggle"
-          type="button"
-          aria-expanded="false"
-          aria-label="Menu"
-        >
-          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
-            <path
-              d="M2 5h14M2 13h14"
-              stroke="currentColor"
-              strokeWidth="1.6"
-              strokeLinecap="round"
-            />
-          </svg>
-        </button>
       </div>
     </header>
   );
