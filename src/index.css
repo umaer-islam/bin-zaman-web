@@ -5,6 +5,32 @@
   display: contents;
 }
 
+/* Lighter running copy pairing Hanken Grotesk Light (300) against bold After display headings */
+body {
+  font-weight: 300;
+}
+
+.hero__lead,
+.t-lead,
+.section-head p,
+.rows .rows__name small,
+.faq__item p,
+.visit__address,
+.visit__rows,
+.footer__col li,
+.footer__legal,
+.share-calc__note,
+.hours dd {
+  font-weight: 300;
+}
+
+.rows__name,
+.faq__item > h3,
+.nav__link,
+.field {
+  font-weight: 400;
+}
+
 .nav__logo img {
   display: block;
   height: 26px;
