@@ -3,12 +3,12 @@ import { SITE_INFO } from "../data/site-data";
 export function VisitSection() {
   return (
     <section
-      className="section g2m"
+      className="section"
       id="visit"
       aria-label="Contact and site visit booking"
       aria-labelledby="visit-h"
     >
-      <div className="wrap grid grid--top">
+      <div className="wrap grid grid--top split-balanced">
         <div className="span-6">
           <div className="section-head">
             <h2 id="visit-h">Book a plot and record review</h2>
@@ -76,6 +76,15 @@ export function VisitSection() {
                 <option value="3 Shares">3 Shares (10,50,000 BDT)</option>
                 <option value="Installment Inquiry">Installment Inquiry</option>
               </select>
+            </div>
+            <div className="field field--full">
+              <label htmlFor="f-notes">Preferred time or question</label>
+              <input
+                id="f-notes"
+                name="notes"
+                type="text"
+                autoComplete="off"
+              />
             </div>
             <div className="btn-row form__actions-row">
               <button className="btn btn--primary" type="submit">

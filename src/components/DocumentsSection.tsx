@@ -7,7 +7,7 @@ export function DocumentsSection() {
       id="documents"
       aria-labelledby="documents-h"
     >
-      <div className="wrap grid grid--top">
+      <div className="wrap grid split-balanced">
         <div className="span-6">
           <div className="section-head">
             <h2 id="documents-h">Documents for land verification</h2>

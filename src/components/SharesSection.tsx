@@ -15,7 +15,7 @@ export function SharesSection() {
       id="shares"
       aria-labelledby="shares-h"
     >
-      <div className="wrap grid grid--top">
+      <div className="wrap grid split-balanced">
         <div className="span-6">
           <div className="section-head">
             <h2 id="shares-h">Shares in Shuchona Model Town</h2>

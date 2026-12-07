@@ -15,7 +15,7 @@ export function QuestionsSection() {
             and document checks.
           </p>
         </div>
-        <div className="faq faq--full">
+        <div className="faq faq--columns">
           {QUESTION_ITEMS.map((item) => (
             <div className="faq__item" key={item.question}>
               <h3>{item.question}</h3>

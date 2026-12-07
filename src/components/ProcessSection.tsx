@@ -3,7 +3,7 @@ import { PROCESS_ROWS } from "../data/site-data";
 export function ProcessSection() {
   return (
     <section className="section" id="process" aria-labelledby="process-h">
-      <div className="wrap grid grid--top">
+      <div className="wrap grid split-balanced">
         <div className="span-6">
           <div className="section-head">
             <h2 id="process-h">Process from inspection to deed</h2>
