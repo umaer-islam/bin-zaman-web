@@ -21,7 +21,7 @@ export const ROUTE_METAS: Record<string, RouteMeta> = {
     path: "/",
     title: "Bin Zaman Group | Residential Land Shares in Mohammadpur, Dhaka",
     description:
-      "Bin Zaman Group offers registered residential land shares in a 5-katha plot at Shuchona Model Town, Mohammadpur, Dhaka-1207. 30 total shares (5 sold, 25 remaining) at ৳3,50,000 per share, with free registration for the first 10 full-payment buyers.",
+      "Registered 5-katha residential land shares in Shuchona Model Town, Mohammadpur. 25 of 30 shares open at ৳3,50,000; free registration for first 10 buyers.",
     keywords:
       "Bin Zaman Group, Land Share Bangladesh, Land Share Mohammadpur Dhaka, Shuchona Model Town Land Share, 5 Katha Plot Dhaka-1207, 3.5 Lakh BDT Land Share, Saf Kabla Registration",
     schemaType: "Home",
@@ -32,7 +32,7 @@ export const ROUTE_METAS: Record<string, RouteMeta> = {
     title:
       "Shuchona Model Town 5 Katha Residential Land Share | Bin Zaman Group",
     description:
-      "Inspect full specifications for Bin Zaman Group's 5-katha residential land share project at Shuchona Model Town, Mohammadpur, Dhaka-1207: 30 total shares, 5 sold, 25 remaining at ৳3,50,000 per share, and free registration for first 10 full-payment buyers.",
+      "Specs & 5/30 share availability for Bin Zaman Group's 5-katha plot in Shuchona Model Town, Mohammadpur: ৳3,50,000 per share, free registration for first 10.",
     keywords:
       "Shuchona Model Town Land Share, Mohammadpur 5 Katha Plot Share, 3.5 Lakh Land Share Dhaka, Bin Zaman Group Project, Dhaka-1207 Land Share",
     schemaType: "RealEstateListing",
@@ -40,10 +40,9 @@ export const ROUTE_METAS: Record<string, RouteMeta> = {
   },
   "/land-share-mohammadpur": {
     path: "/land-share-mohammadpur",
-    title:
-      "Land Share in Mohammadpur, Dhaka | Shuchona Model Town Guide | Bin Zaman Group",
+    title: "Land Share in Mohammadpur, Dhaka-1207 | Bin Zaman Group",
     description:
-      "Why families explore residential land shares in Mohammadpur and Shuchona Model Town, Dhaka-1207, how Bin Zaman Group's House 10 Road 04 site office handles open record inspection, and current 5-katha share availability.",
+      "Explore Mohammadpur residential land shares in Shuchona Model Town, Dhaka-1207. Inspect documents at our House 10 Road 04 site office before booking.",
     keywords:
       "Land Share Mohammadpur, Property in Mohammadpur Dhaka, Apartments in Mohammadpur, Shuchona Model Town Residential Plot, Dhaka-1207 Land Share",
     schemaType: "LocalGuide",
@@ -53,7 +52,7 @@ export const ROUTE_METAS: Record<string, RouteMeta> = {
     path: "/about",
     title: "About Bin Zaman Group | Mohammadpur, Dhaka Real Estate Firm",
     description:
-      "Bin Zaman Group (Where Groundwork Meets Greatness — সঠিক ভিত্তি, বড় ভবিষ্যৎ) is a Dhaka, Bangladesh real estate company anchored at Shuchona Model Town, Mohammadpur, committed to document-first transparency before booking.",
+      "Bin Zaman Group (Where Groundwork Meets Greatness — সঠিক ভিত্তি, বড় ভবিষ্যৎ) is a Mohammadpur, Dhaka real estate firm focused on document-first transparency.",
     keywords:
       "Bin Zaman Group Dhaka, Bin Zaman Group Mohammadpur, Where Groundwork Meets Greatness, Bangladesh Real Estate Land Share Firm",
     schemaType: "About",
@@ -63,7 +62,7 @@ export const ROUTE_METAS: Record<string, RouteMeta> = {
     path: "/contact",
     title: "Contact & Office Visit | Bin Zaman Group, Mohammadpur, Dhaka",
     description:
-      "Visit Bin Zaman Group at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207. Call or WhatsApp +880 1954-220792 or email binzamangroup@gmail.com to book a site inspection and document review.",
+      "Visit Bin Zaman Group at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207. Call or WhatsApp +880 1954-220792 or +880 1840-465778.",
     keywords:
       "Bin Zaman Group Contact, Shuchona Model Town Office, Mohammadpur Land Share Phone Number, Book Site Visit Dhaka",
     schemaType: "Contact",
@@ -71,10 +70,9 @@ export const ROUTE_METAS: Record<string, RouteMeta> = {
   },
   "/guides/land-share-buying-guide-dhaka": {
     path: "/guides/land-share-buying-guide-dhaka",
-    title:
-      "Land Share Buying Guide in Dhaka, Bangladesh (Saf Kabla & Construction) | Bin Zaman Group",
+    title: "Land Share Buying Guide in Dhaka, Bangladesh | Bin Zaman Group",
     description:
-      "Complete guide to buying a residential land share in Dhaka, Bangladesh: Saf Kabla co-ownership deed mechanics, at-cost construction math concepts, legal checks, and a clear Bangla summary (সংক্ষেপে জেনে নিন).",
+      "Learn how Saf Kabla residential land shares work in Dhaka: undivided co-ownership, at-cost construction math, due diligence risks, and Bangla summary.",
     keywords:
       "Land Share Buying Guide Bangladesh, What is Land Share in Bangladesh, Saf Kabla Co-ownership Dhaka, At-Cost Construction Dhaka, জমির শেয়ার কেনার নিয়ম",
     schemaType: "Article",
@@ -82,10 +80,9 @@ export const ROUTE_METAS: Record<string, RouteMeta> = {
   },
   "/guides/land-document-verification-checklist-bangladesh": {
     path: "/guides/land-document-verification-checklist-bangladesh",
-    title:
-      "Land Document Verification Checklist in Bangladesh (CS, SA, RS, BS & Namjari) | Bin Zaman Group",
+    title: "Bangladesh Land Document Verification Checklist | Bin Zaman Group",
     description:
-      "Educational checklist for checking land documents in Bangladesh: CS, SA, RS, and BS Khatiyan records, Mutation (Namjari), Bia Deed chain, Mouza Map, and Non-Encumbrance Certificate (NEC).",
+      "Educational checklist for checking land documents in Bangladesh: CS, SA, RS, and BS Khatiyan, Namjari Mutation, Bia Deeds, Mouza Map, and NEC review.",
     keywords:
       "Land Document Verification Bangladesh, CS SA RS BS Khatiyan Check, Namjari Mutation Guide, Bia Deed Chain Mouza Map NEC Bangladesh",
     schemaType: "Article",
@@ -93,10 +90,9 @@ export const ROUTE_METAS: Record<string, RouteMeta> = {
   },
   "/guides/land-share-vs-ready-flat-dhaka": {
     path: "/guides/land-share-vs-ready-flat-dhaka",
-    title:
-      "Land Share vs. Ready Flat in Dhaka: Full Comparison | Bin Zaman Group",
+    title: "Land Share vs. Ready Flat in Dhaka | Bin Zaman Group Guide",
     description:
-      "Compare residential land share co-ownership vs. buying a ready flat in Dhaka across Saf Kabla ownership deed, upfront cost structure, floor design control, build timeline, and key buyer considerations.",
+      "Compare residential land shares vs. ready flats in Dhaka across Saf Kabla deed ownership, upfront cost, design control, timeline, and buyer risks.",
     keywords:
       "Land Share vs Ready Flat Dhaka, Buy Flat vs Land Share Bangladesh, Mohammadpur Apartment Comparison, Dhaka Residential Property Guide",
     schemaType: "Article",
@@ -106,7 +102,7 @@ export const ROUTE_METAS: Record<string, RouteMeta> = {
     path: "/faq",
     title: "Frequently Asked Questions (English & Bangla) | Bin Zaman Group",
     description:
-      "12 clear buyer answers in English and Bangla on residential land shares at Shuchona Model Town, Mohammadpur: ৳3,50,000 share structure, free registration offer, legal checks, and Saf Kabla deed transfer.",
+      "12 clear buyer answers in English and Bangla on Shuchona Model Town land shares: ৳3,50,000 share terms, free registration, legal checks, and Saf Kabla.",
     keywords:
       "Land Share FAQ Bangladesh, Shuchona Model Town Questions, Saf Kabla FAQ Bangla, Bin Zaman Group FAQ, জমির শেয়ার প্রশ্নোত্তর",
     schemaType: "FAQPage",

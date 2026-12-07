@@ -107,7 +107,7 @@ export function GoogleMapEmbed({
           rel="noopener noreferrer"
           className="link"
         >
-          Open map
+          Open Shuchona Model Town on map
         </a>
       </div>
       <div className="map-card__frame">
