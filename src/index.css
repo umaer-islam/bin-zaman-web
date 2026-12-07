@@ -148,8 +148,8 @@ header.nav.nav--floating.is-scrolled {
   pointer-events: auto;
   width: 100%;
   min-height: 62px;
-  padding: 8px 10px 8px 24px;
-  border-radius: 999px;
+  padding: 8px 12px 8px 24px;
+  border-radius: 16px;
   background: rgba(255, 255, 255, 0.72);
   backdrop-filter: blur(20px) saturate(175%);
   -webkit-backdrop-filter: blur(20px) saturate(175%);
@@ -253,10 +253,11 @@ header.nav.nav--floating.is-scrolled .nav__capsule {
     gap: var(--s-2);
     min-height: 54px;
     padding: 6px 8px 6px 16px;
+    border-radius: 14px;
   }
 
   .nav--floating .nav__toggle {
-    border-radius: 999px;
+    border-radius: 10px;
   }
 
   .nav--floating .nav__cta {
