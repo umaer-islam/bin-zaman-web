@@ -1542,6 +1542,19 @@ header.nav.nav--floating.is-over-dark .nav__phone-link:hover {
   border-color: rgba(35, 60, 85, 0.38);
 }
 
+/* Bangla typography using HindSiliguri-SemiBold (file is natively SemiBold; avoid faux bold) */
+:lang(bn),
+[lang="bn"] {
+  font-family: "HindSiliguri-SemiBold", "Hanken Grotesk", system-ui, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.bangla-box .btn {
+  font-family: var(--font-text);
+  font-weight: 500;
+}
+
 .footer__nap {
   font-size: 13px;
   line-height: 1.6;

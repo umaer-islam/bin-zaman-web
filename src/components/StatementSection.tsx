@@ -12,7 +12,10 @@ export function StatementSection() {
       <div className="wrap grid grid--top statement__grid">
         <ScrollSettle className="span-5">
           <div className="section-head statement__head">
-            <p className="t-label muted">Where Groundwork Meets Greatness · সঠিক ভিত্তি, বড় ভবিষ্যৎ</p>
+            <p className="t-label muted">
+              Where Groundwork Meets Greatness ·{" "}
+              <span lang="bn">সঠিক ভিত্তি, বড় ভবিষ্যৎ</span>
+            </p>
             <h2 id="statement-h">Direct land title before construction</h2>
           </div>
         </ScrollSettle>

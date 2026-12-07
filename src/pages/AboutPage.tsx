@@ -34,7 +34,9 @@ export function AboutPage() {
                 </AnnotationText>{" "}
                 Meets Greatness
               </h2>
-              <p className="t-lead">সঠিক ভিত্তি, বড় ভবিষ্যৎ</p>
+              <p className="t-lead" lang="bn">
+                সঠিক ভিত্তি, বড় ভবিষ্যৎ
+              </p>
               <p>
                 Home ownership in Dhaka starts long before concrete is poured—it
                 begins with verifiable land title, clean survey records, and clear

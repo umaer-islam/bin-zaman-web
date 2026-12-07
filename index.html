@@ -103,6 +103,13 @@
       type="font/otf"
       crossorigin
     />
+    <link
+      rel="preload"
+      href="/fonts/HindSiliguri-SemiBold.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -127,6 +134,18 @@
         font-display: swap;
       }
 
+      @font-face {
+        font-family: "HindSiliguri-SemiBold";
+        src:
+          local("HindSiliguri-SemiBold"),
+          local("Hind Siliguri SemiBold"),
+          url("/fonts/HindSiliguri-SemiBold.ttf") format("truetype");
+        font-weight: 100 900;
+        font-style: normal;
+        font-display: swap;
+        unicode-range: U+0980-09FF, U+200C-200D, U+25CC;
+      }
+
       :root {
         --p-bg: #ffffff;
         --p-surface: #f8fafc;
@@ -144,8 +163,8 @@
         --p-inv-accent-ink: #1e293b;
         --p-inv-action: #ffffff;
         --p-inv-action-ink: #1e293b;
-        --font-display: "After", system-ui, sans-serif;
-        --font-text: "Hanken Grotesk", system-ui, sans-serif;
+        --font-display: "After", "HindSiliguri-SemiBold", system-ui, sans-serif;
+        --font-text: "Hanken Grotesk", "HindSiliguri-SemiBold", system-ui, sans-serif;
         --display-weight: 400;
         --display-tracking: -0.018em;
         --display-tracking-xl: -0.025em;
