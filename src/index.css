@@ -1566,12 +1566,12 @@ header.nav.nav--floating.is-over-dark .nav__phone-link:hover {
   font-weight: 500;
 }
 
-/* Redesigned Full-Bleed Sunset Glow Mega-Footer (#0a0608 base, Space Grotesk + Inter) */
+/* Redesigned Full-Bleed Architectural Navy Glow Mega-Footer (#0a1017 base, Space Grotesk + Inter) */
 footer.footer-sunset {
   position: relative;
   overflow: hidden;
   width: 100%;
-  background-color: #0a0608;
+  background-color: #0a1017;
   color: rgba(255, 255, 255, 0.9);
   font-family: "Inter", "HindSiliguri-SemiBold", system-ui, sans-serif;
   padding-top: 76px;
@@ -1584,13 +1584,13 @@ footer.footer-sunset {
   z-index: 0;
   background: radial-gradient(
     86% 72% at 50% 120%,
-    #ffa23a 0%,
-    #ff7322 14%,
-    #ff4a2a 27%,
-    #ed2a7e 43%,
-    #7a1648 61%,
-    #1b0a14 78%,
-    #0a0608 100%
+    #7db3e8 0%,
+    #4b83ba 15%,
+    #2f5982 29%,
+    #233c55 46%,
+    #162638 64%,
+    #0e1722 80%,
+    #0a1017 100%
   );
 }
 
@@ -1700,7 +1700,7 @@ footer.footer-sunset {
 }
 
 .footer-sunset__pill-form:focus-within {
-  border-color: rgba(255, 138, 61, 0.7);
+  border-color: rgba(147, 197, 253, 0.68);
 }
 
 .footer-sunset__pill-icon {
@@ -1737,7 +1737,7 @@ footer.footer-sunset {
   border: 0;
   cursor: pointer;
   flex-shrink: 0;
-  background: linear-gradient(90deg, #ff8a3d 0%, #ff4d8d 100%);
+  background: linear-gradient(90deg, #233c55 0%, #3b74ad 100%);
   color: #ffffff;
   font-family: "Space Grotesk", "Inter", sans-serif;
   font-size: 13.5px;
@@ -1867,7 +1867,7 @@ footer.footer-sunset {
   right: 0;
   bottom: 0;
   height: 1.5px;
-  background: linear-gradient(90deg, #ff8a3d 0%, #ff4d8d 100%);
+  background: linear-gradient(90deg, #93c5fd 0%, #547083 100%);
   transform: scaleX(0);
   transform-origin: left center;
   transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
@@ -1897,8 +1897,8 @@ footer.footer-sunset {
   border-radius: 999px;
   background: radial-gradient(
     ellipse at center,
-    rgba(255, 138, 61, 0.34) 0%,
-    rgba(232, 34, 142, 0.22) 50%,
+    rgba(75, 131, 186, 0.36) 0%,
+    rgba(35, 60, 85, 0.24) 52%,
     transparent 76%
   );
   filter: blur(42px);
@@ -1915,7 +1915,7 @@ footer.footer-sunset {
   text-transform: uppercase;
   font-size: 18.5vw;
   text-align: center;
-  background: linear-gradient(180deg, #ffffff 15%, #ffe6d1 95%);
+  background: linear-gradient(180deg, #ffffff 15%, #cbd5e1 95%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -1934,9 +1934,9 @@ footer.footer-sunset {
   z-index: 3;
   background: linear-gradient(
     180deg,
-    rgba(10, 6, 8, 0) 0%,
-    rgba(10, 6, 8, 0.84) 38%,
-    #0a0608 100%
+    rgba(10, 16, 23, 0) 0%,
+    rgba(10, 16, 23, 0.86) 38%,
+    #0a1017 100%
   );
   padding-top: 20px;
   padding-bottom: 28px;
@@ -2009,7 +2009,7 @@ footer.footer-sunset {
 }
 
 .footer-sunset__social-chip:hover {
-  background: rgba(255, 138, 61, 0.18);
-  border-color: rgba(255, 138, 61, 0.55);
+  background: rgba(59, 116, 173, 0.22);
+  border-color: rgba(147, 197, 253, 0.55);
   color: #ffffff;
 }
