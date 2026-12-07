@@ -14,12 +14,6 @@
       "sizes": "300x300",
       "type": "image/png",
       "purpose": "any"
-    },
-    {
-      "src": "/brand/icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
     }
   ]
 }
