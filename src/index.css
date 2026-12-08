@@ -203,9 +203,9 @@ header.nav.nav--floating.is-scrolled {
   min-height: 60px;
   padding: 6px 6px 6px 22px;
   border-radius: 18px;
-  background: rgba(255, 255, 255, 0.34);
-  backdrop-filter: blur(22px) saturate(165%);
+  background: rgba(255, 255, 255, 0.56);
   -webkit-backdrop-filter: blur(22px) saturate(165%);
+  backdrop-filter: blur(22px) saturate(165%);
   border: 1px solid rgba(35, 60, 85, 0.14);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.58),
@@ -219,9 +219,9 @@ header.nav.nav--floating.is-scrolled {
 
 header.nav.nav--floating.is-scrolled .nav__capsule {
   min-height: 56px;
-  background: rgba(255, 255, 255, 0.48);
-  backdrop-filter: blur(26px) saturate(185%);
+  background: rgba(255, 255, 255, 0.68);
   -webkit-backdrop-filter: blur(26px) saturate(185%);
+  backdrop-filter: blur(26px) saturate(185%);
   border-color: rgba(35, 60, 85, 0.18);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.7),
@@ -398,9 +398,9 @@ header.nav.nav--floating.is-over-dark .nav__capsule {
     overflow-y: auto;
     overscroll-behavior: contain;
     border-radius: 18px;
-    background: rgba(255, 255, 255, 0.72);
-    backdrop-filter: blur(26px) saturate(185%);
+    background: rgba(255, 255, 255, 0.78);
     -webkit-backdrop-filter: blur(26px) saturate(185%);
+    backdrop-filter: blur(26px) saturate(185%);
     border: 1px solid rgba(35, 60, 85, 0.14);
     box-shadow: 0 24px 48px -16px rgba(15, 23, 42, 0.22);
     display: grid;

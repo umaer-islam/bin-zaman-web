@@ -82,8 +82,8 @@ const STYLES = `
     inset 0 1px 1px var(--pill-highlight),
     inset 0 -1px 2px var(--pill-inset-shadow);
   border: 1px solid var(--pill-border);
-  backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
   color: var(--foreground);
 }
