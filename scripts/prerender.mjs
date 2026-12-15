@@ -112,11 +112,15 @@ const LISTING_NODE = {
     "Al Qamar Palace 5.5 Katha North/South-facing residential plot in Zam Zam City, Dhaka (only 3km away from Bosila Bridge): planned 10-storey building (3 flats/floor, approx. 1,200 sq ft units), 25 ft & 30 ft roads, electricity connected, 30 undivided shares (26 sold, only 4 remaining) at ৳4,70,000 per share via direct Saf Kabla registration.",
   url: `${BASE_URL}/projects/shuchona-model-town-land-share`,
   image: `${BASE_URL}/og-image.png`,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Zam Zam City (Only 3km away from Bosila Bridge)",
-    addressLocality: "Dhaka",
-    addressCountry: "BD",
+  contentLocation: {
+    "@type": "Place",
+    name: "Al Qamar Palace — Zam Zam City, Dhaka",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Zam Zam City (Only 3km away from Bosila Bridge)",
+      addressLocality: "Dhaka",
+      addressCountry: "BD",
+    },
   },
   additionalProperty: [
     { "@type": "PropertyValue", name: "Location", value: "Zam Zam City, Dhaka (Only 3km away from Bosila Bridge)" },
@@ -471,7 +475,7 @@ async function run() {
           url: `${BASE_URL}/`,
           name: "Bin Zaman Group",
           description:
-            "Every Great future starts with land — Residential Land Share ownership and Saf Kabla registration in Shuchona Model Town, Mohammadpur, Dhaka.",
+            "Every Great future starts with land — Residential Land Share ownership (Al Qamar Palace in Zam Zam City, Dhaka · 3km from Bosila Bridge; Office in Mohammadpur, Dhaka).",
           inLanguage: "en",
           publisher: { "@id": `${BASE_URL}/#organization` },
           creator: DEVELOPER_NODE,
@@ -489,9 +493,18 @@ async function run() {
           dateModified: "2026-12-16",
           author: { "@id": `${BASE_URL}/#organization` },
           creator: { "@id": "https://umaerislam.com/#developer" },
-          designer: { "@id": "https://umaerislam.com/#developer" },
           maintainer: { "@id": "https://umaerislam.com/#developer" },
           isPartOf: { "@id": `${BASE_URL}/#website` },
+          contentLocation: {
+            "@type": "Place",
+            name: "Zam Zam City, Dhaka (Only 3km away from Bosila Bridge)",
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: "Zam Zam City (Only 3km away from Bosila Bridge)",
+              addressLocality: "Dhaka",
+              addressCountry: "BD",
+            },
+          },
           primaryImageOfPage: {
             "@type": "ImageObject",
             url: `${BASE_URL}/og-image.png`,

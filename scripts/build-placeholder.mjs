@@ -443,7 +443,14 @@ const PLACEHOLDER_CREDITS_HTML = `<!doctype html>
             "datePublished": "2026-12-06",
             "dateModified": "${TODAY}",
             "creator": { "@id": "https://umaerislam.com/#developer" },
-            "designer": { "@id": "https://umaerislam.com/#developer" }
+            "maintainer": { "@id": "https://umaerislam.com/#developer" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "${BASE_URL}/" },
+              { "@type": "ListItem", "position": 2, "name": "Credits", "item": "${BASE_URL}/credits.html" }
+            ]
           }
         ]
       }
