@@ -23,9 +23,12 @@ export function SharesSection() {
           <div className="section-head">
             <h2 id="shares-h">Shares in Al Qamar Palace</h2>
             <p>
-              5.5-katha residential plot in Shuchona Model Town with transparent{" "}
-              {SITE_INFO.soldShares}/{SITE_INFO.totalShares} share allocation and{" "}
-              {SITE_INFO.remainingShares} shares remaining at{" "}
+              5.5-katha residential plot in Zam Zam City, Dhaka (only 3km away
+              from Bosila Bridge) featuring 1,200 sq ft units in a planned
+              10-storey building (3 flats/floor), 25 ft &amp; 30 ft roads,
+              electricity connection, and North/South facing.{" "}
+              {SITE_INFO.soldShares}/{SITE_INFO.totalShares} shares allocated,{" "}
+              {SITE_INFO.remainingShares} remaining at{" "}
               {SITE_INFO.sharePriceFormatted}.{" "}
               <Link
                 to="/projects/shuchona-model-town-land-share"

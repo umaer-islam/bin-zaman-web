@@ -58,8 +58,8 @@ export function BuyingGuidePage() {
                   <p>
                     Total acquisition involves two clear stages: (1) direct entry
                     price per undivided land share (such as{" "}
-                    {SITE_INFO.sharePriceFormatted} per share at Shuchona Model
-                    Town), followed later by (2) proportional shares of RAJUK
+                    {SITE_INFO.sharePriceFormatted} per share at Al Qamar Palace
+                    in Zam Zam City, Dhaka), followed later by (2) proportional shares of RAJUK
                     drawing approval and actual raw material and engineering
                     construction costs supervised collectively by shareholders.
                   </p>
@@ -149,7 +149,7 @@ export function BuyingGuidePage() {
                   className="btn btn--primary"
                   to="/projects/shuchona-model-town-land-share"
                 >
-                  View Shuchona Model Town Project
+                  View Al Qamar Palace Project
                 </Link>
               </div>
             </div>

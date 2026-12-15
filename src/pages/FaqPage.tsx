@@ -27,7 +27,7 @@ export function FaqPage() {
       <PageHeader
         eyebrow="Answer Engine Knowledge Base · EN & বাংলা"
         title="Frequently Asked Questions on Residential Land Shares"
-        summary="Find concise answers in English and Bangla on Bin Zaman Group's Al Qamar Palace 5.5-katha residential land share project at Shuchona Model Town, Mohammadpur, Dhaka-1207. Understand the ৳4,70,000 share allocation, remaining 4 of 30 shares, independent lawyer record checks, and Saf Kabla deed transfer steps."
+        summary="Find concise answers in English and Bangla on Bin Zaman Group's Al Qamar Palace 5.5-katha residential land share project at Zam Zam City, Dhaka (3km from Bosila Bridge). Understand the ৳4,70,000 share allocation, 1,200 sq ft units, 10-storey plan, remaining 4 of 30 shares, and Saf Kabla deed transfer steps."
         highlights={[
           "Al Qamar Palace",
           "৳4,70,000 per share",

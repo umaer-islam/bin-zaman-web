@@ -35,8 +35,9 @@ export function VisitSection() {
           <div className="section-head">
             <h2 id="visit-h">Book a plot and record review</h2>
             <p>
-              Schedule your visit to review the 5.5-katha site and title folder at
-              Shuchona Model Town, Mohammadpur.
+              Meet at our Mohammadpur office (House 10, Road 04, Shuchona Model
+              Town) to verify title papers and tour the 5.5-katha Al Qamar
+              Palace plot in Zam Zam City, Dhaka (3km from Bosila Bridge).
             </p>
           </div>
           <form className="form" onSubmit={handleSubmit} noValidate>

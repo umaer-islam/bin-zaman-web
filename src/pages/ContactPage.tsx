@@ -21,7 +21,7 @@ export function ContactPage() {
       return;
     }
     const text = `Assalamu Alaikum Bin Zaman Group, my name is ${name.trim()} (${phone.trim()}). ${
-      note.trim() || "I would like to schedule a site visit and inspect the land documents at Shuchona Model Town."
+      note.trim() || "I would like to schedule a visit to your Mohammadpur office and inspect the Al Qamar Palace plot (Zam Zam City, Dhaka — 3km from Bosila Bridge)."
     }`;
     setStatus("Redirecting to WhatsApp with your inquiry...");
     window.open(buildWhatsAppLink(text), "_blank", "noopener,noreferrer");
@@ -32,7 +32,7 @@ export function ContactPage() {
       <PageHeader
         eyebrow="Mohammadpur Office · Sat–Thu 10:00 AM–10:00 PM"
         title="Contact Bin Zaman Group & Book a Site Visit"
-        summary="Visit Bin Zaman Group at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207 to inspect our 5.5-katha residential land share plot and review property documents in person. Call or WhatsApp +880 1954-220792 or email binzamangroup@gmail.com to arrange an appointment."
+        summary="Visit Bin Zaman Group's office at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207 to review property documents and tour the 5.5-katha Al Qamar Palace plot in Zam Zam City, Dhaka (3km from Bosila Bridge). Call or WhatsApp +880 1954-220792 or email binzamangroup@gmail.com."
         highlights={[
           "House 10, Road 04, Shuchona Model Town",
           "+880 1954-220792",

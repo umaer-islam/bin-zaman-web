@@ -32,7 +32,14 @@ export const SITE_INFO = {
   datePublished: "2026-12-06",
   dateModified: "2026-12-16",
   projectName: "Al Qamar Palace",
-  locationShort: "Shuchona Model Town, Mohammadpur, Dhaka-1207",
+  projectLocation: "Zam Zam City, Dhaka",
+  projectLandmark: "Only 3km away from Bosila Bridge",
+  locationShort: "Zam Zam City, Dhaka (3km from Bosila Bridge)",
+  unitSize: "1,200 sq ft",
+  roadAccess: "25 ft & 30 ft Roads",
+  buildingPlan: "10-Storey · 3 Flats/Floor",
+  facing: "North / South Facing",
+  utilities: "Electricity Available",
   officeAddress:
     "House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207, Bangladesh",
   directionsUrl:
@@ -66,14 +73,24 @@ export const TOP_NAV_LINKS = [
 
 export const PROJECT_ROWS: readonly ProjectRow[] = [
   {
-    label: "Current project",
-    detail: "Shuchona Model Town, Mohammadpur, Dhaka-1207",
+    label: "Current project & location",
+    detail: "Zam Zam City, Dhaka · Only 3km away from Bosila Bridge",
     value: "Al Qamar Palace",
   },
   {
-    label: "Plot area",
-    detail: "5.5 Katha residential plot under Al Qamar Palace",
+    label: "Plot area & facing",
+    detail: "North / South facing residential plot with electricity connection",
     value: "5.5 Katha",
+  },
+  {
+    label: "Planned building & unit size",
+    detail: "Planned 10-storey building · 3 flats per floor",
+    value: "1,200 sq ft / flat",
+  },
+  {
+    label: "Road access & utilities",
+    detail: "Electricity connected · Direct paved frontage",
+    value: "25 ft & 30 ft roads",
   },
   {
     label: "Share allocation",
@@ -118,9 +135,9 @@ export const DOCUMENT_ROWS: readonly DocumentItem[] = [
 export const PROCESS_ROWS: readonly ProcessStep[] = [
   {
     step: "01 Visit the plot",
-    title: "Inspect House 10, Road 04 & Shuchona plot",
+    title: "Visit Zam Zam City site & Mohammadpur office",
     summary:
-      "Walk the 5.5-katha residential land in Mohammadpur and check surrounding road access.",
+      "Start at House 10, Road 04, Shuchona Model Town, Mohammadpur and inspect the 5.5-katha North/South-facing plot in Zam Zam City, Dhaka (only 3km from Bosila Bridge) with 25 ft & 30 ft roads.",
     timing: "Step 1",
   },
   {
@@ -150,7 +167,7 @@ export const HOME_QUESTIONS: readonly QuestionItem[] = [
   {
     question: "What does one Al Qamar Palace land share include?",
     answer:
-      "Each share transfers a registered 1/30th undivided ownership stake in Al Qamar Palace (5.5-katha plot at Shuchona Model Town, Mohammadpur, Dhaka-1207) directly in your name via Saf Kabla deed.",
+      "Each share transfers a registered 1/30th undivided ownership stake in Al Qamar Palace (5.5-katha North/South-facing residential plot in Zam Zam City, Dhaka, only 3km from Bosila Bridge, planned 10-storey building with 3 flats per floor of approx. 1,200 sq ft each, 25 ft & 30 ft roads, and electricity connection) via Saf Kabla deed.",
   },
   {
     question: "What is the current share price and availability?",
@@ -173,15 +190,15 @@ export const HOME_QUESTIONS: readonly QuestionItem[] = [
       "Buying a land share grants direct registered land title before construction starts, separating land cost from shared at-cost residential building construction.",
   },
   {
-    question: "Where is the Al Qamar Palace office and how do I visit?",
+    question: "Where is Al Qamar Palace located and how do I visit?",
     answer:
-      "Visit House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207 (Sat–Thu, 10:00 AM–10:00 PM), or call/WhatsApp +880 1954-220792.",
+      "The Al Qamar Palace 5.5-katha plot is located at Zam Zam City, Dhaka (only 3km away from Bosila Bridge). Our office for paper inspection and guided plot visits is at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207 (Sat–Thu, 10:00 AM–10:00 PM), or call/WhatsApp +880 1954-220792.",
   },
 ];
 
 export function buildWhatsAppLink(customMessage?: string): string {
   const msg =
     customMessage ??
-    "Assalamu Alaikum, I would like to book a visit and review land records for Al Qamar Palace (5.5 Katha, ৳4,70,000 per share) in Shuchona Model Town.";
+    "Assalamu Alaikum, I would like to book a visit and review land records for Al Qamar Palace (5.5 Katha, Zam Zam City, Dhaka — 3km from Bosila Bridge, ৳4,70,000 per share).";
   return `${SITE_INFO.whatsappUrl}?text=${encodeURIComponent(msg)}`;
 }

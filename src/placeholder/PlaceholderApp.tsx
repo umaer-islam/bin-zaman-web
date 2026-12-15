@@ -20,31 +20,31 @@ const PLACEHOLDER_FAQS = [
   {
     question: "What does Bin Zaman Group offer at Al Qamar Palace?",
     answer:
-      "Bin Zaman Group offers registered 1/30th undivided residential land shares in Al Qamar Palace (5.5-katha plot in Shuchona Model Town, Mohammadpur, Dhaka-1207) at ৳4,70,000 per share (26 allocated, only 4 shares remaining), transferred directly via Saf Kabla deed.",
+      "Bin Zaman Group offers registered 1/30th undivided residential land shares in Al Qamar Palace at Zam Zam City, Dhaka (only 3km away from Bosila Bridge) — a 5.5-katha North/South-facing plot with 25 ft & 30 ft roads, electricity connection, planned 10-storey building (3 flats/floor, approx. 1,200 sq ft each) at ৳4,70,000 per share (only 4 of 30 remaining) via Saf Kabla deed.",
   },
   {
     question: "What is the current share price and remaining share count?",
     answer:
-      "Each undivided share in Al Qamar Palace is priced at ৳4,70,000. Out of 30 total shares, only 4 shares remain open for booking.",
+      "Each undivided share in Al Qamar Palace (Zam Zam City, Dhaka · 3km from Bosila Bridge) is priced at ৳4,70,000 (4.7 Lakh BDT). Out of 30 total shares, 26 are allocated and only 4 shares remain open for booking.",
   },
   {
     question: "Can buyers inspect land records while the website is being updated?",
     answer:
-      "Yes. Buyers and independent legal counsel can inspect CS, SA, RS, BRSA/BS khatians, Namjari mutation, DCR, Khajna receipts, and Bia deeds at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207.",
+      "Yes. Buyers and independent legal counsel can inspect CS, SA, RS, BRSA/BS khatians, Namjari mutation, DCR, Khajna receipts, and Bia deeds at our Mohammadpur office (House 10, Road 04, Shuchona Model Town, Dhaka-1207).",
   },
   {
     question: "How can I reach Bin Zaman Group right now?",
     answer:
-      "Visit Sat–Thu 10:00 AM–10:00 PM at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207, call or WhatsApp +880 1954-220792 (Alt: +880 1840-465778), or email binzamangroup@gmail.com.",
+      "Visit Sat–Thu 10:00 AM–10:00 PM at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207, call or WhatsApp +880 1954-220792 (Alt: +880 1840-465778), or email binzamangroup@gmail.com to arrange a guided Zam Zam City site visit.",
   },
 ] as const;
 
 const HIGHLIGHT_PILLS = [
-  "Project: Al Qamar Palace",
-  "5.5 Katha Plot · Mohammadpur",
-  "Only 4 of 30 Shares Left",
-  "৳4,70,000 / Share",
-  "Saf Kabla Direct Ownership",
+  "Project: Al Qamar Palace · Zam Zam City, Dhaka",
+  "3km From Bosila Bridge · 5.5 Katha",
+  "1,200 Sq Ft · 10-Storey (3 Flats/Floor)",
+  "25 & 30 Ft Roads · North/South Facing",
+  "Only 4 of 30 Shares Left · ৳4,70,000",
 ] as const;
 
 const CARD_STYLE: CSSProperties = {
@@ -204,11 +204,13 @@ export function PlaceholderApp() {
           <p className="ph-rise mx-auto mt-5 max-w-2xl text-base leading-relaxed text-[#475569] sm:text-lg">
             <strong>{SITE_INFO.brandName}</strong> is currently refining our
             full web platform under testing and maintenance. Our Mohammadpur
-            office remains fully open for document inspection, plot walks, and{" "}
+            office remains fully open for document inspection, guided site tours,
+            and{" "}
             <strong className="font-semibold text-[#1e293b]">
-              Al Qamar Palace (5.5 Katha · 4 Shares Left)
+              Al Qamar Palace (Zam Zam City, Dhaka · 3km from Bosila Bridge ·
+              5.5 Katha · 4 Shares Left)
             </strong>{" "}
-            bookings in Shuchona Model Town.
+            bookings.
           </p>
 
           {/* Animated Action Pills */}
@@ -396,8 +398,10 @@ export function PlaceholderApp() {
                 {SITE_INFO.projectName}
               </h2>
               <p className="mt-1 text-sm text-[#547083]">
-                5.5-katha residential land share project in Shuchona Model Town
-                with direct Saf Kabla deed transfer.
+                5.5-katha North/South-facing residential plot in{" "}
+                <strong>Zam Zam City, Dhaka</strong> (only 3km away from Bosila
+                Bridge) with 1,200 sq ft units, 10-storey plan (3 flats/floor),
+                25 ft &amp; 30 ft roads, and electricity.
               </p>
 
               <dl className="mt-5 space-y-2.5 text-sm">

@@ -209,15 +209,15 @@ MagneticButton.displayName = "MagneticButton";
 
 const MarqueeItem = () => (
   <div className="flex items-center space-x-10 px-5">
-    <span>Al Qamar Palace · Shuchona Model Town</span>
+    <span>Al Qamar Palace · Zam Zam City, Dhaka</span>
     <span className="text-[#3b74ad]">✦</span>
-    <span>5.5 Katha · 30 Undivided Shares</span>
+    <span>Only 3km From Bosila Bridge · 5.5 Katha</span>
     <span className="text-[#3b74ad]">✦</span>
-    <span>৳4,70,000 Per Share</span>
+    <span>1,200 Sq Ft · 10-Storey · 3 Flats/Floor</span>
     <span className="text-[#3b74ad]">✦</span>
-    <span>Only 4 Shares Remaining</span>
+    <span>25 &amp; 30 Ft Roads · North/South Facing</span>
     <span className="text-[#3b74ad]">✦</span>
-    <span>Saf Kabla Direct Ownership</span>
+    <span>Only 4 Shares Left · ৳4,70,000</span>
     <span className="text-[#3b74ad]">✦</span>
   </div>
 );
@@ -414,7 +414,7 @@ export function CinematicFooter() {
                     className="text-[#3b74ad] transition-colors group-hover:text-[#233c55]"
                     aria-hidden="true"
                   />
-                  5.5 Katha Project Specs
+                  Al Qamar Palace Specs
                 </MagneticButton>
 
                 <MagneticButton

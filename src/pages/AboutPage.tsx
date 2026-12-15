@@ -54,10 +54,11 @@ export function AboutPage() {
               </p>
               <h3>Document-First Booking Policy</h3>
               <p>
-                Before finalizing any land share reservation at our Shuchona Model
-                Town plot, buyers and their independent legal advisors examine CS, SA,
-                RS, and BS/BRSA khatians, Namjari mutation records, and linked deeds at
-                our Mohammadpur office desk.
+                Before finalizing any land share reservation at Al Qamar Palace in
+                Zam Zam City, Dhaka (3km from Bosila Bridge), buyers and their
+                independent legal advisors examine CS, SA, RS, and BS/BRSA
+                khatians, Namjari mutation records, and linked deeds at our
+                Mohammadpur office desk.
               </p>
             </div>
           </ScrollSettle>
@@ -86,8 +87,10 @@ export function AboutPage() {
                 <div>
                   <h3>Current Active Project</h3>
                   <p>
-                    Al Qamar Palace · 5.5-katha residential plot at Shuchona Model
-                    Town, Mohammadpur, Dhaka-1207 (30 shares total, 4 remaining at{" "}
+                    Al Qamar Palace · 5.5-katha residential plot at Zam Zam City,
+                    Dhaka (only 3km from Bosila Bridge · 1,200 sq ft units,
+                    planned 10-storey building, 3 flats/floor, 25 ft &amp; 30 ft
+                    roads, North/South facing, 4 of 30 shares remaining at{" "}
                     {SITE_INFO.sharePriceFormatted} per share).
                   </p>
                 </div>

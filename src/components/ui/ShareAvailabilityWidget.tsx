@@ -24,7 +24,7 @@ export function ShareAvailabilityWidget({
     <div className="share-widget-stack">
       <MetricSplit
         title="Al Qamar Palace Shares"
-        subtitle="5.5 Katha residential plot · 30 total shares at ৳4,70,000"
+        subtitle="5.5 Katha · Zam Zam City, Dhaka (3km from Bosila Bridge) · ৳4,70,000"
         color="#233c55"
         locale="en-IN"
         metrics={["Sold Shares", "Remaining Shares", "Total Shares"]}

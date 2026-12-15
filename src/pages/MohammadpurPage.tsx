@@ -86,7 +86,8 @@ export function MohammadpurPage() {
               <h2>How Bin Zaman Group&apos;s On-Site Office Works</h2>
               <p>
                 We keep our desk right inside Shuchona Model Town so visitors can
-                walk the 5.5-katha plot and inspect paper copies in the same visit.
+                audit all survey records and depart cleanly with our team for the
+                5.5-katha Zam Zam City, Dhaka plot (3km from Bosila Bridge).
               </p>
             </div>
             <div className="info-cards-stack">
@@ -104,11 +105,12 @@ export function MohammadpurPage() {
               <div className="info-card">
                 <ShieldCheck size={18} aria-hidden="true" />
                 <div>
-                  <h3>Direct Entry into Al Qamar Palace (5.5-Katha Plot)</h3>
+                  <h3>Al Qamar Palace — Zam Zam City, Dhaka (3km from Bosila Bridge)</h3>
                   <p>
-                    4 of 30 shares remain open at {SITE_INFO.sharePriceFormatted} per
-                    share, with direct Saf Kabla Sub-Registry deed transfer in
-                    your own name.
+                    5.5-katha North/South-facing residential plot with 1,200 sq ft
+                    units, planned 10-storey building (3 flats/floor), 25 ft &amp;
+                    30 ft roads, and electricity. 4 of 30 shares remain open at{" "}
+                    {SITE_INFO.sharePriceFormatted} per share via Saf Kabla deed.
                   </p>
                 </div>
               </div>

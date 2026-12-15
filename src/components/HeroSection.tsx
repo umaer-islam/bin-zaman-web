@@ -38,11 +38,12 @@ export function HeroSection() {
                   color="#233c55"
                   strokeWidth={1.6}
                 >
-                  Shuchona Model Town
-                </AnnotationText>
-                . Direct Saf Kabla transfer on a 5.5-katha plot (only{" "}
+                  Zam Zam City, Dhaka
+                </AnnotationText>{" "}
+                (only 3km from Bosila Bridge). 5.5-katha North/South-facing plot ·{" "}
+                1,200 sq ft units · 10-storey plan · only{" "}
                 {SITE_INFO.remainingShares} of {SITE_INFO.totalShares} shares
-                remaining at {SITE_INFO.sharePriceFormatted}).
+                remaining at {SITE_INFO.sharePriceFormatted}.
               </p>
               <div className="btn-row">
                 <a

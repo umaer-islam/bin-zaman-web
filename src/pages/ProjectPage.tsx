@@ -29,10 +29,14 @@ export function ProjectPage() {
   return (
     <article>
       <PageHeader
-        eyebrow="Active Flagship Project · Dhaka-1207"
-        title="Al Qamar Palace — 5.5 Katha Land Share in Shuchona Model Town"
-        summary="Bin Zaman Group's Al Qamar Palace (5.5-katha residential plot in Shuchona Model Town, Mohammadpur, Dhaka-1207) divides ownership into 30 registered Saf Kabla shares at ৳4,70,000 per share, with 26 allocated and only 4 shares remaining."
-        highlights={["Al Qamar Palace", "৳4,70,000 per share", "4 shares remaining"]}
+        eyebrow="Active Flagship Project · Zam Zam City, Dhaka"
+        title="Al Qamar Palace — 5.5 Katha Land Share in Zam Zam City, Dhaka"
+        summary="Bin Zaman Group's Al Qamar Palace (5.5-katha North/South-facing plot in Zam Zam City, Dhaka — only 3km from Bosila Bridge) features 1,200 sq ft units, planned 10-storey building (3 flats/floor), 25 ft & 30 ft roads, electricity connection, and 4 of 30 shares left at ৳4,70,000."
+        highlights={[
+          "Zam Zam City, Dhaka (3km from Bosila Bridge)",
+          "1,200 sq ft · 10-Storey",
+          "4 shares remaining",
+        ]}
         breadcrumbs={[
           { label: "Home", to: "/" },
           { label: "Al Qamar Palace" },
@@ -92,7 +96,7 @@ export function ProjectPage() {
               <a
                 className="btn btn--primary"
                 href={buildWhatsAppLink(
-                  `Assalamu Alaikum Bin Zaman Group, I am interested in ${shareCount} share(s) (${formatBdt(totalAmount)}) in Al Qamar Palace at Shuchona Model Town and would like to inspect documents.`
+                  `Assalamu Alaikum Bin Zaman Group, I am interested in ${shareCount} share(s) (${formatBdt(totalAmount)}) in Al Qamar Palace at Zam Zam City, Dhaka (3km from Bosila Bridge) and would like to inspect documents.`
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -136,9 +140,10 @@ export function ProjectPage() {
               <ShieldCheck size={18} aria-hidden="true" />
               <div>
                 <strong>Final 4 Shares Availability Notice:</strong> 26 of 30
-                undivided shares in Al Qamar Palace are already allocated. The
-                final 4 shares remain available at ৳4,70,000 per share with
-                direct Saf Kabla Sub-Registry deed transfer.
+                undivided shares in Al Qamar Palace (Zam Zam City, Dhaka — only
+                3km from Bosila Bridge) are already allocated. The final 4 shares
+                remain available at ৳4,70,000 per share with direct Saf Kabla
+                Sub-Registry deed transfer.
               </div>
             </div>
           </ScrollSettle>
@@ -153,11 +158,12 @@ export function ProjectPage() {
         <div className="wrap grid grid--top">
           <ScrollSettle className="span-5">
             <div className="section-head">
-              <h2>Plot &amp; On-Site Office Map</h2>
+              <h2>Project Site &amp; Mohammadpur Office Map</h2>
               <p>
-                Our site office sits directly at House 10, Road 04, Shuchona
-                Model Town, Mohammadpur, Dhaka-1207. Walk the 5.5-katha residential
-                plot with our team Sat–Thu from 10:00 AM to 10:00 PM.
+                Review title papers at our Mohammadpur office (House 10, Road
+                04, Shuchona Model Town, Dhaka-1207, Sat–Thu 10:00 AM–10:00 PM)
+                and join a guided site tour to the 5.5-katha Al Qamar Palace
+                plot in Zam Zam City, Dhaka (3km from Bosila Bridge).
               </p>
             </div>
             <ul className="plain-check-list">
