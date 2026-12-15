@@ -27,10 +27,10 @@ export const SITE_INFO = {
   brandName: "Bin Zaman Group",
   tagline: "Where Groundwork Meets Greatness.",
   taglineBn: "সঠিক ভিত্তি, বড় ভবিষ্যৎ",
-  siteUrl: "https://binzamangroup.vercel.app",
+  siteUrl: "https://binzamangroup.com",
   editorialTeam: "Bin Zaman Group Editorial & Advisory Team, Dhaka",
   datePublished: "2026-12-06",
-  dateModified: "2026-12-07",
+  dateModified: "2026-12-15",
   projectName: "Residential Land Share at Shuchona Model Town",
   locationShort: "Shuchona Model Town, Mohammadpur, Dhaka-1207",
   officeAddress:

@@ -3,6 +3,7 @@ import { Route, Routes, useLocation } from "react-router-dom";
 import { Preloader } from "./components/Preloader";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
+import { SITE_INFO } from "./data/site-data";
 import { ROUTE_METAS } from "./data/pages-data";
 import { HomePage } from "./pages/HomePage";
 import { ProjectPage } from "./pages/ProjectPage";
@@ -20,16 +21,18 @@ function RouteEffects() {
   useEffect(() => {
     const meta = ROUTE_METAS[pathname] ?? ROUTE_METAS["/"];
     if (meta) {
+      const targetUrl = `${SITE_INFO.siteUrl}${meta.path === "/" ? "/" : meta.path}`;
       document.title = meta.title;
       const desc = document.querySelector('meta[name="description"]');
       if (desc) desc.setAttribute("content", meta.description);
       const canonical = document.querySelector('link[rel="canonical"]');
-      if (canonical) {
-        canonical.setAttribute(
-          "href",
-          `https://binzamangroup.vercel.app${meta.path === "/" ? "/" : meta.path}`
-        );
-      }
+      if (canonical) canonical.setAttribute("href", targetUrl);
+      const ogUrl = document.querySelector('meta[property="og:url"]');
+      if (ogUrl) ogUrl.setAttribute("content", targetUrl);
+      const ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle) ogTitle.setAttribute("content", meta.title);
+      const ogDesc = document.querySelector('meta[property="og:description"]');
+      if (ogDesc) ogDesc.setAttribute("content", meta.description);
     }
 
     if (hash) {

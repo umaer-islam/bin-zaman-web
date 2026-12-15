@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "Bin Zaman Group",
+  "tagline": "Where Groundwork Meets Greatness.",
+  "tagline_bn": "সঠিক ভিত্তি, বড় ভবিষ্যৎ",
+  "description": "Bin Zaman Group is a residential land share development company in Mohammadpur, Dhaka, Bangladesh focused on document-first buyer verification, direct Saf Kabla registration, and co-owner apartment planning.",
+  "url": "https://binzamangroup.com/",
+  "language": ["en", "bn"],
+  "updated": "2026-12-15",
+  "entity": {
+    "type": "RealEstateAgent",
+    "legal_name": "Bin Zaman Group",
+    "address": "House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207, Bangladesh",
+    "city": "Dhaka",
+    "postal_code": "1207",
+    "country": "BD",
+    "phone": "+880 1954-220792",
+    "alt_phone": "+880 1840-465778",
+    "whatsapp": "https://wa.me/8801954220792",
+    "email": "binzamangroup@gmail.com",
+    "office_hours": "Sat-Thu 10:00 AM-10:00 PM (Friday by appointment)",
+    "facebook": "https://www.facebook.com/binzamangroup"
+  },
+  "flagship_project": {
+    "name": "Residential Land Share at Shuchona Model Town",
+    "url": "https://binzamangroup.com/projects/shuchona-model-town-land-share",
+    "location": "Shuchona Model Town, Mohammadpur, Dhaka-1207",
+    "land_area": "5 Katha",
+    "total_shares": 30,
+    "sold_shares": 5,
+    "remaining_shares": 25,
+    "price_per_share_bdt": 350000,
+    "deed_type": "Saf Kabla (undivided land share ownership)",
+    "early_buyer_offer": "Free Sub-Registry registration for the first 10 buyers who complete full payment"
+  },
+  "routes": [
+    "https://binzamangroup.com/",
+    "https://binzamangroup.com/projects/shuchona-model-town-land-share",
+    "https://binzamangroup.com/land-share-mohammadpur",
+    "https://binzamangroup.com/about",
+    "https://binzamangroup.com/contact",
+    "https://binzamangroup.com/guides/land-share-buying-guide-dhaka",
+    "https://binzamangroup.com/guides/land-document-verification-checklist-bangladesh",
+    "https://binzamangroup.com/guides/land-share-vs-ready-flat-dhaka",
+    "https://binzamangroup.com/faq"
+  ],
+  "discovery": {
+    "llms_txt": "https://binzamangroup.com/llms.txt",
+    "llms_full_txt": "https://binzamangroup.com/llms-full.txt",
+    "faq_json": "https://binzamangroup.com/ai/faq.json",
+    "service_json": "https://binzamangroup.com/ai/service.json",
+    "sitemap_xml": "https://binzamangroup.com/sitemap.xml",
+    "rss_xml": "https://binzamangroup.com/rss.xml"
+  }
+}

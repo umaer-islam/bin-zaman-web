@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "name": "Bin Zaman Group Land Share Services",
+  "provider": "Bin Zaman Group",
+  "url": "https://binzamangroup.com/projects/shuchona-model-town-land-share",
+  "service_area": "Mohammadpur, Dhaka-1207, Bangladesh",
+  "updated": "2026-12-15",
+  "capabilities": [
+    {
+      "name": "Undivided Residential Land Share Allocation",
+      "description": "Allocation of 30 registered undivided land shares across a 5-katha residential plot in Shuchona Model Town, Mohammadpur, Dhaka-1207 at 3,50,000 BDT per share.",
+      "url": "https://binzamangroup.com/projects/shuchona-model-town-land-share"
+    },
+    {
+      "name": "Open Land Record & Title Inspection",
+      "description": "In-person inspection of CS, SA, RS, and BS/BRSA khatiyans, Namjari mutation, DCR receipts, Khajna tax receipts, Mouza Map, and Bia deed chain at House 10, Road 04.",
+      "url": "https://binzamangroup.com/guides/land-document-verification-checklist-bangladesh"
+    },
+    {
+      "name": "Direct Saf Kabla Sub-Registry Transfer",
+      "description": "Direct Sub-Registry Saf Kabla deed registration in each buyer's name, with free registration for the first 10 buyers on full payment.",
+      "url": "https://binzamangroup.com/guides/land-share-buying-guide-dhaka"
+    },
+    {
+      "name": "Site Visit & Office Consultation Scheduling",
+      "description": "Direct site walk and legal verification appointments at House 10, Road 04, Shuchona Model Town, Dhaka-1207 via WhatsApp or phone (+880 1954-220792).",
+      "url": "https://binzamangroup.com/contact"
+    }
+  ]
+}

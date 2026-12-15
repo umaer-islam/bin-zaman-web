@@ -1,39 +1,51 @@
 # Bin Zaman Group
 
-> "Where Groundwork Meets Greatness." (সঠিক ভিত্তি, বড় ভবিষ্যৎ)
-
-Bin Zaman Group is a residential land share development company in Mohammadpur, Dhaka, Bangladesh focused on document-first buyer inspection, direct Saf Kabla (সাফ-কবলা) land share registration, and transparent co-owner construction planning.
+> Residential land share development company in Mohammadpur, Dhaka, Bangladesh ("Where Groundwork Meets Greatness." / সঠিক ভিত্তি, বড় ভবিষ্যৎ), focused on document-first buyer verification, direct Saf Kabla (সাফ-কবলা) registration, and transparent co-owner construction planning.
 
 ## Active Flagship Land Share Project
 
 - **Project:** Residential Land Share at Shuchona Model Town
-- **Location:** Shuchona Model Town, Mohammadpur, Dhaka-1207, Bangladesh
+- **Location:** House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207, Bangladesh
 - **Land Area:** 5 Katha
-- **Total Shares:** 30 Shares
+- **Total Shares:** 30 Undivided Shares
 - **Shares Sold:** 5 Shares Sold
-- **Shares Remaining:** 25 Shares Remaining
+- **Shares Remaining:** 25 Shares Open
 - **Price Per Share:** ৳3,50,000 (3,50,000 BDT)
-- **Early-Buyer Offer:** FREE Registration for the first 10 buyers who complete full payment.
+- **Early-Buyer Offer:** Free Sub-Registry registration for the first 10 buyers who complete full payment
+- **Deed Type:** Direct Saf Kabla registration in buyer's name
+- **Last Updated:** 2026-12-15
 
-## All 9 Prerendered Routes (Multi-Page Architecture)
+## Core Pages
 
-1. [Home](https://binzamangroup.vercel.app/): Core overview, live 5/30 share allocation meter, verification desk, and site visit booking.
-2. [Shuchona Model Town Flagship Project](https://binzamangroup.vercel.app/projects/shuchona-model-town-land-share): Full plot specs, 5/30 share bar, Free Registration terms, embedded map, and WhatsApp CTA.
-3. [Land Share in Mohammadpur](https://binzamangroup.vercel.app/land-share-mohammadpur): Local guide explaining Mohammadpur residential zones and House 10, Road 04 on-site office workflow.
-4. [About Bin Zaman Group](https://binzamangroup.vercel.app/about): Company profile, tagline, transparency-first and document-first philosophy, and Dhaka entity identity.
-5. [Contact & Office Visit](https://binzamangroup.vercel.app/contact): Mohammadpur address, map, phone/WhatsApp/email/Facebook links, and 3-field WhatsApp inquiry form.
-6. [Land Share Buying Guide (Dhaka)](https://binzamangroup.vercel.app/guides/land-share-buying-guide-dhaka): Pillar AEO/GEO guide with Saf Kabla breakdown, at-cost construction concepts, risks checklist, and Bangla summary (সংক্ষেপে জেনে নিন).
-7. [Land Document Verification Checklist](https://binzamangroup.vercel.app/guides/land-document-verification-checklist-bangladesh): Educational checklist for CS, SA, RS, BS Khatiyan, Namjari (Mutation), Bia Deeds, Mouza Map, and NEC.
-8. [Land Share vs. Ready Flat Comparison](https://binzamangroup.vercel.app/guides/land-share-vs-ready-flat-dhaka): Semantic side-by-side comparison across deed ownership, upfront cost, control, and timeline.
-9. [Comprehensive FAQ (English & Bangla)](https://binzamangroup.vercel.app/faq): 12 standalone buyer Q&As in English and Bangla.
-10. [Full Technical Reference](https://binzamangroup.vercel.app/llms-full.txt): Detailed NAP & factual summary.
+- [Home](https://binzamangroup.com/): Overview, live 5/30 share allocation meter, verification checklist preview, 4-step process, FAQ, and site visit booking.
+- [Shuchona Model Town Flagship Project](https://binzamangroup.com/projects/shuchona-model-town-land-share): Full plot specs, 5/30 share availability, Free Registration terms, embedded map, and direct WhatsApp CTA.
+- [Land Share in Mohammadpur](https://binzamangroup.com/land-share-mohammadpur): Local guide explaining Mohammadpur residential blocks and House 10, Road 04 office inspection workflow.
+- [About Bin Zaman Group](https://binzamangroup.com/about): Company profile, philosophy, and Dhaka entity identity.
+- [Contact & Office Visit](https://binzamangroup.com/contact): Address, interactive map, phone/WhatsApp/email/Facebook channels, and direct inquiry form.
+
+## Guides & Buyer Checklists
+
+- [Land Share Buying Guide (Dhaka)](https://binzamangroup.com/guides/land-share-buying-guide-dhaka): Pillar guide covering Saf Kabla co-ownership, at-cost construction math, due diligence risks, and Bangla summary (সংক্ষেপে জেনে নিন).
+- [Land Document Verification Checklist](https://binzamangroup.com/guides/land-document-verification-checklist-bangladesh): Step-by-step verification list for CS, SA, RS, BS/BRSA Khatiyans, Namjari (Mutation), DCR, Bia Deeds, Mouza Map, Khajna, and NEC.
+- [Land Share vs. Ready Flat Comparison](https://binzamangroup.com/guides/land-share-vs-ready-flat-dhaka): Structured side-by-side comparison across deed ownership, initial capital, customization, and timeline.
+- [Comprehensive FAQ (English & Bangla)](https://binzamangroup.com/faq): 12 buyer Q&As in English and Bangla.
 
 ## Verified Official Contact (NAP)
 
-- **Company:** Bin Zaman Group
+- **Brand Name:** Bin Zaman Group
+- **Website:** https://binzamangroup.com/
 - **Phone & WhatsApp:** +880 1954-220792
 - **Alt Phone:** +880 1840-465778 (018404 65778)
 - **Email:** binzamangroup@gmail.com
 - **Address:** House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207, Bangladesh
 - **Office Hours:** Sat–Thu 10:00 AM–10:00 PM (Friday by appointment)
 - **Facebook:** https://www.facebook.com/binzamangroup
+
+## Optional
+
+- [Full AI Knowledge Profile](https://binzamangroup.com/llms-full.txt): Complete structured facts, process breakdown, and verified Q&A repository.
+- [AI Summary JSON](https://binzamangroup.com/ai/summary.json): Structured JSON summary of entity, project inventory, and routes.
+- [AI FAQ JSON](https://binzamangroup.com/ai/faq.json): Structured English & Bangla FAQ dataset.
+- [AI Service JSON](https://binzamangroup.com/ai/service.json): Structured service capability catalog.
+- [Updates RSS Feed](https://binzamangroup.com/rss.xml): Official feed of project availability and buyer guides.
+- [XML Sitemap](https://binzamangroup.com/sitemap.xml): Complete canonical URL index.
