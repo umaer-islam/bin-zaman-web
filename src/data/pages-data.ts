@@ -21,19 +21,19 @@ export const ROUTE_METAS: Record<string, RouteMeta> = {
     path: "/",
     title: "Bin Zaman Group | Residential Land Shares in Mohammadpur, Dhaka",
     description:
-      "Registered 5-katha residential land shares at Al Qamar Palace in Shuchona Model Town, Mohammadpur. Only 4 of 30 shares open at ৳4,70,000 per share.",
+      "Registered 5.5-katha residential land shares at Al Qamar Palace in Shuchona Model Town, Mohammadpur. Only 4 of 30 shares open at ৳4,70,000 per share.",
     keywords:
-      "Bin Zaman Group, Every Great future starts with land, Al Qamar Palace, Land Share Bangladesh, Land Share Mohammadpur Dhaka, Shuchona Model Town Land Share, 5 Katha Plot Dhaka-1207, 4.7 Lakh BDT Land Share, Saf Kabla Registration",
+      "Bin Zaman Group, Every Great future starts with land, Al Qamar Palace, Land Share Bangladesh, Land Share Mohammadpur Dhaka, Shuchona Model Town Land Share, 5.5 Katha Plot Dhaka-1207, 4.7 Lakh BDT Land Share, Saf Kabla Registration",
     schemaType: "Home",
     breadcrumbName: "Home",
   },
   "/projects/shuchona-model-town-land-share": {
     path: "/projects/shuchona-model-town-land-share",
-    title: "Al Qamar Palace — 5 Katha Land Share in Mohammadpur | Bin Zaman Group",
+    title: "Al Qamar Palace — 5.5 Katha Land Share in Mohammadpur | Bin Zaman Group",
     description:
-      "Specs & share availability for Al Qamar Palace in Shuchona Model Town, Mohammadpur: 5 Katha plot, 26 of 30 shares sold, 4 remaining at ৳4,70,000 per share.",
+      "Specs & share availability for Al Qamar Palace in Shuchona Model Town, Mohammadpur: 5.5 Katha plot, 26 of 30 shares sold, 4 remaining at ৳4,70,000 per share.",
     keywords:
-      "Al Qamar Palace, Shuchona Model Town Land Share, Mohammadpur 5 Katha Plot Share, 4.7 Lakh Land Share Dhaka, Bin Zaman Group Project, Dhaka-1207 Land Share",
+      "Al Qamar Palace, Shuchona Model Town Land Share, Mohammadpur 5.5 Katha Plot Share, 4.7 Lakh Land Share Dhaka, Bin Zaman Group Project, Dhaka-1207 Land Share",
     schemaType: "RealEstateListing",
     breadcrumbName: "Al Qamar Palace",
   },
@@ -207,13 +207,13 @@ export const ALL_FAQ_QUESTIONS: readonly QuestionItem[] = [
   {
     question: "What does one land share include at Al Qamar Palace?",
     answer:
-      "Each share transfers a registered 1/30th undivided ownership stake in Al Qamar Palace (5-katha residential plot at Shuchona Model Town, Mohammadpur, Dhaka-1207) directly into your name via Saf Kabla deed.",
+      "Each share transfers a registered 1/30th undivided ownership stake in Al Qamar Palace (5.5-katha residential plot at Shuchona Model Town, Mohammadpur, Dhaka-1207) directly into your name via Saf Kabla deed.",
     lang: "en",
   },
   {
     question: "What is the price per share and current availability?",
     answer:
-      "Each undivided land share in Al Qamar Palace is priced at ৳4,70,000. Out of 30 total shares in the 5-katha plot, 26 shares have been allocated and only 4 shares remain open.",
+      "Each undivided land share in Al Qamar Palace is priced at ৳4,70,000. Out of 30 total shares in the 5.5-katha plot, 26 shares have been allocated and only 4 shares remain open.",
     lang: "en",
   },
   {
@@ -255,7 +255,7 @@ export const ALL_FAQ_QUESTIONS: readonly QuestionItem[] = [
   {
     question: "জমির শেয়ার কী এবং আল কামার প্যালেস (Al Qamar Palace) প্রকল্পে কীভাবে কাজ করে?",
     answer:
-      "জমির শেয়ার হলো একটি আবাসিক প্লটের নির্দিষ্ট অংশের যৌথ কিন্তু আইনিভাবে নিবন্ধিত মালিকানা। মোহাম্মদপুরের শুচনা মডেল টাউনে ৫ কাঠার আল কামার প্যালেস প্রকল্পটি ৩০টি শেয়ারে বিভক্ত, যেখানে প্রতি শেয়ার ৳৪,৭০,০০০ টাকা, বর্তমানে মাত্র ৪টি শেয়ার বাকি রয়েছে এবং ক্রেতার নামে সরাসরি সাফ-কবলা দলিল হয়।",
+      "জমির শেয়ার হলো একটি আবাসিক প্লটের নির্দিষ্ট অংশের যৌথ কিন্তু আইনিভাবে নিবন্ধিত মালিকানা। মোহাম্মদপুরের শুচনা মডেল টাউনে ৫.৫ কাঠার আল কামার প্যালেস প্রকল্পটি ৩০টি শেয়ারে বিভক্ত, যেখানে প্রতি শেয়ার ৳৪,৭০,০০০ টাকা, বর্তমানে মাত্র ৪টি শেয়ার বাকি রয়েছে এবং ক্রেতার নামে সরাসরি সাফ-কবলা দলিল হয়।",
     lang: "bn",
   },
   {
@@ -284,7 +284,7 @@ export const SITE_ROUTE_HUB = [
     links: [
       { label: "Homepage Overview", to: "/" },
       {
-        label: "Al Qamar Palace (5 Katha)",
+        label: "Al Qamar Palace (5.5 Katha)",
         to: "/projects/shuchona-model-town-land-share",
       },
       { label: "Land Share Mohammadpur", to: "/land-share-mohammadpur" },

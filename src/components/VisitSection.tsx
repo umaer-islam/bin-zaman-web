@@ -35,7 +35,7 @@ export function VisitSection() {
           <div className="section-head">
             <h2 id="visit-h">Book a plot and record review</h2>
             <p>
-              Schedule your visit to review the 5-katha site and title folder at
+              Schedule your visit to review the 5.5-katha site and title folder at
               Shuchona Model Town, Mohammadpur.
             </p>
           </div>

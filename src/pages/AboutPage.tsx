@@ -86,7 +86,7 @@ export function AboutPage() {
                 <div>
                   <h3>Current Active Project</h3>
                   <p>
-                    Al Qamar Palace · 5-katha residential plot at Shuchona Model
+                    Al Qamar Palace · 5.5-katha residential plot at Shuchona Model
                     Town, Mohammadpur, Dhaka-1207 (30 shares total, 4 remaining at{" "}
                     {SITE_INFO.sharePriceFormatted} per share).
                   </p>

@@ -67,7 +67,7 @@ export function ChecklistGuidePage() {
               <div>
                 <h3>Inspect Files in Person at Mohammadpur</h3>
                 <p>
-                  For our active 5-katha plot at Shuchona Model Town, buyers may
+                  For our active 5.5-katha plot at Shuchona Model Town, buyers may
                   bring their advocate directly to{" "}
                   <strong>House 10, Road 04</strong> to audit copies of the active
                   survey and mutation files.

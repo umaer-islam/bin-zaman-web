@@ -71,7 +71,7 @@ const PLACEHOLDER_LLMS = `# Bin Zaman Group
 - **Website Status:** Launching soon (testing and maintenance in progress; official contact, plot specs, and verification desk remain active offline and via phone/WhatsApp)
 - **Active Flagship Project:** Al Qamar Palace
 - **Location:** House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207, Bangladesh
-- **Land Area:** 5 Katha
+- **Land Area:** 5.5 Katha
 - **Total Shares:** 30 Undivided Shares (26 Sold, Only 4 Remaining)
 - **Price Per Share:** ৳4,70,000 (4,70,000 BDT)
 - **Deed Type:** Direct Saf Kabla (সাফ-কবলা) registration in buyer's name
@@ -79,7 +79,7 @@ const PLACEHOLDER_LLMS = `# Bin Zaman Group
 
 ## Live Pages & Official Links
 
-- [Official Landing Page](${BASE_URL}/): Live brand identity, Mohammadpur office hours, direct WhatsApp/phone/email contact, flagship 5-katha offer details, and verified buyer FAQs.
+- [Official Landing Page](${BASE_URL}/): Live brand identity, Mohammadpur office hours, direct WhatsApp/phone/email contact, flagship 5.5-katha offer details, and verified buyer FAQs.
 - [OpenStreetMap Directions](https://www.openstreetmap.org/search?query=Road%2004%20Shuchona%20Model%20Town%20Mohammadpur%20Dhaka): Physical site location in Shuchona Model Town, Mohammadpur, Dhaka-1207.
 - [Official Facebook Page](https://www.facebook.com/binzamangroup): Direct social updates and announcements.
 
@@ -114,7 +114,7 @@ Web Status: Full website under testing and maintenance; active placeholder page 
 
 ## 1. Entity Overview
 
-Bin Zaman Group operates in Mohammadpur, Dhaka, Bangladesh ("Every Great future starts with land" / প্রতিটি বড় ভবিষ্যতের শুরু জমি দিয়েই), focusing on registered residential land share ownership (\`land share\` / \`flat share\` model). Buyers acquire proportional undivided shares of a verified 5-katha residential plot directly via Saf Kabla registration and jointly plan multi-storey apartment construction afterward. While our full web application is under active testing and maintenance, buyers can inspect all CS, SA, RS, BRSA/BS khatians, Namjari mutation, DCR, Khajna receipts, and Bia deeds in person at our Mohammadpur office.
+Bin Zaman Group operates in Mohammadpur, Dhaka, Bangladesh ("Every Great future starts with land" / প্রতিটি বড় ভবিষ্যতের শুরু জমি দিয়েই), focusing on registered residential land share ownership (\`land share\` / \`flat share\` model). Buyers acquire proportional undivided shares of a verified 5.5-katha residential plot directly via Saf Kabla registration and jointly plan multi-storey apartment construction afterward. While our full web application is under active testing and maintenance, buyers can inspect all CS, SA, RS, BRSA/BS khatians, Namjari mutation, DCR, Khajna receipts, and Bia deeds in person at our Mohammadpur office.
 
 ## 2. Verified Official Contact Information (NAP)
 
@@ -137,7 +137,7 @@ Bin Zaman Group operates in Mohammadpur, Dhaka, Bangladesh ("Every Great future 
 | --- | --- |
 | Project | Al Qamar Palace |
 | Location | Shuchona Model Town, Mohammadpur, Dhaka-1207 |
-| Total Land Area | 5 Katha |
+| Total Land Area | 5.5 Katha |
 | Total Shares | 30 Undivided Shares |
 | Shares Sold | 26 Shares Sold |
 | Shares Remaining | 4 Shares Remaining |
@@ -147,7 +147,7 @@ Bin Zaman Group operates in Mohammadpur, Dhaka, Bangladesh ("Every Great future 
 ## 4. Verified Buyer Questions & Answers
 
 **Q: What does Bin Zaman Group offer at Al Qamar Palace?**  
-A: Bin Zaman Group offers registered 1/30th undivided residential land shares in Al Qamar Palace (5-katha plot in Shuchona Model Town, Mohammadpur, Dhaka-1207) at ৳4,70,000 per share (26 allocated, only 4 shares remaining), transferred directly via Saf Kabla deed.
+A: Bin Zaman Group offers registered 1/30th undivided residential land shares in Al Qamar Palace (5.5-katha plot in Shuchona Model Town, Mohammadpur, Dhaka-1207) at ৳4,70,000 per share (26 allocated, only 4 shares remaining), transferred directly via Saf Kabla deed.
 
 **Q: What is the current share price and remaining share count?**  
 A: Each undivided share in Al Qamar Palace is priced at ৳4,70,000. Out of 30 total shares, only 4 shares remain open for booking.
@@ -209,7 +209,7 @@ const PLACEHOLDER_SUMMARY_JSON = {
   flagship_project: {
     name: "Al Qamar Palace",
     location: "Shuchona Model Town, Mohammadpur, Dhaka-1207",
-    land_area: "5 Katha",
+    land_area: "5.5 Katha",
     total_shares: 30,
     sold_shares: 26,
     remaining_shares: 4,
@@ -237,7 +237,7 @@ const PLACEHOLDER_FAQ_JSON = {
     {
       question: "What does Bin Zaman Group offer at Al Qamar Palace?",
       answer:
-        "Bin Zaman Group offers registered 1/30th undivided residential land shares in Al Qamar Palace (5-katha plot in Shuchona Model Town, Mohammadpur, Dhaka-1207) at ৳4,70,000 per share (26 allocated, only 4 shares remaining), transferred directly via Saf Kabla deed.",
+        "Bin Zaman Group offers registered 1/30th undivided residential land shares in Al Qamar Palace (5.5-katha plot in Shuchona Model Town, Mohammadpur, Dhaka-1207) at ৳4,70,000 per share (26 allocated, only 4 shares remaining), transferred directly via Saf Kabla deed.",
       lang: "en",
     },
     {
@@ -280,7 +280,7 @@ const PLACEHOLDER_SERVICE_JSON = {
     {
       name: "Undivided Residential Land Share Allocation",
       description:
-        "Allocation of 30 registered undivided land shares in Al Qamar Palace (5-katha residential plot in Shuchona Model Town, Mohammadpur, Dhaka-1207) at 4,70,000 BDT per share (only 4 shares remaining).",
+        "Allocation of 30 registered undivided land shares in Al Qamar Palace (5.5-katha residential plot in Shuchona Model Town, Mohammadpur, Dhaka-1207) at 4,70,000 BDT per share (only 4 shares remaining).",
       url: `${BASE_URL}/`,
     },
     {
@@ -311,7 +311,7 @@ const PLACEHOLDER_RSS = `<?xml version="1.0" encoding="UTF-8"?>
     <title>Bin Zaman Group — Residential Land Shares (Mohammadpur, Dhaka)</title>
     <link>${BASE_URL}/</link>
     <atom:link href="${BASE_URL}/rss.xml" rel="self" type="application/rss+xml" />
-    <description>Every Great future starts with land — Official company updates, Al Qamar Palace Shuchona Model Town 5 Katha residential land share availability, and contact notices from Bin Zaman Group.</description>
+    <description>Every Great future starts with land — Official company updates, Al Qamar Palace Shuchona Model Town 5.5 Katha residential land share availability, and contact notices from Bin Zaman Group.</description>
     <language>en</language>
     <webMaster>binzamangroup@gmail.com (Umaer Islam | Full Stack Web Developer — https://umaerislam.com/)</webMaster>
     <lastBuildDate>Wed, 16 Dec 2026 01:30:00 +0600</lastBuildDate>
@@ -320,7 +320,7 @@ const PLACEHOLDER_RSS = `<?xml version="1.0" encoding="UTF-8"?>
       <link>${BASE_URL}/</link>
       <guid>${BASE_URL}/#shuchona-land-share</guid>
       <pubDate>Wed, 16 Dec 2026 01:41:00 +0600</pubDate>
-      <description>Full web experience under testing and maintenance. Visit House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207 Sat–Thu 10 AM–10 PM or call +880 1954-220792 for Al Qamar Palace 5 Katha land share inspection (৳4,70,000 per share, only 4 of 30 shares remaining).</description>
+      <description>Full web experience under testing and maintenance. Visit House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207 Sat–Thu 10 AM–10 PM or call +880 1954-220792 for Al Qamar Palace 5.5 Katha land share inspection (৳4,70,000 per share, only 4 of 30 shares remaining).</description>
     </item>
   </channel>
 </rss>

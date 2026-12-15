@@ -40,7 +40,7 @@ export function HeroSection() {
                 >
                   Shuchona Model Town
                 </AnnotationText>
-                . Direct Saf Kabla transfer on a 5-katha plot (only{" "}
+                . Direct Saf Kabla transfer on a 5.5-katha plot (only{" "}
                 {SITE_INFO.remainingShares} of {SITE_INFO.totalShares} shares
                 remaining at {SITE_INFO.sharePriceFormatted}).
               </p>

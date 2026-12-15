@@ -211,7 +211,7 @@ const MarqueeItem = () => (
   <div className="flex items-center space-x-10 px-5">
     <span>Al Qamar Palace · Shuchona Model Town</span>
     <span className="text-[#3b74ad]">✦</span>
-    <span>5 Katha · 30 Undivided Shares</span>
+    <span>5.5 Katha · 30 Undivided Shares</span>
     <span className="text-[#3b74ad]">✦</span>
     <span>৳4,70,000 Per Share</span>
     <span className="text-[#3b74ad]">✦</span>
@@ -414,7 +414,7 @@ export function CinematicFooter() {
                     className="text-[#3b74ad] transition-colors group-hover:text-[#233c55]"
                     aria-hidden="true"
                   />
-                  5 Katha Project Specs
+                  5.5 Katha Project Specs
                 </MagneticButton>
 
                 <MagneticButton

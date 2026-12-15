@@ -23,7 +23,7 @@ export function SharesSection() {
           <div className="section-head">
             <h2 id="shares-h">Shares in Al Qamar Palace</h2>
             <p>
-              5-katha residential plot in Shuchona Model Town with transparent{" "}
+              5.5-katha residential plot in Shuchona Model Town with transparent{" "}
               {SITE_INFO.soldShares}/{SITE_INFO.totalShares} share allocation and{" "}
               {SITE_INFO.remainingShares} shares remaining at{" "}
               {SITE_INFO.sharePriceFormatted}.{" "}

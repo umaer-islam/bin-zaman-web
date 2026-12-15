@@ -43,7 +43,7 @@ export function BuyingGuidePage() {
                 receives an individual registered <strong>Saf Kabla</strong>{" "}
                 transfer deed from the local Sub-Registry office reflecting
                 their proportional undivided share (for example, 1/30th of a
-                5-katha residential plot in Mohammadpur).
+                5.5-katha residential plot in Mohammadpur).
               </p>
 
               <h2>Understanding Construction-at-Cost Math</h2>
@@ -93,7 +93,7 @@ export function BuyingGuidePage() {
                   <span>
                     <strong>Confirm exact share count &amp; unit rules:</strong>{" "}
                     Verify how many total shares exist on the plot (e.g., 30 shares
-                    on 5 Katha) and how residential floors map to co-owners.
+                    on 5.5 Katha) and how residential floors map to co-owners.
                   </span>
                 </li>
               </ul>
@@ -126,7 +126,7 @@ export function BuyingGuidePage() {
               </div>
               <p>
                 জমির শেয়ার পদ্ধতিতে একজন ক্রেতা সরাসরি সাব-রেজিস্ট্রি অফিসের
-                মাধ্যমে নির্দিষ্ট আবাসিক জমির অংশীদারিত্ব (যেমন: ৫ কাঠায় ৩০
+                মাধ্যমে নির্দিষ্ট আবাসিক জমির অংশীদারিত্ব (যেমন: ৫.৫ কাঠায় ৩০
                 ভাগের ১ ভাগ) নিজ নামে <strong>সাফ-কবলা দলিল</strong> করে নেন।
               </p>
               <ul>

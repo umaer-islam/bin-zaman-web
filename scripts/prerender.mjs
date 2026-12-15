@@ -108,7 +108,7 @@ const LISTING_NODE = {
   "@id": `${BASE_URL}/projects/shuchona-model-town-land-share#listing`,
   name: "Al Qamar Palace",
   description:
-    "Al Qamar Palace 5 Katha residential plot in Shuchona Model Town, Mohammadpur, Dhaka-1207 divided into 30 undivided shares (26 sold, only 4 remaining) at ৳4,70,000 per share via direct Saf Kabla registration.",
+    "Al Qamar Palace 5.5 Katha residential plot in Shuchona Model Town, Mohammadpur, Dhaka-1207 divided into 30 undivided shares (26 sold, only 4 remaining) at ৳4,70,000 per share via direct Saf Kabla registration.",
   url: `${BASE_URL}/projects/shuchona-model-town-land-share`,
   image: `${BASE_URL}/og-image.png`,
   address: {
@@ -130,7 +130,7 @@ const LISTING_NODE = {
 const HOME_FAQS = [
   {
     q: "What does one Al Qamar Palace land share include?",
-    a: "Each share transfers a registered 1/30th undivided ownership stake in Al Qamar Palace (5-katha plot at Shuchona Model Town, Mohammadpur, Dhaka-1207) directly in your name via Saf Kabla deed.",
+    a: "Each share transfers a registered 1/30th undivided ownership stake in Al Qamar Palace (5.5-katha plot at Shuchona Model Town, Mohammadpur, Dhaka-1207) directly in your name via Saf Kabla deed.",
   },
   {
     q: "What is the current share price and availability?",
@@ -157,11 +157,11 @@ const HOME_FAQS = [
 const ALL_FAQS = [
   {
     q: "What does one land share include at Al Qamar Palace?",
-    a: "Each share transfers a registered 1/30th undivided ownership stake in Al Qamar Palace (5-katha residential plot at Shuchona Model Town, Mohammadpur, Dhaka-1207) directly into your name via Saf Kabla deed.",
+    a: "Each share transfers a registered 1/30th undivided ownership stake in Al Qamar Palace (5.5-katha residential plot at Shuchona Model Town, Mohammadpur, Dhaka-1207) directly into your name via Saf Kabla deed.",
   },
   {
     q: "What is the price per share and current availability?",
-    a: "Each undivided land share in Al Qamar Palace is priced at ৳4,70,000. Out of 30 total shares in the 5-katha plot, 26 shares have been allocated and only 4 shares remain open.",
+    a: "Each undivided land share in Al Qamar Palace is priced at ৳4,70,000. Out of 30 total shares in the 5.5-katha plot, 26 shares have been allocated and only 4 shares remain open.",
   },
   {
     q: "How is Saf Kabla deed registration completed for the remaining 4 shares?",
@@ -189,7 +189,7 @@ const ALL_FAQS = [
   },
   {
     q: "জমির শেয়ার কী এবং আল কামার প্যালেস (Al Qamar Palace) প্রকল্পে কীভাবে কাজ করে?",
-    a: "জমির শেয়ার হলো একটি আবাসিক প্লটের নির্দিষ্ট অংশের যৌথ কিন্তু আইনিভাবে নিবন্ধিত মালিকানা। মোহাম্মদপুরের শুচনা মডেল টাউনে ৫ কাঠার আল কামার প্যালেস প্রকল্পটি ৩০টি শেয়ারে বিভক্ত, যেখানে প্রতি শেয়ার ৳৪,৭০,০০০ টাকা, বর্তমানে মাত্র ৪টি শেয়ার বাকি রয়েছে এবং ক্রেতার নামে সরাসরি সাফ-কবলা দলিল হয়।",
+    a: "জমির শেয়ার হলো একটি আবাসিক প্লটের নির্দিষ্ট অংশের যৌথ কিন্তু আইনিভাবে নিবন্ধিত মালিকানা। মোহাম্মদপুরের শুচনা মডেল টাউনে ৫.৫ কাঠার আল কামার প্যালেস প্রকল্পটি ৩০টি শেয়ারে বিভক্ত, যেখানে প্রতি শেয়ার ৳৪,৭০,০০০ টাকা, বর্তমানে মাত্র ৪টি শেয়ার বাকি রয়েছে এবং ক্রেতার নামে সরাসরি সাফ-কবলা দলিল হয়।",
   },
   {
     q: "সাফ-কবলা দলিল ও নামজারি কবে এবং কীভাবে হয়?",
@@ -211,9 +211,9 @@ const ROUTES = [
     visibleName: "Residential land shares in Mohammadpur",
     title: "Bin Zaman Group | Residential Land Shares in Mohammadpur, Dhaka",
     description:
-      "Registered 5-katha residential land shares at Al Qamar Palace in Shuchona Model Town, Mohammadpur. Only 4 of 30 shares open at ৳4,70,000 per share.",
+      "Registered 5.5-katha residential land shares at Al Qamar Palace in Shuchona Model Town, Mohammadpur. Only 4 of 30 shares open at ৳4,70,000 per share.",
     keywords:
-      "Bin Zaman Group, Every Great future starts with land, Al Qamar Palace, Land Share Bangladesh, Land Share Mohammadpur Dhaka, Shuchona Model Town Land Share, 5 Katha Plot Dhaka-1207, 4.7 Lakh BDT Land Share, Saf Kabla Registration",
+      "Bin Zaman Group, Every Great future starts with land, Al Qamar Palace, Land Share Bangladesh, Land Share Mohammadpur Dhaka, Shuchona Model Town Land Share, 5.5 Katha Plot Dhaka-1207, 4.7 Lakh BDT Land Share, Saf Kabla Registration",
     breadcrumbs: [{ name: "Home", url: `${BASE_URL}/` }],
     extraNodes: [
       LISTING_NODE,
@@ -229,13 +229,13 @@ const ROUTES = [
   },
   {
     path: "/projects/shuchona-model-town-land-share",
-    visibleName: "Al Qamar Palace — 5 Katha Land Share in Shuchona Model Town",
+    visibleName: "Al Qamar Palace — 5.5 Katha Land Share in Shuchona Model Town",
     title:
-      "Al Qamar Palace — 5 Katha Land Share in Mohammadpur | Bin Zaman Group",
+      "Al Qamar Palace — 5.5 Katha Land Share in Mohammadpur | Bin Zaman Group",
     description:
-      "Specs & share availability for Al Qamar Palace in Shuchona Model Town, Mohammadpur: 5 Katha plot, 26 of 30 shares sold, 4 remaining at ৳4,70,000 per share.",
+      "Specs & share availability for Al Qamar Palace in Shuchona Model Town, Mohammadpur: 5.5 Katha plot, 26 of 30 shares sold, 4 remaining at ৳4,70,000 per share.",
     keywords:
-      "Al Qamar Palace, Shuchona Model Town Land Share, Mohammadpur 5 Katha Plot Share, 4.7 Lakh Land Share Dhaka, Bin Zaman Group Project",
+      "Al Qamar Palace, Shuchona Model Town Land Share, Mohammadpur 5.5 Katha Plot Share, 4.7 Lakh Land Share Dhaka, Bin Zaman Group Project",
     breadcrumbs: [
       { name: "Home", url: `${BASE_URL}/` },
       {

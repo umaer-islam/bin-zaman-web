@@ -47,7 +47,7 @@ export const SITE_INFO = {
   email: "binzamangroup@gmail.com",
   facebookUrl: "https://www.facebook.com/binzamangroup",
   primaryCta: "Book a visit",
-  plotArea: "5 Katha",
+  plotArea: "5.5 Katha",
   totalShares: 30,
   soldShares: 26,
   remainingShares: 4,
@@ -72,8 +72,8 @@ export const PROJECT_ROWS: readonly ProjectRow[] = [
   },
   {
     label: "Plot area",
-    detail: "5 Katha residential plot under Al Qamar Palace",
-    value: "5 Katha",
+    detail: "5.5 Katha residential plot under Al Qamar Palace",
+    value: "5.5 Katha",
   },
   {
     label: "Share allocation",
@@ -120,7 +120,7 @@ export const PROCESS_ROWS: readonly ProcessStep[] = [
     step: "01 Visit the plot",
     title: "Inspect House 10, Road 04 & Shuchona plot",
     summary:
-      "Walk the 5-katha residential land in Mohammadpur and check surrounding road access.",
+      "Walk the 5.5-katha residential land in Mohammadpur and check surrounding road access.",
     timing: "Step 1",
   },
   {
@@ -150,7 +150,7 @@ export const HOME_QUESTIONS: readonly QuestionItem[] = [
   {
     question: "What does one Al Qamar Palace land share include?",
     answer:
-      "Each share transfers a registered 1/30th undivided ownership stake in Al Qamar Palace (5-katha plot at Shuchona Model Town, Mohammadpur, Dhaka-1207) directly in your name via Saf Kabla deed.",
+      "Each share transfers a registered 1/30th undivided ownership stake in Al Qamar Palace (5.5-katha plot at Shuchona Model Town, Mohammadpur, Dhaka-1207) directly in your name via Saf Kabla deed.",
   },
   {
     question: "What is the current share price and availability?",
@@ -182,6 +182,6 @@ export const HOME_QUESTIONS: readonly QuestionItem[] = [
 export function buildWhatsAppLink(customMessage?: string): string {
   const msg =
     customMessage ??
-    "Assalamu Alaikum, I would like to book a visit and review land records for Al Qamar Palace (5 Katha, ৳4,70,000 per share) in Shuchona Model Town.";
+    "Assalamu Alaikum, I would like to book a visit and review land records for Al Qamar Palace (5.5 Katha, ৳4,70,000 per share) in Shuchona Model Town.";
   return `${SITE_INFO.whatsappUrl}?text=${encodeURIComponent(msg)}`;
 }

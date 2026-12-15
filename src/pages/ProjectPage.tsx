@@ -30,8 +30,8 @@ export function ProjectPage() {
     <article>
       <PageHeader
         eyebrow="Active Flagship Project · Dhaka-1207"
-        title="Al Qamar Palace — 5 Katha Land Share in Shuchona Model Town"
-        summary="Bin Zaman Group's Al Qamar Palace (5-katha residential plot in Shuchona Model Town, Mohammadpur, Dhaka-1207) divides ownership into 30 registered Saf Kabla shares at ৳4,70,000 per share, with 26 allocated and only 4 shares remaining."
+        title="Al Qamar Palace — 5.5 Katha Land Share in Shuchona Model Town"
+        summary="Bin Zaman Group's Al Qamar Palace (5.5-katha residential plot in Shuchona Model Town, Mohammadpur, Dhaka-1207) divides ownership into 30 registered Saf Kabla shares at ৳4,70,000 per share, with 26 allocated and only 4 shares remaining."
         highlights={["Al Qamar Palace", "৳4,70,000 per share", "4 shares remaining"]}
         breadcrumbs={[
           { label: "Home", to: "/" },
@@ -156,7 +156,7 @@ export function ProjectPage() {
               <h2>Plot &amp; On-Site Office Map</h2>
               <p>
                 Our site office sits directly at House 10, Road 04, Shuchona
-                Model Town, Mohammadpur, Dhaka-1207. Walk the 5-katha residential
+                Model Town, Mohammadpur, Dhaka-1207. Walk the 5.5-katha residential
                 plot with our team Sat–Thu from 10:00 AM to 10:00 PM.
               </p>
             </div>

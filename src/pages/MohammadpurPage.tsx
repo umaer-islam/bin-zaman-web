@@ -86,7 +86,7 @@ export function MohammadpurPage() {
               <h2>How Bin Zaman Group&apos;s On-Site Office Works</h2>
               <p>
                 We keep our desk right inside Shuchona Model Town so visitors can
-                walk the 5-katha plot and inspect paper copies in the same visit.
+                walk the 5.5-katha plot and inspect paper copies in the same visit.
               </p>
             </div>
             <div className="info-cards-stack">
@@ -104,7 +104,7 @@ export function MohammadpurPage() {
               <div className="info-card">
                 <ShieldCheck size={18} aria-hidden="true" />
                 <div>
-                  <h3>Direct Entry into Al Qamar Palace (5-Katha Plot)</h3>
+                  <h3>Direct Entry into Al Qamar Palace (5.5-Katha Plot)</h3>
                   <p>
                     4 of 30 shares remain open at {SITE_INFO.sharePriceFormatted} per
                     share, with direct Saf Kabla Sub-Registry deed transfer in
@@ -118,7 +118,7 @@ export function MohammadpurPage() {
                 className="btn btn--primary"
                 to="/projects/shuchona-model-town-land-share"
               >
-                Explore active 5-katha project
+                Explore active 5.5-katha project
               </Link>
               <a
                 className="btn btn--secondary"
