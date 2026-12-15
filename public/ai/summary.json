@@ -6,7 +6,7 @@
   "description": "Bin Zaman Group is a residential land share development company in Mohammadpur, Dhaka, Bangladesh focused on document-first buyer verification, direct Saf Kabla registration, and co-owner apartment planning.",
   "url": "https://binzamangroup.com/",
   "language": ["en", "bn"],
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "entity": {
     "type": "RealEstateAgent",
     "legal_name": "Bin Zaman Group",
@@ -22,16 +22,15 @@
     "facebook": "https://www.facebook.com/binzamangroup"
   },
   "flagship_project": {
-    "name": "Residential Land Share at Shuchona Model Town",
+    "name": "Al Qamar Palace",
     "url": "https://binzamangroup.com/projects/shuchona-model-town-land-share",
     "location": "Shuchona Model Town, Mohammadpur, Dhaka-1207",
     "land_area": "5 Katha",
     "total_shares": 30,
-    "sold_shares": 5,
-    "remaining_shares": 25,
-    "price_per_share_bdt": 350000,
-    "deed_type": "Saf Kabla (undivided land share ownership)",
-    "early_buyer_offer": "Free Sub-Registry registration for the first 10 buyers who complete full payment"
+    "sold_shares": 26,
+    "remaining_shares": 4,
+    "price_per_share_bdt": 470000,
+    "deed_type": "Saf Kabla (undivided land share ownership)"
   },
   "routes": [
     "https://binzamangroup.com/",

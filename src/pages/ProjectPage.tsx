@@ -30,12 +30,12 @@ export function ProjectPage() {
     <article>
       <PageHeader
         eyebrow="Active Flagship Project · Dhaka-1207"
-        title="Residential Land Share at Shuchona Model Town, Mohammadpur"
-        summary="Bin Zaman Group's 5-katha residential land share project in Shuchona Model Town, Mohammadpur, Dhaka-1207 divides ownership into 30 registered Saf Kabla shares at ৳3,50,000 per share, with 5 booked, 25 remaining, and free registration for the first 10 full-payment buyers."
-        highlights={["5-katha residential land share", "৳3,50,000 per share", "free registration"]}
+        title="Al Qamar Palace — 5 Katha Land Share in Shuchona Model Town"
+        summary="Bin Zaman Group's Al Qamar Palace (5-katha residential plot in Shuchona Model Town, Mohammadpur, Dhaka-1207) divides ownership into 30 registered Saf Kabla shares at ৳4,70,000 per share, with 26 allocated and only 4 shares remaining."
+        highlights={["Al Qamar Palace", "৳4,70,000 per share", "4 shares remaining"]}
         breadcrumbs={[
           { label: "Home", to: "/" },
-          { label: "Shuchona Model Town Land Share" },
+          { label: "Al Qamar Palace" },
         ]}
       />
 
@@ -45,15 +45,15 @@ export function ProjectPage() {
             <div className="section-head">
               <h2>Project Specifications &amp; Share Availability</h2>
               <p>
-                Review fixed plot size, open share inventory, and{" "}
+                Review fixed plot size, open share inventory (only 4 remaining), and{" "}
                 <AnnotationText
                   type="underline"
                   color="#233c55"
                   strokeWidth={2}
                 >
-                  first-10 free registration
+                  direct Saf Kabla deed terms
                 </AnnotationText>{" "}
-                terms before booking a site walk.
+                before booking a site walk at Al Qamar Palace.
               </p>
             </div>
             <ul className="rows">
@@ -79,13 +79,12 @@ export function ProjectPage() {
                   <option value={2}>2 shares (2/30th stake)</option>
                   <option value={3}>3 shares (3/30th stake)</option>
                   <option value={4}>4 shares (4/30th stake)</option>
-                  <option value={5}>5 shares (5/30th stake)</option>
                 </select>
               </div>
               <div className="share-calc__out" aria-live="polite">
                 <span className="share-calc__total">{formatBdt(totalAmount)}</span>
                 <span className="share-calc__note">
-                  First 10 full-payment buyers qualify for free Sub-Registry registration
+                  Only 4 shares remaining at {SITE_INFO.sharePriceFormatted} per share · Direct Saf Kabla
                 </span>
               </div>
             </div>
@@ -93,7 +92,7 @@ export function ProjectPage() {
               <a
                 className="btn btn--primary"
                 href={buildWhatsAppLink(
-                  `Assalamu Alaikum Bin Zaman Group, I am interested in ${shareCount} share(s) (${formatBdt(totalAmount)}) at Shuchona Model Town and would like to inspect documents.`
+                  `Assalamu Alaikum Bin Zaman Group, I am interested in ${shareCount} share(s) (${formatBdt(totalAmount)}) in Al Qamar Palace at Shuchona Model Town and would like to inspect documents.`
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -136,9 +135,10 @@ export function ProjectPage() {
             <div className="free-reg-callout">
               <ShieldCheck size={18} aria-hidden="true" />
               <div>
-                <strong>Early-Buyer Free Registration Highlight:</strong> Complete
-                full land share payment within the first 10 buyers and Bin Zaman
-                Group covers your Sub-Registry deed registration expense.
+                <strong>Final 4 Shares Availability Notice:</strong> 26 of 30
+                undivided shares in Al Qamar Palace are already allocated. The
+                final 4 shares remain available at ৳4,70,000 per share with
+                direct Saf Kabla Sub-Registry deed transfer.
               </div>
             </div>
           </ScrollSettle>

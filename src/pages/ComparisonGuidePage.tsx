@@ -68,7 +68,7 @@ export function ComparisonGuidePage() {
                     className="btn btn--primary"
                     to="/projects/shuchona-model-town-land-share"
                   >
-                    See ৳3,50,000 Share Offer
+                    See ৳4,70,000 Share Offer
                   </Link>
                 </div>
               </div>

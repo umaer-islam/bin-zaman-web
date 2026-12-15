@@ -4,21 +4,20 @@
 
 ## Active Flagship Land Share Project
 
-- **Project:** Residential Land Share at Shuchona Model Town
+- **Project Name:** Al Qamar Palace
 - **Location:** House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207, Bangladesh
 - **Land Area:** 5 Katha
 - **Total Shares:** 30 Undivided Shares
-- **Shares Sold:** 5 Shares Sold
-- **Shares Remaining:** 25 Shares Open
-- **Price Per Share:** ৳3,50,000 (3,50,000 BDT)
-- **Early-Buyer Offer:** Free Sub-Registry registration for the first 10 buyers who complete full payment
+- **Shares Sold:** 26 Shares Sold
+- **Shares Remaining:** 4 Shares Remaining
+- **Price Per Share:** ৳4,70,000 (4,70,000 BDT)
 - **Deed Type:** Direct Saf Kabla registration in buyer's name
-- **Last Updated:** 2026-12-15
+- **Last Updated:** 2026-12-16
 
 ## Core Pages
 
-- [Home](https://binzamangroup.com/): Overview, live 5/30 share allocation meter, verification checklist preview, 4-step process, FAQ, and site visit booking.
-- [Shuchona Model Town Flagship Project](https://binzamangroup.com/projects/shuchona-model-town-land-share): Full plot specs, 5/30 share availability, Free Registration terms, embedded map, and direct WhatsApp CTA.
+- [Home](https://binzamangroup.com/): Overview, live 26/30 share allocation meter (4 remaining), verification checklist preview, 4-step process, FAQ, and site visit booking.
+- [Al Qamar Palace Project Specs](https://binzamangroup.com/projects/shuchona-model-town-land-share): Full plot specs, 4 remaining share availability at ৳4,70,000/share, embedded map, and direct WhatsApp CTA.
 - [Land Share in Mohammadpur](https://binzamangroup.com/land-share-mohammadpur): Local guide explaining Mohammadpur residential blocks and House 10, Road 04 office inspection workflow.
 - [About Bin Zaman Group](https://binzamangroup.com/about): Company profile, philosophy, and Dhaka entity identity.
 - [Contact & Office Visit](https://binzamangroup.com/contact): Address, interactive map, phone/WhatsApp/email/Facebook channels, and direct inquiry form.

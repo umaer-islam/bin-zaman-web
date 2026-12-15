@@ -104,11 +104,11 @@ export function MohammadpurPage() {
               <div className="info-card">
                 <ShieldCheck size={18} aria-hidden="true" />
                 <div>
-                  <h3>Direct Entry into the Active 5-Katha Plot</h3>
+                  <h3>Direct Entry into Al Qamar Palace (5-Katha Plot)</h3>
                   <p>
-                    25 of 30 shares remain open at {SITE_INFO.sharePriceFormatted} per
-                    share, with free Sub-Registry registration for the first 10 buyers
-                    who complete full payment.
+                    4 of 30 shares remain open at {SITE_INFO.sharePriceFormatted} per
+                    share, with direct Saf Kabla Sub-Registry deed transfer in
+                    your own name.
                   </p>
                 </div>
               </div>

@@ -21,10 +21,12 @@ export function SharesSection() {
       <div className="wrap grid split-balanced">
         <ScrollSettle className="span-6">
           <div className="section-head">
-            <h2 id="shares-h">Shares in Shuchona Model Town</h2>
+            <h2 id="shares-h">Shares in Al Qamar Palace</h2>
             <p>
-              Fixed plot dimensions, transparent 5/30 share allocation, and clear
-              direct pricing in Dhaka-1207.{" "}
+              5-katha residential plot in Shuchona Model Town with transparent{" "}
+              {SITE_INFO.soldShares}/{SITE_INFO.totalShares} share allocation and{" "}
+              {SITE_INFO.remainingShares} shares remaining at{" "}
+              {SITE_INFO.sharePriceFormatted}.{" "}
               <Link
                 to="/projects/shuchona-model-town-land-share"
                 className="link"
@@ -56,13 +58,13 @@ export function SharesSection() {
                 <option value={2}>2 shares (2/30th stake)</option>
                 <option value={3}>3 shares (3/30th stake)</option>
                 <option value={4}>4 shares (4/30th stake)</option>
-                <option value={5}>5 shares (5/30th stake)</option>
               </select>
             </div>
             <div className="share-calc__out" aria-live="polite">
               <span className="share-calc__total">{formatBdt(totalAmount)}</span>
               <span className="share-calc__note">
-                Free registration eligible on full payment (first 10 buyers)
+                Only {SITE_INFO.remainingShares} shares remaining at{" "}
+                {SITE_INFO.sharePriceFormatted} per share · Direct Saf Kabla
               </span>
             </div>
           </div>

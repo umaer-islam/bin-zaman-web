@@ -5,7 +5,7 @@ import { ScrollSettle } from "./motion/ScrollSettle";
 export function VisitSection() {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
-  const [shares, setShares] = useState("1 Share (৳3,50,000)");
+  const [shares, setShares] = useState("1 Share (৳4,70,000)");
   const [visitDay, setVisitDay] = useState("");
   const [notes, setNotes] = useState("");
   const [statusMsg, setStatusMsg] = useState("");
@@ -85,14 +85,17 @@ export function VisitSection() {
                 value={shares}
                 onChange={(e) => setShares(e.target.value)}
               >
-                <option value="1 Share (৳3,50,000)">
-                  1 Share (৳3,50,000)
+                <option value="1 Share (৳4,70,000)">
+                  1 Share (৳4,70,000)
                 </option>
-                <option value="2 Shares (৳7,00,000)">
-                  2 Shares (৳7,00,000)
+                <option value="2 Shares (৳9,40,000)">
+                  2 Shares (৳9,40,000)
                 </option>
-                <option value="3 Shares (৳10,50,000)">
-                  3 Shares (৳10,50,000)
+                <option value="3 Shares (৳14,10,000)">
+                  3 Shares (৳14,10,000)
+                </option>
+                <option value="4 Shares (৳18,80,000)">
+                  4 Shares (৳18,80,000)
                 </option>
                 <option value="Installment Consultation">
                   Installment Consultation
@@ -209,8 +212,8 @@ export function VisitSection() {
                 <span>CS, SA, RS, BS/BRSA &amp; Namjari</span>
               </div>
               <div className="visit__col">
-                <p className="t-label muted">Early-buyer term</p>
-                <span>Free registration for first 10 buyers</span>
+                <p className="t-label muted">Current allocation</p>
+                <span>4 of 30 shares left · {SITE_INFO.sharePriceFormatted} each</span>
               </div>
             </div>
           </div>

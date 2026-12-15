@@ -13,8 +13,9 @@ export function HeroSection() {
             <div className="hero__top">
               <p className="hero__kicker">
                 <span className="dot" aria-hidden="true" />
-                {SITE_INFO.remainingShares} of {SITE_INFO.totalShares} shares
-                open · {SITE_INFO.sharePriceFormatted} per share
+                {SITE_INFO.projectName} · {SITE_INFO.remainingShares} of{" "}
+                {SITE_INFO.totalShares} shares left ·{" "}
+                {SITE_INFO.sharePriceFormatted} per share
               </p>
               <BlurText
                 as="h1"
@@ -27,7 +28,10 @@ export function HeroSection() {
                 className="text-balance"
               />
               <p className="hero__lead">
-                Own a registered undivided share in a 5-katha residential plot
+                Own a registered undivided share in{" "}
+                <strong className="font-semibold text-[#0f172a]">
+                  {SITE_INFO.projectName}
+                </strong>{" "}
                 at{" "}
                 <AnnotationText
                   type="underline"
@@ -36,8 +40,9 @@ export function HeroSection() {
                 >
                   Shuchona Model Town
                 </AnnotationText>
-                . Direct Saf Kabla transfer and free registration for the first
-                10 buyers on full payment.
+                . Direct Saf Kabla transfer on a 5-katha plot (only{" "}
+                {SITE_INFO.remainingShares} of {SITE_INFO.totalShares} shares
+                remaining at {SITE_INFO.sharePriceFormatted}).
               </p>
               <div className="btn-row">
                 <a
@@ -76,8 +81,8 @@ export function HeroSection() {
                 </dd>
               </div>
               <div>
-                <dt>First 10 offer</dt>
-                <dd>Free registration</dd>
+                <dt>Ownership</dt>
+                <dd>Direct Saf Kabla</dd>
               </div>
             </dl>
           </div>
@@ -92,11 +97,11 @@ export function HeroSection() {
             />
             <div className="ly-float">
               <div className="ly-float__row">
-                <span className="ly-live">Active plot</span>
+                <span className="ly-live">Active project</span>
                 <span>{SITE_INFO.plotArea}</span>
               </div>
               <div className="ly-float__title">
-                25 shares open · Shuchona Model Town
+                Al Qamar Palace · Only {SITE_INFO.remainingShares} shares left
               </div>
             </div>
           </div>

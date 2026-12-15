@@ -209,15 +209,13 @@ MagneticButton.displayName = "MagneticButton";
 
 const MarqueeItem = () => (
   <div className="flex items-center space-x-10 px-5">
-    <span>Shuchona Model Town · Mohammadpur</span>
+    <span>Al Qamar Palace · Shuchona Model Town</span>
     <span className="text-[#3b74ad]">✦</span>
     <span>5 Katha · 30 Undivided Shares</span>
     <span className="text-[#3b74ad]">✦</span>
-    <span>৳3,50,000 Per Share</span>
+    <span>৳4,70,000 Per Share</span>
     <span className="text-[#3b74ad]">✦</span>
-    <span>25 Shares Remaining</span>
-    <span className="text-[#3b74ad]">✦</span>
-    <span>Free Registration for First 10 Buyers</span>
+    <span>Only 4 Shares Remaining</span>
     <span className="text-[#3b74ad]">✦</span>
     <span>Saf Kabla Direct Ownership</span>
     <span className="text-[#3b74ad]">✦</span>

@@ -18,14 +18,14 @@ import { PROJECT_ROWS, SITE_INFO, buildWhatsAppLink } from "@/data/site-data";
 
 const PLACEHOLDER_FAQS = [
   {
-    question: "What does Bin Zaman Group offer at Shuchona Model Town?",
+    question: "What does Bin Zaman Group offer at Al Qamar Palace?",
     answer:
-      "Bin Zaman Group offers registered 1/30th undivided residential land shares on a 5-katha plot in Shuchona Model Town, Mohammadpur, Dhaka-1207 at ৳3,50,000 per share (25 of 30 shares remaining), transferred directly via Saf Kabla deed.",
+      "Bin Zaman Group offers registered 1/30th undivided residential land shares in Al Qamar Palace (5-katha plot in Shuchona Model Town, Mohammadpur, Dhaka-1207) at ৳4,70,000 per share (26 allocated, only 4 shares remaining), transferred directly via Saf Kabla deed.",
   },
   {
-    question: "Who qualifies for free land registration?",
+    question: "What is the current share price and remaining share count?",
     answer:
-      "The first 10 buyers who complete full payment of ৳3,50,000 per share receive Sub-Registry registration free of charge.",
+      "Each undivided share in Al Qamar Palace is priced at ৳4,70,000. Out of 30 total shares, only 4 shares remain open for booking.",
   },
   {
     question: "Can buyers inspect land records while the website is being updated?",
@@ -40,10 +40,10 @@ const PLACEHOLDER_FAQS = [
 ] as const;
 
 const HIGHLIGHT_PILLS = [
+  "Project: Al Qamar Palace",
   "5 Katha Plot · Mohammadpur",
-  "25 of 30 Shares Open",
-  "৳3,50,000 / Share",
-  "First 10 Free Registration",
+  "Only 4 of 30 Shares Left",
+  "৳4,70,000 / Share",
   "Saf Kabla Direct Ownership",
 ] as const;
 
@@ -206,9 +206,9 @@ export function PlaceholderApp() {
             full web platform under testing and maintenance. Our Mohammadpur
             office remains fully open for document inspection, plot walks, and{" "}
             <strong className="font-semibold text-[#1e293b]">
-              Shuchona Model Town 5 Katha
+              Al Qamar Palace (5 Katha · 4 Shares Left)
             </strong>{" "}
-            land share bookings.
+            bookings in Shuchona Model Town.
           </p>
 
           {/* Animated Action Pills */}
@@ -393,11 +393,11 @@ export function PlaceholderApp() {
                 <Building2 size={19} aria-hidden="true" />
               </div>
               <h2 className="text-lg font-semibold text-[#0f172a]">
-                Shuchona Model Town
+                {SITE_INFO.projectName}
               </h2>
               <p className="mt-1 text-sm text-[#547083]">
-                Active 5-katha residential land share allocation with direct Saf
-                Kabla Sub-Registry deed transfer.
+                5-katha residential land share project in Shuchona Model Town
+                with direct Saf Kabla deed transfer.
               </p>
 
               <dl className="mt-5 space-y-2.5 text-sm">

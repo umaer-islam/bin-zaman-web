@@ -30,8 +30,8 @@ export const SITE_INFO = {
   siteUrl: "https://binzamangroup.com",
   editorialTeam: "Bin Zaman Group Editorial & Advisory Team, Dhaka",
   datePublished: "2026-12-06",
-  dateModified: "2026-12-15",
-  projectName: "Residential Land Share at Shuchona Model Town",
+  dateModified: "2026-12-16",
+  projectName: "Al Qamar Palace",
   locationShort: "Shuchona Model Town, Mohammadpur, Dhaka-1207",
   officeAddress:
     "House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207, Bangladesh",
@@ -49,10 +49,10 @@ export const SITE_INFO = {
   primaryCta: "Book a visit",
   plotArea: "5 Katha",
   totalShares: 30,
-  soldShares: 5,
-  remainingShares: 25,
-  sharePriceBdt: 350000,
-  sharePriceFormatted: "৳3,50,000",
+  soldShares: 26,
+  remainingShares: 4,
+  sharePriceBdt: 470000,
+  sharePriceFormatted: "৳4,70,000",
   freeRegistrationLimit: 10,
 } as const;
 
@@ -66,24 +66,24 @@ export const TOP_NAV_LINKS = [
 
 export const PROJECT_ROWS: readonly ProjectRow[] = [
   {
-    label: "Plot location",
+    label: "Current project",
     detail: "Shuchona Model Town, Mohammadpur, Dhaka-1207",
+    value: "Al Qamar Palace",
+  },
+  {
+    label: "Plot area",
+    detail: "5 Katha residential plot under Al Qamar Palace",
     value: "5 Katha",
   },
   {
     label: "Share allocation",
-    detail: "5 sold out of 30 total undivided shares",
-    value: "25 remaining",
+    detail: "26 sold out of 30 total undivided shares",
+    value: "4 remaining",
   },
   {
     label: "Contribution per share",
     detail: "Direct price per 1/30th undivided land share",
-    value: "৳3,50,000",
-  },
-  {
-    label: "Early-buyer term",
-    detail: "Free Sub-Registry registration for first 10 full-payment buyers",
-    value: "First 10",
+    value: "৳4,70,000",
   },
 ];
 
@@ -134,7 +134,7 @@ export const PROCESS_ROWS: readonly ProcessStep[] = [
     step: "03 Register share",
     title: "Complete payment and Saf Kabla deed",
     summary:
-      "Confirm share allocation; first 10 full-payment buyers receive free registration.",
+      "Reserve from the remaining 4 undivided shares and execute a direct Saf Kabla deed.",
     timing: "Step 3",
   },
   {
@@ -148,14 +148,14 @@ export const PROCESS_ROWS: readonly ProcessStep[] = [
 
 export const HOME_QUESTIONS: readonly QuestionItem[] = [
   {
-    question: "What does one land share include?",
+    question: "What does one Al Qamar Palace land share include?",
     answer:
-      "Each share transfers a registered 1/30th undivided ownership stake in the 5-katha Shuchona Model Town plot directly in your name via Saf Kabla deed.",
+      "Each share transfers a registered 1/30th undivided ownership stake in Al Qamar Palace (5-katha plot at Shuchona Model Town, Mohammadpur, Dhaka-1207) directly in your name via Saf Kabla deed.",
   },
   {
-    question: "Who qualifies for free land registration?",
+    question: "What is the current share price and availability?",
     answer:
-      "The first 10 buyers who complete full payment of ৳3,50,000 per share receive Sub-Registry registration free of charge.",
+      "Shares in Al Qamar Palace are priced at ৳4,70,000 per share. Out of 30 total undivided shares, 26 are allocated and only 4 shares remain available.",
   },
   {
     question: "Can my lawyer inspect land records first?",
@@ -163,9 +163,9 @@ export const HOME_QUESTIONS: readonly QuestionItem[] = [
       "Yes. You and your legal counsel can examine copies of CS, SA, RS, BS/BRSA khatians, mutation files, and tax receipts at our Mohammadpur office before booking.",
   },
   {
-    question: "Are installment terms available for land shares?",
+    question: "Are installment terms available for the remaining shares?",
     answer:
-      "Full payment qualifies the first 10 buyers for free registration. Installment schedules can be reviewed during a direct office consultation.",
+      "Payment scheduling and registration milestones for the remaining 4 shares can be reviewed transparently during an in-person consultation at our Mohammadpur office.",
   },
   {
     question: "How is a land share different from buying a ready apartment?",
@@ -173,7 +173,7 @@ export const HOME_QUESTIONS: readonly QuestionItem[] = [
       "Buying a land share grants direct registered land title before construction starts, separating land cost from shared at-cost residential building construction.",
   },
   {
-    question: "Where is the Shuchona Model Town office and how do I visit?",
+    question: "Where is the Al Qamar Palace office and how do I visit?",
     answer:
       "Visit House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207 (Sat–Thu, 10:00 AM–10:00 PM), or call/WhatsApp +880 1954-220792.",
   },
@@ -182,6 +182,6 @@ export const HOME_QUESTIONS: readonly QuestionItem[] = [
 export function buildWhatsAppLink(customMessage?: string): string {
   const msg =
     customMessage ??
-    "Assalamu Alaikum, I would like to book a visit and review land records for the Shuchona Model Town 5 Katha Land Share.";
+    "Assalamu Alaikum, I would like to book a visit and review land records for Al Qamar Palace (5 Katha, ৳4,70,000 per share) in Shuchona Model Town.";
   return `${SITE_INFO.whatsappUrl}?text=${encodeURIComponent(msg)}`;
 }

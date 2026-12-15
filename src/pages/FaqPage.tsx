@@ -27,11 +27,11 @@ export function FaqPage() {
       <PageHeader
         eyebrow="Answer Engine Knowledge Base · EN & বাংলা"
         title="Frequently Asked Questions on Residential Land Shares"
-        summary="Find concise answers in English and Bangla on Bin Zaman Group's 5-katha residential land share project at Shuchona Model Town, Mohammadpur, Dhaka-1207. Understand the ৳3,50,000 share allocation, first-10 free registration eligibility, independent lawyer record checks, and Saf Kabla deed transfer steps."
+        summary="Find concise answers in English and Bangla on Bin Zaman Group's Al Qamar Palace 5-katha residential land share project at Shuchona Model Town, Mohammadpur, Dhaka-1207. Understand the ৳4,70,000 share allocation, remaining 4 of 30 shares, independent lawyer record checks, and Saf Kabla deed transfer steps."
         highlights={[
-          "৳3,50,000 share allocation",
-          "first-10 free registration",
-          "Saf Kabla deed transfer",
+          "Al Qamar Palace",
+          "৳4,70,000 per share",
+          "4 shares remaining",
         ]}
         breadcrumbs={[
           { label: "Home", to: "/" },

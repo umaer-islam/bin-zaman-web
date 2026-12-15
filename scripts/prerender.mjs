@@ -58,7 +58,7 @@ const REAL_ESTATE_AGENT_NODE = {
   image: `${BASE_URL}/og-image.png`,
   telephone: "+880 1954-220792",
   email: "binzamangroup@gmail.com",
-  priceRange: "৳3,50,000 per share",
+  priceRange: "৳4,70,000 per share",
   sameAs: ["https://www.facebook.com/binzamangroup"],
   openingHoursSpecification: [
     {
@@ -94,9 +94,9 @@ const REAL_ESTATE_AGENT_NODE = {
 const LISTING_NODE = {
   "@type": "RealEstateListing",
   "@id": `${BASE_URL}/projects/shuchona-model-town-land-share#listing`,
-  name: "Shuchona Model Town",
+  name: "Al Qamar Palace",
   description:
-    "5 Katha residential plot in Shuchona Model Town, Mohammadpur, Dhaka-1207 divided into 30 undivided shares (5 sold, 25 remaining) at ৳3,50,000 per share with free registration for the first 10 buyers on full payment.",
+    "Al Qamar Palace 5 Katha residential plot in Shuchona Model Town, Mohammadpur, Dhaka-1207 divided into 30 undivided shares (26 sold, only 4 remaining) at ৳4,70,000 per share via direct Saf Kabla registration.",
   url: `${BASE_URL}/projects/shuchona-model-town-land-share`,
   image: `${BASE_URL}/og-image.png`,
   address: {
@@ -108,7 +108,7 @@ const LISTING_NODE = {
   },
   offers: {
     "@type": "Offer",
-    price: "350000",
+    price: "470000",
     priceCurrency: "BDT",
     availability: "https://schema.org/InStock",
     seller: { "@id": `${BASE_URL}/#organization` },
@@ -117,43 +117,43 @@ const LISTING_NODE = {
 
 const HOME_FAQS = [
   {
-    q: "What does one land share include?",
-    a: "Each share transfers a registered 1/30th undivided ownership stake in the 5-katha Shuchona Model Town plot directly in your name via Saf Kabla deed.",
+    q: "What does one Al Qamar Palace land share include?",
+    a: "Each share transfers a registered 1/30th undivided ownership stake in Al Qamar Palace (5-katha plot at Shuchona Model Town, Mohammadpur, Dhaka-1207) directly in your name via Saf Kabla deed.",
   },
   {
-    q: "Who qualifies for free land registration?",
-    a: "The first 10 buyers who complete full payment of ৳3,50,000 per share receive Sub-Registry registration free of charge.",
+    q: "What is the current share price and availability?",
+    a: "Shares in Al Qamar Palace are priced at ৳4,70,000 per share. Out of 30 total undivided shares, 26 are allocated and only 4 shares remain available.",
   },
   {
     q: "Can my lawyer inspect land records first?",
     a: "Yes. You and your legal counsel can examine copies of CS, SA, RS, BS/BRSA khatians, mutation files, and tax receipts at our Mohammadpur office before booking.",
   },
   {
-    q: "Are installment terms available for land shares?",
-    a: "Full payment qualifies the first 10 buyers for free registration. Installment schedules can be reviewed during a direct office consultation.",
+    q: "Are installment terms available for the remaining shares?",
+    a: "Payment scheduling and registration milestones for the remaining 4 shares can be reviewed transparently during an in-person consultation at our Mohammadpur office.",
   },
   {
     q: "How is a land share different from buying a ready apartment?",
     a: "Buying a land share grants direct registered land title before construction starts, separating land cost from shared at-cost residential building construction.",
   },
   {
-    q: "Where is the Shuchona Model Town office and how do I visit?",
+    q: "Where is the Al Qamar Palace office and how do I visit?",
     a: "Visit House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207 (Sat–Thu, 10:00 AM–10:00 PM), or call/WhatsApp +880 1954-220792.",
   },
 ];
 
 const ALL_FAQS = [
   {
-    q: "What does one land share include at Shuchona Model Town?",
-    a: "Each share transfers a registered 1/30th undivided ownership stake in the 5-katha residential plot at Shuchona Model Town, Mohammadpur, Dhaka-1207 directly into your name via Saf Kabla deed.",
+    q: "What does one land share include at Al Qamar Palace?",
+    a: "Each share transfers a registered 1/30th undivided ownership stake in Al Qamar Palace (5-katha residential plot at Shuchona Model Town, Mohammadpur, Dhaka-1207) directly into your name via Saf Kabla deed.",
   },
   {
     q: "What is the price per share and current availability?",
-    a: "Each undivided land share is priced at ৳3,50,000. Out of 30 total shares in the 5-katha plot, 5 shares have been sold and 25 shares remain open.",
+    a: "Each undivided land share in Al Qamar Palace is priced at ৳4,70,000. Out of 30 total shares in the 5-katha plot, 26 shares have been allocated and only 4 shares remain open.",
   },
   {
-    q: "Who qualifies for the free land registration offer?",
-    a: "The first 10 buyers who complete full payment of ৳3,50,000 per share receive free Sub-Registry registration for their undivided land share.",
+    q: "How is Saf Kabla deed registration completed for the remaining 4 shares?",
+    a: "Buyers inspect all survey and ownership records with independent legal counsel, finalize payment for their selected share at House 10, Road 04, and execute a direct Sub-Registry Saf Kabla deed in their own name.",
   },
   {
     q: "Can my lawyer inspect the land documents before I commit?",
@@ -165,27 +165,27 @@ const ALL_FAQS = [
   },
   {
     q: "Can one buyer purchase multiple land shares?",
-    a: "Multiple shares may be discussed during consultation depending on your family's unit requirement and open share availability out of the 25 remaining shares.",
+    a: "Multiple shares may be discussed during consultation depending on your family's unit requirement and current availability out of the 4 remaining shares.",
   },
   {
     q: "Are installment options available?",
-    a: "Full payment is required to qualify for the first-10 free registration benefit. Alternative payment scheduling can be discussed directly at the Mohammadpur office.",
+    a: "Payment scheduling and milestone options for the remaining 4 shares at ৳4,70,000 per share can be discussed directly during an office consultation at House 10, Road 04.",
   },
   {
     q: "Does Bin Zaman Group guarantee profit percentages or fixed resale returns?",
     a: "No. We never promise guaranteed return percentages, artificial valuations, or inflated claims—we focus strictly on verifiable land records, registered deed ownership, and transparent execution.",
   },
   {
-    q: "জমির শেয়ার কী এবং শুচনা মডেল টাউন প্রকল্পে কীভাবে কাজ করে?",
-    a: "জমির শেয়ার হলো একটি আবাসিক প্লটের নির্দিষ্ট অংশের যৌথ কিন্তু আইনিভাবে নিবন্ধিত মালিকানা। মোহাম্মদপুরের শুচনা মডেল টাউনে ৫ কাঠার প্লটটি ৩০টি শেয়ারে বিভক্ত, যেখানে প্রতি শেয়ার ৳৩,৫০,০০০ টাকা এবং ক্রেতার নামে সরাসরি সাফ-কবলা দলিল হয়।",
+    q: "জমির শেয়ার কী এবং আল কামার প্যালেস (Al Qamar Palace) প্রকল্পে কীভাবে কাজ করে?",
+    a: "জমির শেয়ার হলো একটি আবাসিক প্লটের নির্দিষ্ট অংশের যৌথ কিন্তু আইনিভাবে নিবন্ধিত মালিকানা। মোহাম্মদপুরের শুচনা মডেল টাউনে ৫ কাঠার আল কামার প্যালেস প্রকল্পটি ৩০টি শেয়ারে বিভক্ত, যেখানে প্রতি শেয়ার ৳৪,৭০,০০০ টাকা, বর্তমানে মাত্র ৪টি শেয়ার বাকি রয়েছে এবং ক্রেতার নামে সরাসরি সাফ-কবলা দলিল হয়।",
   },
   {
     q: "সাফ-কবলা দলিল ও নামজারি কবে এবং কীভাবে হয়?",
-    a: "সব নথিপত্র আইনজীবী দিয়ে যাচাই করে মূল্য পরিশোধের পর সাব-রেজিস্ট্রি অফিসে ক্রেতার নিজ নামে সরাসরি সাফ-কবলা দলিল রেজিস্ট্রি করা হয়।",
+    a: "সব নথিপত্র (সিএস, এসএ, আরএস, বিএস খতিয়ান ও বায়া দলিল) আইনজীবী দিয়ে যাচাই করে মূল্য পরিশোধের পর সাব-রেজিস্ট্রি অফিসে ক্রেতার নিজ নামে সরাসরি সাফ-কবলা দলিল রেজিস্ট্রি করা হয়।",
   },
   {
-    q: "প্রথম ১০ জন ক্রেতার জন্য ফ্রি রেজিস্ট্রেশন কীভাবে পাওয়া যাবে?",
-    a: "সম্পূর্ণ মূল্য (প্রতি শেয়ার ৳৩,৫০,০০০ টাকা) এককালীন পরিশোধকারী প্রথম ১০ জন ক্রেতা কোনোরকম অতিরিক্ত রেজিস্ট্রেশন ফি ছাড়াই সরাসরি জমির শেয়ার রেজিস্ট্রি সুবিধা পাবেন।",
+    q: "বর্তমানে আল কামার প্যালেসের কয়টি শেয়ার খালি আছে এবং মূল্য কত?",
+    a: "আল কামার প্যালেস প্রকল্পের মোট ৩০টি শেয়ারের মধ্যে ২৬টি বুকিং সম্পন্ন হয়েছে এবং বর্তমানে মাত্র ৪টি শেয়ার খালি রয়েছে। প্রতি শেয়ারের মূল্য ৳৪,৭০,০০০ টাকা।",
   },
   {
     q: "অফিস কোথায় এবং সরাসরি জমি ও কাগজপত্র দেখার সময় কখন?",
@@ -199,9 +199,9 @@ const ROUTES = [
     visibleName: "Residential land shares in Mohammadpur",
     title: "Bin Zaman Group | Residential Land Shares in Mohammadpur, Dhaka",
     description:
-      "Registered 5-katha residential land shares in Shuchona Model Town, Mohammadpur. 25 of 30 shares open at ৳3,50,000; free registration for first 10 buyers.",
+      "Registered 5-katha residential land shares at Al Qamar Palace in Shuchona Model Town, Mohammadpur. Only 4 of 30 shares open at ৳4,70,000 per share.",
     keywords:
-      "Bin Zaman Group, Land Share Bangladesh, Land Share Mohammadpur Dhaka, Shuchona Model Town Land Share, 5 Katha Plot Dhaka-1207, Saf Kabla Registration",
+      "Bin Zaman Group, Al Qamar Palace, Land Share Bangladesh, Land Share Mohammadpur Dhaka, Shuchona Model Town Land Share, 5 Katha Plot Dhaka-1207, 4.7 Lakh BDT Land Share, Saf Kabla Registration",
     breadcrumbs: [{ name: "Home", url: `${BASE_URL}/` }],
     extraNodes: [
       LISTING_NODE,
@@ -217,17 +217,17 @@ const ROUTES = [
   },
   {
     path: "/projects/shuchona-model-town-land-share",
-    visibleName: "Residential Land Share at Shuchona Model Town, Mohammadpur",
+    visibleName: "Al Qamar Palace — 5 Katha Land Share in Shuchona Model Town",
     title:
-      "Shuchona Model Town 5 Katha Residential Land Share | Bin Zaman Group",
+      "Al Qamar Palace — 5 Katha Land Share in Mohammadpur | Bin Zaman Group",
     description:
-      "Specs & 5/30 share availability for Bin Zaman Group's 5-katha plot in Shuchona Model Town, Mohammadpur: ৳3,50,000 per share, free registration for first 10.",
+      "Specs & share availability for Al Qamar Palace in Shuchona Model Town, Mohammadpur: 5 Katha plot, 26 of 30 shares sold, 4 remaining at ৳4,70,000 per share.",
     keywords:
-      "Shuchona Model Town Land Share, Mohammadpur 5 Katha Plot Share, 3.5 Lakh Land Share Dhaka, Bin Zaman Group Project",
+      "Al Qamar Palace, Shuchona Model Town Land Share, Mohammadpur 5 Katha Plot Share, 4.7 Lakh Land Share Dhaka, Bin Zaman Group Project",
     breadcrumbs: [
       { name: "Home", url: `${BASE_URL}/` },
       {
-        name: "Shuchona Model Town Land Share",
+        name: "Al Qamar Palace",
         url: `${BASE_URL}/projects/shuchona-model-town-land-share`,
       },
     ],
@@ -253,7 +253,7 @@ const ROUTES = [
         "@type": "Article",
         headline: "Why Families Prioritize Mohammadpur Residential Zones",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-15",
+        dateModified: "2026-12-16",
         author: {
           "@type": "Organization",
           name: "Bin Zaman Group Editorial & Advisory Team, Dhaka",
@@ -323,7 +323,7 @@ const ROUTES = [
         "@type": "Article",
         headline: "Land Share Buying Guide in Dhaka, Bangladesh",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-15",
+        dateModified: "2026-12-16",
         inLanguage: ["en", "bn"],
         author: {
           "@type": "Organization",
@@ -353,7 +353,7 @@ const ROUTES = [
         "@type": "Article",
         headline: "CS, SA, RS, and BS / BRSA Khatiyan Chain",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-15",
+        dateModified: "2026-12-16",
         author: {
           "@type": "Organization",
           name: "Bin Zaman Group Editorial & Advisory Team, Dhaka",
@@ -382,7 +382,7 @@ const ROUTES = [
         "@type": "Article",
         headline: "Land Share vs. Ready Flat in Dhaka",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-15",
+        dateModified: "2026-12-16",
         author: {
           "@type": "Organization",
           name: "Bin Zaman Group Editorial & Advisory Team, Dhaka",
@@ -396,7 +396,7 @@ const ROUTES = [
     visibleName: "Frequently Asked Questions on Residential Land Shares",
     title: "Frequently Asked Questions (English & Bangla) | Bin Zaman Group",
     description:
-      "12 clear buyer answers in English and Bangla on Shuchona Model Town land shares: ৳3,50,000 share terms, free registration, legal checks, and Saf Kabla.",
+      "12 clear buyer answers in English and Bangla on Al Qamar Palace land shares in Shuchona Model Town: ৳4,70,000 share terms, remaining 4 shares, legal checks, and Saf Kabla.",
     keywords:
       "Land Share FAQ Bangladesh, Shuchona Model Town Questions, Saf Kabla FAQ Bangla, Bin Zaman Group FAQ",
     breadcrumbs: [
@@ -461,7 +461,7 @@ async function run() {
           name: route.title,
           description: route.description,
           datePublished: "2026-12-06",
-          dateModified: "2026-12-15",
+          dateModified: "2026-12-16",
           author: { "@id": `${BASE_URL}/#organization` },
           isPartOf: { "@id": `${BASE_URL}/#website` },
           primaryImageOfPage: {

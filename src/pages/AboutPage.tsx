@@ -49,7 +49,7 @@ export function AboutPage() {
                 We intentionally omit speculative return promises, artificial resale
                 projections, and high-pressure booking tactics. Instead, we publish
                 straight plot measurements, exact share inventory (30 total shares
-                with 5 sold and 25 remaining), and direct per-share pricing (
+                with 26 sold and 4 remaining), and direct per-share pricing (
                 {SITE_INFO.sharePriceFormatted}).
               </p>
               <h3>Document-First Booking Policy</h3>
@@ -86,8 +86,8 @@ export function AboutPage() {
                 <div>
                   <h3>Current Active Project</h3>
                   <p>
-                    5-katha residential land share plot at Shuchona Model Town,
-                    Mohammadpur, Dhaka-1207 (30 shares total, 25 remaining at{" "}
+                    Al Qamar Palace · 5-katha residential plot at Shuchona Model
+                    Town, Mohammadpur, Dhaka-1207 (30 shares total, 4 remaining at{" "}
                     {SITE_INFO.sharePriceFormatted} per share).
                   </p>
                 </div>

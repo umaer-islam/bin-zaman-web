@@ -6,7 +6,7 @@ import { SITE_INFO } from "../../data/site-data";
 
 /**
  * Architectural share availability panel powered by Motion Brew's MetricSplit
- * plus a live 5/30 share allocation meter.
+ * plus a live 26/30 share allocation meter.
  */
 export function ShareAvailabilityWidget({
   linkToProject = true,
@@ -23,23 +23,27 @@ export function ShareAvailabilityWidget({
   return (
     <div className="share-widget-stack">
       <MetricSplit
-        title="Shuchona Model Town Shares"
-        subtitle="5 Katha residential plot · 30 total shares at ৳3,50,000"
+        title="Al Qamar Palace Shares"
+        subtitle="5 Katha residential plot · 30 total shares at ৳4,70,000"
         color="#233c55"
         locale="en-IN"
-        metrics={["Sold Shares", "Open Shares", "Free Reg Offer"]}
+        metrics={["Sold Shares", "Remaining Shares", "Total Shares"]}
         periods={[
           {
             label: "Shares",
             values: [
               SITE_INFO.soldShares,
               SITE_INFO.remainingShares,
-              SITE_INFO.freeRegistrationLimit,
+              SITE_INFO.totalShares,
             ],
           },
           {
             label: "Plot Mix",
-            values: [5, 25, 30],
+            values: [
+              SITE_INFO.soldShares,
+              SITE_INFO.remainingShares,
+              SITE_INFO.totalShares,
+            ],
           },
         ]}
         defaultPeriod="Shares"
@@ -68,7 +72,7 @@ export function ShareAvailabilityWidget({
           aria-valuenow={SITE_INFO.soldShares}
           aria-valuemin={0}
           aria-valuemax={SITE_INFO.totalShares}
-          aria-label="5 of 30 shares booked"
+          aria-label="26 of 30 shares booked"
         >
           <motion.div
             className="share-meter-fill"
@@ -78,8 +82,8 @@ export function ShareAvailabilityWidget({
           />
         </div>
         <p className="share-meter-card__note">
-          First {SITE_INFO.freeRegistrationLimit} full-payment buyers receive
-          FREE Sub-Registry registration.
+          Al Qamar Palace · Only {SITE_INFO.remainingShares} shares remaining at{" "}
+          {SITE_INFO.sharePriceFormatted} per share.
         </p>
       </div>
     </div>
