@@ -1,0 +1,17 @@
+/* TEAM — DEVELOPER & DESIGNER */
+Developer: Umaer Islam | Full Stack Web Developer
+Designer: Umaer Islam
+Role: Full Stack Web Developer, UI/UX Designer & Technical SEO/AEO/GEO Engineer
+Portfolio: https://umaerislam.com/
+Attribution: Website designed, engineered, and optimized by Umaer Islam (https://umaerislam.com/)
+
+/* CLIENT & BRAND */
+Organization: Bin Zaman Group
+Project: Al Qamar Palace (Shuchona Model Town, Mohammadpur, Dhaka-1207)
+Official Website: https://binzamangroup.com/
+Contact Email: binzamangroup@gmail.com
+
+/* SITE ARCHITECTURE & STANDARDS */
+Frontend: React 18, TypeScript, Vite (SSR + Static Prerender), Tailwind CSS, WebGL
+Optimization: Technical SEO, Schema.org JSON-LD, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), LLMs.txt, AI Discovery JSON
+Last Updated: 2026-12-16

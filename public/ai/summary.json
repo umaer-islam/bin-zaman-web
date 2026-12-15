@@ -22,6 +22,14 @@
     "office_hours": "Sat-Thu 10:00 AM-10:00 PM (Friday by appointment)",
     "facebook": "https://www.facebook.com/binzamangroup"
   },
+  "developer": {
+    "@type": "Person",
+    "name": "Umaer Islam",
+    "role": "Developer & Designer",
+    "title": "Full Stack Web Developer",
+    "credit": "Umaer Islam | Full Stack Web Developer",
+    "url": "https://umaerislam.com/"
+  },
   "flagship_project": {
     "name": "Al Qamar Palace",
     "url": "https://binzamangroup.com/projects/shuchona-model-town-land-share",
@@ -50,6 +58,8 @@
     "faq_json": "https://binzamangroup.com/ai/faq.json",
     "service_json": "https://binzamangroup.com/ai/service.json",
     "sitemap_xml": "https://binzamangroup.com/sitemap.xml",
-    "rss_xml": "https://binzamangroup.com/rss.xml"
+    "rss_xml": "https://binzamangroup.com/rss.xml",
+    "humans_txt": "https://binzamangroup.com/humans.txt",
+    "credits_html": "https://binzamangroup.com/credits.html"
   }
 }

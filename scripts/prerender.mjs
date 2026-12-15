@@ -6,6 +6,18 @@ const BASE_URL = "https://binzamangroup.com";
 const DIST_DIR = path.resolve("dist");
 const SERVER_ENTRY = path.resolve("dist/server/entry-server.js");
 
+const DEVELOPER_NODE = {
+  "@type": "Person",
+  "@id": "https://umaerislam.com/#developer",
+  name: "Umaer Islam",
+  jobTitle: "Full Stack Web Developer",
+  description:
+    "Developer and Designer of the Bin Zaman Group web platform (https://binzamangroup.com/). Full Stack Web Developer at umaerislam.com.",
+  url: "https://umaerislam.com/",
+  mainEntityOfPage: "https://umaerislam.com/",
+  sameAs: ["https://umaerislam.com/"],
+};
+
 const ORGANIZATION_NODE = {
   "@type": "Organization",
   "@id": `${BASE_URL}/#organization`,
@@ -449,8 +461,12 @@ async function run() {
           "@id": `${BASE_URL}/#website`,
           url: `${BASE_URL}/`,
           name: "Bin Zaman Group",
+          description:
+            "Every Great future starts with land — Residential Land Share ownership and Saf Kabla registration in Shuchona Model Town, Mohammadpur, Dhaka.",
           inLanguage: "en",
           publisher: { "@id": `${BASE_URL}/#organization` },
+          creator: DEVELOPER_NODE,
+          maintainer: { "@id": "https://umaerislam.com/#developer" },
         },
         ORGANIZATION_NODE,
         REAL_ESTATE_AGENT_NODE,
@@ -463,6 +479,9 @@ async function run() {
           datePublished: "2026-12-06",
           dateModified: "2026-12-16",
           author: { "@id": `${BASE_URL}/#organization` },
+          creator: { "@id": "https://umaerislam.com/#developer" },
+          designer: { "@id": "https://umaerislam.com/#developer" },
+          maintainer: { "@id": "https://umaerislam.com/#developer" },
           isPartOf: { "@id": `${BASE_URL}/#website` },
           primaryImageOfPage: {
             "@type": "ImageObject",

@@ -57,4 +57,8 @@ DirectorySlash Off
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Developer "Umaer Islam | Full Stack Web Developer (https://umaerislam.com/)"
+  Header always set X-Designer "Umaer Islam (https://umaerislam.com/)"
+  Header always add Link "<https://umaerislam.com/>; rel=\"author\"; title=\"Umaer Islam | Full Stack Web Developer\""
+  Header always add Link "<https://binzamangroup.com/humans.txt>; rel=\"humans\"; type=\"text/plain\""
 </IfModule>

@@ -499,6 +499,9 @@ export function PlaceholderApp() {
             <a href="/terms.html" className="hover:text-[#0f172a]">
               Terms
             </a>
+            <a href="/credits.html" className="hover:text-[#0f172a]">
+              Credits
+            </a>
             <a href="/llms.txt" className="hover:text-[#0f172a]">
               llms.txt
             </a>

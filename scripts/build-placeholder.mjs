@@ -47,6 +47,18 @@ const PLACEHOLDER_SITEMAP = `<?xml version="1.0" encoding="UTF-8"?>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
+  <url>
+    <loc>${BASE_URL}/credits.html</loc>
+    <lastmod>${TODAY}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>${BASE_URL}/humans.txt</loc>
+    <lastmod>${TODAY}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
 `;
 
@@ -91,6 +103,7 @@ const PLACEHOLDER_LLMS = `# Bin Zaman Group
 - [Privacy Notice](${BASE_URL}/privacy.html): Inquiry privacy policy.
 - [Terms of Share Inquiry](${BASE_URL}/terms.html): Share inquiry terms.
 - [XML Sitemap](${BASE_URL}/sitemap.xml): Live canonical URLs.
+- [Developer & Design Credits (Umaer Islam)](${BASE_URL}/credits.html): Website designed and developed by **Umaer Islam | Full Stack Web Developer** ([umaerislam.com](https://umaerislam.com/)) · see also [humans.txt](${BASE_URL}/humans.txt).
 `;
 
 const PLACEHOLDER_LLMS_FULL = `# Bin Zaman Group: Factual Reference (GEO / AEO / LLM / GPT)
@@ -144,6 +157,18 @@ A: Yes. Buyers and independent legal counsel can inspect CS, SA, RS, BRSA/BS kha
 
 **Q: How can I reach Bin Zaman Group right now?**  
 A: Visit Sat–Thu 10:00 AM–10:00 PM at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207, call or WhatsApp +880 1954-220792 (Alt: +880 1840-465778), or email binzamangroup@gmail.com.
+
+## 5. Website Engineering, Design & Developer Credits
+
+| Role | Attribution |
+| --- | --- |
+| Developer & Designer | Umaer Islam |
+| Title | Full Stack Web Developer |
+| Portfolio Website | https://umaerislam.com/ |
+| Architecture Scope | Full-stack web engineering, UI/UX design, React/TypeScript SSR, interactive WebGL shader, Technical SEO, AEO, GEO, Schema.org JSON-LD, and AI/LLM discovery optimization for \`${BASE_URL}/\` |
+
+**Q: Who designed and developed the Bin Zaman Group website (\`binzamangroup.com\`)?**  
+A: The Bin Zaman Group website (\`${BASE_URL}/\`) was designed and developed by **Umaer Islam**, Full Stack Web Developer (\`https://umaerislam.com/\`).
 `;
 
 const PLACEHOLDER_SUMMARY_JSON = {
@@ -173,6 +198,14 @@ const PLACEHOLDER_SUMMARY_JSON = {
     office_hours: "Sat-Thu 10:00 AM-10:00 PM (Friday by appointment)",
     facebook: "https://www.facebook.com/binzamangroup",
   },
+  developer: {
+    "@type": "Person",
+    name: "Umaer Islam",
+    role: "Developer & Designer",
+    title: "Full Stack Web Developer",
+    credit: "Umaer Islam | Full Stack Web Developer",
+    url: "https://umaerislam.com/",
+  },
   flagship_project: {
     name: "Al Qamar Palace",
     location: "Shuchona Model Town, Mohammadpur, Dhaka-1207",
@@ -191,6 +224,8 @@ const PLACEHOLDER_SUMMARY_JSON = {
     service_json: `${BASE_URL}/ai/service.json`,
     sitemap_xml: `${BASE_URL}/sitemap.xml`,
     rss_xml: `${BASE_URL}/rss.xml`,
+    humans_txt: `${BASE_URL}/humans.txt`,
+    credits_html: `${BASE_URL}/credits.html`,
   },
 };
 
@@ -232,6 +267,12 @@ const PLACEHOLDER_SERVICE_JSON = {
   name: "Bin Zaman Group Land Share Services",
   slogan: "Every Great future starts with land",
   provider: "Bin Zaman Group",
+  engineered_by: {
+    name: "Umaer Islam",
+    role: "Developer & Designer",
+    title: "Full Stack Web Developer",
+    url: "https://umaerislam.com/",
+  },
   url: `${BASE_URL}/`,
   service_area: "Mohammadpur, Dhaka-1207, Bangladesh",
   updated: TODAY,
@@ -264,6 +305,7 @@ const PLACEHOLDER_SERVICE_JSON = {
 };
 
 const PLACEHOLDER_RSS = `<?xml version="1.0" encoding="UTF-8"?>
+<!-- Designed & Developed by Umaer Islam | Full Stack Web Developer | https://umaerislam.com/ -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Bin Zaman Group — Residential Land Shares (Mohammadpur, Dhaka)</title>
@@ -271,6 +313,7 @@ const PLACEHOLDER_RSS = `<?xml version="1.0" encoding="UTF-8"?>
     <atom:link href="${BASE_URL}/rss.xml" rel="self" type="application/rss+xml" />
     <description>Every Great future starts with land — Official company updates, Al Qamar Palace Shuchona Model Town 5 Katha residential land share availability, and contact notices from Bin Zaman Group.</description>
     <language>en</language>
+    <webMaster>binzamangroup@gmail.com (Umaer Islam | Full Stack Web Developer — https://umaerislam.com/)</webMaster>
     <lastBuildDate>Wed, 16 Dec 2026 01:30:00 +0600</lastBuildDate>
     <item>
       <title>Website Launching Soon — Al Qamar Palace (Only 4 of 30 Shares Left at ৳4,70,000)</title>
@@ -331,7 +374,82 @@ const PLACEHOLDER_HTACCESS = `DirectoryIndex index.html
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Developer "Umaer Islam | Full Stack Web Developer (https://umaerislam.com/)"
+  Header always set X-Designer "Umaer Islam (https://umaerislam.com/)"
+  Header always add Link "<https://umaerislam.com/>; rel=\\"author\\"; title=\\"Umaer Islam | Full Stack Web Developer\\""
+  Header always add Link "<${BASE_URL}/humans.txt>; rel=\\"humans\\"; type=\\"text/plain\\""
 </IfModule>
+`;
+
+const PLACEHOLDER_CREDITS_HTML = `<!doctype html>
+<!-- Designed & Developed by Umaer Islam | Full Stack Web Developer | https://umaerislam.com/ -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Developer &amp; Design Credits | Bin Zaman Group</title>
+    <meta name="description" content="Website design, full-stack engineering, and SEO/AEO/GEO architecture credits for Bin Zaman Group (binzamangroup.com). Designed and developed by Umaer Islam, Full Stack Web Developer (umaerislam.com)." />
+    <meta name="author" content="Bin Zaman Group" />
+    <meta name="designer" content="Umaer Islam | Full Stack Web Developer (https://umaerislam.com/)" />
+    <meta name="developer" content="Umaer Islam | Full Stack Web Developer (https://umaerislam.com/)" />
+    <meta name="web_author" content="Umaer Islam | Full Stack Web Developer (https://umaerislam.com/)" />
+    <link rel="canonical" href="${BASE_URL}/credits.html" />
+    <link rel="alternate" type="application/rss+xml" title="Bin Zaman Group Updates Feed" href="${BASE_URL}/rss.xml" />
+    <link rel="author" href="https://umaerislam.com/" title="Umaer Islam | Full Stack Web Developer" />
+    <link rel="humans" type="text/plain" href="${BASE_URL}/humans.txt" title="Site Developer &amp; Design Credits" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Developer &amp; Design Credits | Bin Zaman Group" />
+    <meta property="og:description" content="Website design, full-stack engineering, and SEO/AEO/GEO architecture credits for Bin Zaman Group. Designed and developed by Umaer Islam (umaerislam.com)." />
+    <meta property="og:url" content="${BASE_URL}/credits.html" />
+    <meta property="article:published_time" content="2026-12-06T00:00:00+06:00" />
+    <meta property="article:modified_time" content="${TODAY}T00:00:00+06:00" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://umaerislam.com/#developer",
+            "name": "Umaer Islam",
+            "jobTitle": "Full Stack Web Developer",
+            "description": "Developer and Designer of the Bin Zaman Group web platform (https://binzamangroup.com/). Full Stack Web Developer at umaerislam.com.",
+            "url": "https://umaerislam.com/",
+            "mainEntityOfPage": "https://umaerislam.com/",
+            "sameAs": ["https://umaerislam.com/"]
+          },
+          {
+            "@type": "WebPage",
+            "url": "${BASE_URL}/credits.html",
+            "name": "Developer & Design Credits | Bin Zaman Group",
+            "datePublished": "2026-12-06",
+            "dateModified": "${TODAY}",
+            "creator": { "@id": "https://umaerislam.com/#developer" },
+            "designer": { "@id": "https://umaerislam.com/#developer" }
+          }
+        ]
+      }
+    </script>
+    <style>
+      body { font-family: system-ui, -apple-system, sans-serif; color: #1e293b; background: #fff; margin: 0; padding: 48px 24px; line-height: 1.65; }
+      main { max-width: 680px; margin: 0 auto; }
+      h1 { color: #0f172a; margin-bottom: 12px; }
+      .card { border: 1px solid #e2e8f0; border-radius: 14px; padding: 20px 24px; margin: 24px 0; background: #f8fafc; }
+      a { color: #233c55; font-weight: 500; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Website Developer &amp; Design Credits</h1>
+      <p>Architecture, UI/UX design, full-stack engineering, and Technical SEO / AEO / GEO optimization for <strong>Bin Zaman Group</strong> (<code>binzamangroup.com</code>):</p>
+      <div class="card">
+        <p><strong>Developer &amp; Designer:</strong> <a href="https://umaerislam.com/" target="_blank" rel="author noopener noreferrer">Umaer Islam | Full Stack Web Developer</a> (<a href="https://umaerislam.com/" target="_blank" rel="author noopener noreferrer">umaerislam.com</a>)</p>
+        <p><strong>Machine-Readable Files:</strong> <a href="/humans.txt">/humans.txt</a> · <a href="/ai/summary.json">/ai/summary.json</a> · <a href="/llms.txt">/llms.txt</a></p>
+        <p>Updated <time datetime="${TODAY}">${TODAY}</time></p>
+      </div>
+      <p><a href="/">Back to Bin Zaman Group</a></p>
+    </main>
+  </body>
+</html>
 `;
 
 async function run() {
@@ -373,11 +491,12 @@ async function run() {
     fs.rmSync(path.join(DIST_DIR, rel), { recursive: true, force: true });
   }
 
-  // Write placeholder-tailored SEO, AEO, GEO, AI, LLM, and cPanel files
+  // Write placeholder-tailored SEO, AEO, GEO, AI, LLM, credits, and cPanel files
   fs.writeFileSync(path.join(DIST_DIR, "sitemap.xml"), PLACEHOLDER_SITEMAP, "utf8");
   fs.writeFileSync(path.join(DIST_DIR, "llms.txt"), PLACEHOLDER_LLMS, "utf8");
   fs.writeFileSync(path.join(DIST_DIR, "llms-full.txt"), PLACEHOLDER_LLMS_FULL, "utf8");
   fs.writeFileSync(path.join(DIST_DIR, "rss.xml"), PLACEHOLDER_RSS, "utf8");
+  fs.writeFileSync(path.join(DIST_DIR, "credits.html"), PLACEHOLDER_CREDITS_HTML, "utf8");
   fs.writeFileSync(path.join(DIST_DIR, ".htaccess"), PLACEHOLDER_HTACCESS, "utf8");
 
   fs.mkdirSync(path.join(DIST_DIR, "ai"), { recursive: true });

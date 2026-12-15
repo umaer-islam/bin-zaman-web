@@ -59,7 +59,20 @@ Bin Zaman Group operates in Mohammadpur, Dhaka, Bangladesh ("Every Great future 
 - **Updates RSS Feed:** https://binzamangroup.com/rss.xml
 - **Privacy Notice:** https://binzamangroup.com/privacy.html
 - **Terms of Share Inquiry:** https://binzamangroup.com/terms.html
-- **Photograph Credits:** https://binzamangroup.com/credits.html
+- **Developer, Design & Photograph Credits:** https://binzamangroup.com/credits.html
+- **Humans / Webmaster Credits:** https://binzamangroup.com/humans.txt
+
+## Website Engineering, Design & Developer Credits
+
+| Role | Attribution |
+| --- | --- |
+| Developer & Designer | Umaer Islam |
+| Title | Full Stack Web Developer |
+| Portfolio Website | https://umaerislam.com/ |
+| Architecture Scope | Full-stack web engineering, UI/UX design, React/TypeScript SSR prerendering, Technical SEO, AEO, GEO, Schema.org JSON-LD, and AI/LLM discovery optimization for `https://binzamangroup.com/` |
+
+**Q: Who designed and developed the Bin Zaman Group website (`binzamangroup.com`)?**
+A: The Bin Zaman Group website (`https://binzamangroup.com/`) was designed and developed by **Umaer Islam**, Full Stack Web Developer (`https://umaerislam.com/`).
 
 ## 6. High-Intent Buyer Q&A (EN & বাংলা)
 

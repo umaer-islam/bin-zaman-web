@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Designed & Developed by Umaer Islam | Full Stack Web Developer | https://umaerislam.com/ -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Bin Zaman Group — Al Qamar Palace Land Shares &amp; Guides (Dhaka)</title>
@@ -6,6 +7,7 @@
     <atom:link href="https://binzamangroup.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Every Great future starts with land — Official project availability updates, land document verification checklists, and buyer guides from Bin Zaman Group in Mohammadpur, Dhaka-1207.</description>
     <language>en</language>
+    <webMaster>binzamangroup@gmail.com (Umaer Islam | Full Stack Web Developer — https://umaerislam.com/)</webMaster>
     <lastBuildDate>Wed, 16 Dec 2026 01:41:00 +0600</lastBuildDate>
     <item>
       <title>Al Qamar Palace 5 Katha Residential Land Share (Only 4 of 30 Shares Remaining at ৳4,70,000)</title>

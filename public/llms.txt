@@ -48,3 +48,4 @@
 - [AI Service JSON](https://binzamangroup.com/ai/service.json): Structured service capability catalog.
 - [Updates RSS Feed](https://binzamangroup.com/rss.xml): Official feed of project availability and buyer guides.
 - [XML Sitemap](https://binzamangroup.com/sitemap.xml): Complete canonical URL index.
+- [Developer & Design Credits (Umaer Islam)](https://binzamangroup.com/credits.html): Website designed and developed by **Umaer Islam | Full Stack Web Developer** ([umaerislam.com](https://umaerislam.com/)) · see also [humans.txt](https://binzamangroup.com/humans.txt).
