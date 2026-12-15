@@ -1,9 +1,10 @@
 {
   "schema_version": "1.0",
   "name": "Bin Zaman Group",
-  "tagline": "Where Groundwork Meets Greatness.",
-  "tagline_bn": "সঠিক ভিত্তি, বড় ভবিষ্যৎ",
-  "description": "Bin Zaman Group is a residential land share development company in Mohammadpur, Dhaka, Bangladesh focused on document-first buyer verification, direct Saf Kabla registration, and co-owner apartment planning.",
+  "slogan": "Every Great future starts with land",
+  "tagline": "Every Great future starts with land",
+  "tagline_bn": "প্রতিটি বড় ভবিষ্যতের শুরু জমি দিয়েই",
+  "description": "Every Great future starts with land — Bin Zaman Group is a residential land share development company in Mohammadpur, Dhaka, Bangladesh focused on document-first buyer verification, direct Saf Kabla registration, and co-owner apartment planning.",
   "url": "https://binzamangroup.com/",
   "language": ["en", "bn"],
   "updated": "2026-12-16",

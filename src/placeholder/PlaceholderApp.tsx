@@ -486,7 +486,8 @@ export function PlaceholderApp() {
         {/* Compact Footer */}
         <footer className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-[#233c55]/12 pt-6 text-xs text-[#547083] sm:flex-row">
           <div>
-            &copy; 2026 {SITE_INFO.brandName}. {SITE_INFO.officeAddress}.
+            &copy; 2026 {SITE_INFO.brandName} · {SITE_INFO.tagline}.{" "}
+            {SITE_INFO.officeAddress}.
           </div>
           <nav
             aria-label="Legal and machine discovery links"

@@ -52,7 +52,7 @@ const PLACEHOLDER_SITEMAP = `<?xml version="1.0" encoding="UTF-8"?>
 
 const PLACEHOLDER_LLMS = `# Bin Zaman Group
 
-> Residential land share development company in Mohammadpur, Dhaka, Bangladesh ("Where Groundwork Meets Greatness." / সঠিক ভিত্তি, বড় ভবিষ্যৎ). Full website is currently under testing and maintenance; our Mohammadpur site office and buyer verification desk are open Sat–Thu, 10:00 AM–10:00 PM.
+> Residential land share development company in Mohammadpur, Dhaka, Bangladesh ("Every Great future starts with land" / প্রতিটি বড় ভবিষ্যতের শুরু জমি দিয়েই). Full website is currently under testing and maintenance; our Mohammadpur site office and buyer verification desk are open Sat–Thu, 10:00 AM–10:00 PM.
 
 ## Site Status & Active Services
 
@@ -101,14 +101,14 @@ Web Status: Full website under testing and maintenance; active placeholder page 
 
 ## 1. Entity Overview
 
-Bin Zaman Group operates in Mohammadpur, Dhaka, Bangladesh focusing on registered residential land share ownership (\`land share\` / \`flat share\` model). Buyers acquire proportional undivided shares of a verified 5-katha residential plot directly via Saf Kabla registration and jointly plan multi-storey apartment construction afterward. While our full web application is under active testing and maintenance, buyers can inspect all CS, SA, RS, BRSA/BS khatians, Namjari mutation, DCR, Khajna receipts, and Bia deeds in person at our Mohammadpur office.
+Bin Zaman Group operates in Mohammadpur, Dhaka, Bangladesh ("Every Great future starts with land" / প্রতিটি বড় ভবিষ্যতের শুরু জমি দিয়েই), focusing on registered residential land share ownership (\`land share\` / \`flat share\` model). Buyers acquire proportional undivided shares of a verified 5-katha residential plot directly via Saf Kabla registration and jointly plan multi-storey apartment construction afterward. While our full web application is under active testing and maintenance, buyers can inspect all CS, SA, RS, BRSA/BS khatians, Namjari mutation, DCR, Khajna receipts, and Bia deeds in person at our Mohammadpur office.
 
 ## 2. Verified Official Contact Information (NAP)
 
 | Field | Value |
 | --- | --- |
 | Brand Name | Bin Zaman Group |
-| Tagline (EN / BN) | Where Groundwork Meets Greatness. / সঠিক ভিত্তি, বড় ভবিষ্যৎ |
+| Slogan / Tagline (EN / BN) | Every Great future starts with land / প্রতিটি বড় ভবিষ্যতের শুরু জমি দিয়েই |
 | Primary Phone & WhatsApp | +880 1954-220792 |
 | Alt Phone | +880 1840-465778 (018404 65778) |
 | Email | binzamangroup@gmail.com |
@@ -149,11 +149,12 @@ A: Visit Sat–Thu 10:00 AM–10:00 PM at House 10, Road 04, Shuchona Model Town
 const PLACEHOLDER_SUMMARY_JSON = {
   schema_version: "1.0",
   name: "Bin Zaman Group",
-  tagline: "Where Groundwork Meets Greatness.",
-  tagline_bn: "সঠিক ভিত্তি, বড় ভবিষ্যৎ",
+  slogan: "Every Great future starts with land",
+  tagline: "Every Great future starts with land",
+  tagline_bn: "প্রতিটি বড় ভবিষ্যতের শুরু জমি দিয়েই",
   site_status: "Under testing and maintenance (active business & office open)",
   description:
-    "Bin Zaman Group is a residential land share development company in Mohammadpur, Dhaka, Bangladesh focused on document-first buyer verification, direct Saf Kabla registration, and co-owner apartment planning.",
+    "Every Great future starts with land — Bin Zaman Group is a residential land share development company in Mohammadpur, Dhaka, Bangladesh focused on document-first buyer verification, direct Saf Kabla registration, and co-owner apartment planning.",
   url: `${BASE_URL}/`,
   language: ["en", "bn"],
   updated: TODAY,
@@ -229,6 +230,7 @@ const PLACEHOLDER_FAQ_JSON = {
 const PLACEHOLDER_SERVICE_JSON = {
   schema_version: "1.0",
   name: "Bin Zaman Group Land Share Services",
+  slogan: "Every Great future starts with land",
   provider: "Bin Zaman Group",
   url: `${BASE_URL}/`,
   service_area: "Mohammadpur, Dhaka-1207, Bangladesh",
@@ -267,7 +269,7 @@ const PLACEHOLDER_RSS = `<?xml version="1.0" encoding="UTF-8"?>
     <title>Bin Zaman Group — Residential Land Shares (Mohammadpur, Dhaka)</title>
     <link>${BASE_URL}/</link>
     <atom:link href="${BASE_URL}/rss.xml" rel="self" type="application/rss+xml" />
-    <description>Official company updates, Shuchona Model Town 5 Katha residential land share availability, and contact notices from Bin Zaman Group.</description>
+    <description>Every Great future starts with land — Official company updates, Al Qamar Palace Shuchona Model Town 5 Katha residential land share availability, and contact notices from Bin Zaman Group.</description>
     <language>en</language>
     <lastBuildDate>Wed, 16 Dec 2026 01:30:00 +0600</lastBuildDate>
     <item>

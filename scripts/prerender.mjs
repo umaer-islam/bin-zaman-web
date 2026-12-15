@@ -10,7 +10,7 @@ const ORGANIZATION_NODE = {
   "@type": "Organization",
   "@id": `${BASE_URL}/#organization`,
   name: "Bin Zaman Group",
-  slogan: "Where Groundwork Meets Greatness.",
+  slogan: "Every Great future starts with land",
   url: `${BASE_URL}/`,
   logo: {
     "@type": "ImageObject",
@@ -53,7 +53,7 @@ const REAL_ESTATE_AGENT_NODE = {
   "@id": `${BASE_URL}/#realestateagent`,
   name: "Bin Zaman Group",
   description:
-    "Residential land share firm in Mohammadpur, Dhaka, offering Saf Kabla undivided land share ownership and document-first verification.",
+    "Bin Zaman Group (Every Great future starts with land) — Residential land share firm in Mohammadpur, Dhaka, offering Saf Kabla undivided land share ownership and document-first verification.",
   url: `${BASE_URL}/`,
   image: `${BASE_URL}/og-image.png`,
   telephone: "+880 1954-220792",
@@ -201,7 +201,7 @@ const ROUTES = [
     description:
       "Registered 5-katha residential land shares at Al Qamar Palace in Shuchona Model Town, Mohammadpur. Only 4 of 30 shares open at ৳4,70,000 per share.",
     keywords:
-      "Bin Zaman Group, Al Qamar Palace, Land Share Bangladesh, Land Share Mohammadpur Dhaka, Shuchona Model Town Land Share, 5 Katha Plot Dhaka-1207, 4.7 Lakh BDT Land Share, Saf Kabla Registration",
+      "Bin Zaman Group, Every Great future starts with land, Al Qamar Palace, Land Share Bangladesh, Land Share Mohammadpur Dhaka, Shuchona Model Town Land Share, 5 Katha Plot Dhaka-1207, 4.7 Lakh BDT Land Share, Saf Kabla Registration",
     breadcrumbs: [{ name: "Home", url: `${BASE_URL}/` }],
     extraNodes: [
       LISTING_NODE,
@@ -268,9 +268,9 @@ const ROUTES = [
     visibleName: "About Bin Zaman Group",
     title: "About Bin Zaman Group | Mohammadpur, Dhaka Real Estate Firm",
     description:
-      "Bin Zaman Group (Where Groundwork Meets Greatness — সঠিক ভিত্তি, বড় ভবিষ্যৎ) is a Mohammadpur, Dhaka real estate firm focused on document-first transparency.",
+      "Bin Zaman Group ('Every Great future starts with land' — প্রতিটি বড় ভবিষ্যতের শুরু জমি দিয়েই) is a Mohammadpur, Dhaka real estate firm focused on document-first transparency.",
     keywords:
-      "Bin Zaman Group Dhaka, Bin Zaman Group Mohammadpur, About Bin Zaman Group, Real Estate Bangladesh",
+      "Bin Zaman Group Dhaka, Bin Zaman Group Mohammadpur, Every Great future starts with land, About Bin Zaman Group, Real Estate Bangladesh",
     breadcrumbs: [
       { name: "Home", url: `${BASE_URL}/` },
       { name: "About", url: `${BASE_URL}/about` },

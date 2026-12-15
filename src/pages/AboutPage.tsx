@@ -11,7 +11,7 @@ export function AboutPage() {
       <PageHeader
         eyebrow="Dhaka Real Estate Entity · Company Profile"
         title="About Bin Zaman Group"
-        summary="Bin Zaman Group is a residential land share development company based in Mohammadpur, Dhaka, Bangladesh. Guided by 'Where Groundwork Meets Greatness' (সঠিক ভিত্তি, বড় ভবিষ্যৎ), the firm focuses on document-first buyer verification, transparent undivided Saf Kabla share allocation, and collective homeowner planning."
+        summary="Bin Zaman Group is a residential land share development company based in Mohammadpur, Dhaka, Bangladesh. Guided by 'Every Great future starts with land' (প্রতিটি বড় ভবিষ্যতের শুরু জমি দিয়েই), the firm focuses on document-first buyer verification, transparent undivided Saf Kabla share allocation, and collective homeowner planning."
         highlights={[
           "Mohammadpur, Dhaka, Bangladesh",
           "document-first buyer verification",
@@ -28,14 +28,14 @@ export function AboutPage() {
           <ScrollSettle className="span-6">
             <div className="section-head">
               <h2>
-                Where{" "}
+                Every Great{" "}
                 <AnnotationText type="underline" color="#233c55" strokeWidth={2}>
-                  Groundwork
+                  future
                 </AnnotationText>{" "}
-                Meets Greatness
+                starts with land
               </h2>
               <p className="t-lead" lang="bn">
-                সঠিক ভিত্তি, বড় ভবিষ্যৎ
+                {SITE_INFO.taglineBn}
               </p>
               <p>
                 Home ownership in Dhaka starts long before concrete is poured—it

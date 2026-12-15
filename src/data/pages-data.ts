@@ -23,7 +23,7 @@ export const ROUTE_METAS: Record<string, RouteMeta> = {
     description:
       "Registered 5-katha residential land shares at Al Qamar Palace in Shuchona Model Town, Mohammadpur. Only 4 of 30 shares open at ৳4,70,000 per share.",
     keywords:
-      "Bin Zaman Group, Al Qamar Palace, Land Share Bangladesh, Land Share Mohammadpur Dhaka, Shuchona Model Town Land Share, 5 Katha Plot Dhaka-1207, 4.7 Lakh BDT Land Share, Saf Kabla Registration",
+      "Bin Zaman Group, Every Great future starts with land, Al Qamar Palace, Land Share Bangladesh, Land Share Mohammadpur Dhaka, Shuchona Model Town Land Share, 5 Katha Plot Dhaka-1207, 4.7 Lakh BDT Land Share, Saf Kabla Registration",
     schemaType: "Home",
     breadcrumbName: "Home",
   },
@@ -51,9 +51,9 @@ export const ROUTE_METAS: Record<string, RouteMeta> = {
     path: "/about",
     title: "About Bin Zaman Group | Mohammadpur, Dhaka Real Estate Firm",
     description:
-      "Bin Zaman Group (Where Groundwork Meets Greatness — সঠিক ভিত্তি, বড় ভবিষ্যৎ) is a Mohammadpur, Dhaka real estate firm focused on document-first transparency.",
+      "Bin Zaman Group ('Every Great future starts with land' — প্রতিটি বড় ভবিষ্যতের শুরু জমি দিয়েই) is a Mohammadpur, Dhaka real estate firm focused on document-first transparency.",
     keywords:
-      "Bin Zaman Group Dhaka, Bin Zaman Group Mohammadpur, Where Groundwork Meets Greatness, Bangladesh Real Estate Land Share Firm",
+      "Bin Zaman Group Dhaka, Bin Zaman Group Mohammadpur, Every Great future starts with land, Bangladesh Real Estate Land Share Firm",
     schemaType: "About",
     breadcrumbName: "About",
   },

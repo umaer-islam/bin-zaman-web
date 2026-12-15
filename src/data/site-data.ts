@@ -25,8 +25,8 @@ export interface QuestionItem {
 
 export const SITE_INFO = {
   brandName: "Bin Zaman Group",
-  tagline: "Where Groundwork Meets Greatness.",
-  taglineBn: "সঠিক ভিত্তি, বড় ভবিষ্যৎ",
+  tagline: "Every Great future starts with land",
+  taglineBn: "প্রতিটি বড় ভবিষ্যতের শুরু জমি দিয়েই",
   siteUrl: "https://binzamangroup.com",
   editorialTeam: "Bin Zaman Group Editorial & Advisory Team, Dhaka",
   datePublished: "2026-12-06",

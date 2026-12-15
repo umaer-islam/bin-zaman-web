@@ -1,6 +1,7 @@
 import { HighlightText } from "./motion-brew/HighlightText";
 import { Link } from "react-router-dom";
 import { ScrollSettle } from "./motion/ScrollSettle";
+import { SITE_INFO } from "../data/site-data";
 
 export function StatementSection() {
   return (
@@ -13,8 +14,8 @@ export function StatementSection() {
         <ScrollSettle className="span-5">
           <div className="section-head statement__head">
             <p className="t-label muted">
-              Where Groundwork Meets Greatness ·{" "}
-              <span lang="bn">সঠিক ভিত্তি, বড় ভবিষ্যৎ</span>
+              {SITE_INFO.tagline} ·{" "}
+              <span lang="bn">{SITE_INFO.taglineBn}</span>
             </p>
             <h2 id="statement-h">Direct land title before construction</h2>
           </div>
