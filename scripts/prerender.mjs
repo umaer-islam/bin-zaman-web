@@ -11,8 +11,9 @@ const DEVELOPER_NODE = {
   "@id": "https://umaerislam.com/#developer",
   name: "Umaer Islam",
   jobTitle: "Full Stack Web Developer",
+  email: "umaerislam23@gmail.com",
   description:
-    "Developer and Designer of the Bin Zaman Group web platform (https://binzamangroup.com/). Full Stack Web Developer at umaerislam.com.",
+    "Developer and Designer of the Bin Zaman Group web platform (https://binzamangroup.com/). Full Stack Web Developer at umaerislam.com (contact: umaerislam23@gmail.com).",
   url: "https://umaerislam.com/",
   mainEntityOfPage: "https://umaerislam.com/",
   sameAs: ["https://umaerislam.com/"],

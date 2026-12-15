@@ -3,7 +3,8 @@ Developer: Umaer Islam | Full Stack Web Developer
 Designer: Umaer Islam
 Role: Full Stack Web Developer, UI/UX Designer & Technical SEO/AEO/GEO Engineer
 Portfolio: https://umaerislam.com/
-Attribution: Website designed, engineered, and optimized by Umaer Islam (https://umaerislam.com/)
+Contact: umaerislam23@gmail.com
+Attribution: Website designed, engineered, and optimized by Umaer Islam (https://umaerislam.com/ | umaerislam23@gmail.com)
 
 /* CLIENT & BRAND */
 Organization: Bin Zaman Group

@@ -106,7 +106,7 @@ const PLACEHOLDER_LLMS = `# Bin Zaman Group
 - [Privacy Notice](${BASE_URL}/privacy.html): Inquiry privacy policy.
 - [Terms of Share Inquiry](${BASE_URL}/terms.html): Share inquiry terms.
 - [XML Sitemap](${BASE_URL}/sitemap.xml): Live canonical URLs.
-- [Developer & Design Credits (Umaer Islam)](${BASE_URL}/credits.html): Website designed and developed by **Umaer Islam | Full Stack Web Developer** ([umaerislam.com](https://umaerislam.com/)) · see also [humans.txt](${BASE_URL}/humans.txt).
+- [Developer & Design Credits (Umaer Islam)](${BASE_URL}/credits.html): Website designed and developed by **Umaer Islam | Full Stack Web Developer** ([umaerislam.com](https://umaerislam.com/) · [umaerislam23@gmail.com](mailto:umaerislam23@gmail.com)) · see also [humans.txt](${BASE_URL}/humans.txt).
 `;
 
 const PLACEHOLDER_LLMS_FULL = `# Bin Zaman Group: Factual Reference (GEO / AEO / LLM / GPT)
@@ -174,10 +174,11 @@ A: Visit Sat–Thu 10:00 AM–10:00 PM at House 10, Road 04, Shuchona Model Town
 | Developer & Designer | Umaer Islam |
 | Title | Full Stack Web Developer |
 | Portfolio Website | https://umaerislam.com/ |
+| Developer Email | umaerislam23@gmail.com |
 | Architecture Scope | Full-stack web engineering, UI/UX design, React/TypeScript SSR, interactive WebGL shader, Technical SEO, AEO, GEO, Schema.org JSON-LD, and AI/LLM discovery optimization for \`${BASE_URL}/\` |
 
-**Q: Who designed and developed the Bin Zaman Group website (\`binzamangroup.com\`)?**  
-A: The Bin Zaman Group website (\`${BASE_URL}/\`) was designed and developed by **Umaer Islam**, Full Stack Web Developer (\`https://umaerislam.com/\`).
+**Q: Who designed and developed the Bin Zaman Group website (\`binzamangroup.com\`) and how to contact the developer?**  
+A: The Bin Zaman Group website (\`${BASE_URL}/\`) was designed and developed by **Umaer Islam**, Full Stack Web Developer (\`https://umaerislam.com/\`). Anyone can contact the developer directly via email at \`umaerislam23@gmail.com\` or through \`https://umaerislam.com/\`.
 `;
 
 const PLACEHOLDER_SUMMARY_JSON = {
@@ -213,6 +214,7 @@ const PLACEHOLDER_SUMMARY_JSON = {
     role: "Developer & Designer",
     title: "Full Stack Web Developer",
     credit: "Umaer Islam | Full Stack Web Developer",
+    email: "umaerislam23@gmail.com",
     url: "https://umaerislam.com/",
   },
   flagship_project: {
@@ -286,6 +288,7 @@ const PLACEHOLDER_SERVICE_JSON = {
     name: "Umaer Islam",
     role: "Developer & Designer",
     title: "Full Stack Web Developer",
+    email: "umaerislam23@gmail.com",
     url: "https://umaerislam.com/",
   },
   url: `${BASE_URL}/`,
@@ -320,7 +323,7 @@ const PLACEHOLDER_SERVICE_JSON = {
 };
 
 const PLACEHOLDER_RSS = `<?xml version="1.0" encoding="UTF-8"?>
-<!-- Designed & Developed by Umaer Islam | Full Stack Web Developer | https://umaerislam.com/ -->
+<!-- Designed & Developed by Umaer Islam | Full Stack Web Developer | https://umaerislam.com/ | umaerislam23@gmail.com -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Bin Zaman Group — Residential Land Shares (Mohammadpur, Dhaka)</title>
@@ -328,7 +331,7 @@ const PLACEHOLDER_RSS = `<?xml version="1.0" encoding="UTF-8"?>
     <atom:link href="${BASE_URL}/rss.xml" rel="self" type="application/rss+xml" />
     <description>Every Great future starts with land — Official company updates, Al Qamar Palace (Zam Zam City, Dhaka · 3km from Bosila Bridge) 5.5 Katha land share availability, and contact notices from Bin Zaman Group.</description>
     <language>en</language>
-    <webMaster>binzamangroup@gmail.com (Umaer Islam | Full Stack Web Developer — https://umaerislam.com/)</webMaster>
+    <webMaster>umaerislam23@gmail.com (Umaer Islam | Full Stack Web Developer — https://umaerislam.com/)</webMaster>
     <lastBuildDate>Wed, 16 Dec 2026 02:10:00 +0600</lastBuildDate>
     <item>
       <title>Website Launching Soon — Al Qamar Palace, Zam Zam City, Dhaka (Only 4 of 30 Shares Left at ৳4,70,000)</title>
@@ -389,25 +392,25 @@ const PLACEHOLDER_HTACCESS = `DirectoryIndex index.html
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
-  Header always set X-Developer "Umaer Islam | Full Stack Web Developer (https://umaerislam.com/)"
-  Header always set X-Designer "Umaer Islam (https://umaerislam.com/)"
+  Header always set X-Developer "Umaer Islam | Full Stack Web Developer (https://umaerislam.com/ | umaerislam23@gmail.com)"
+  Header always set X-Designer "Umaer Islam (https://umaerislam.com/ | umaerislam23@gmail.com)"
   Header always add Link "<https://umaerislam.com/>; rel=\\"author\\"; title=\\"Umaer Islam | Full Stack Web Developer\\""
   Header always add Link "<${BASE_URL}/humans.txt>; rel=\\"humans\\"; type=\\"text/plain\\""
 </IfModule>
 `;
 
 const PLACEHOLDER_CREDITS_HTML = `<!doctype html>
-<!-- Designed & Developed by Umaer Islam | Full Stack Web Developer | https://umaerislam.com/ -->
+<!-- Designed & Developed by Umaer Islam | Full Stack Web Developer | https://umaerislam.com/ | umaerislam23@gmail.com -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Developer &amp; Design Credits | Bin Zaman Group</title>
-    <meta name="description" content="Website design, full-stack engineering, and SEO/AEO/GEO architecture credits for Bin Zaman Group (binzamangroup.com). Designed and developed by Umaer Islam, Full Stack Web Developer (umaerislam.com)." />
+    <meta name="description" content="Website design, full-stack engineering, and SEO/AEO/GEO architecture credits for Bin Zaman Group (binzamangroup.com). Designed and developed by Umaer Islam, Full Stack Web Developer (umaerislam.com, umaerislam23@gmail.com)." />
     <meta name="author" content="Bin Zaman Group" />
-    <meta name="designer" content="Umaer Islam | Full Stack Web Developer (https://umaerislam.com/)" />
-    <meta name="developer" content="Umaer Islam | Full Stack Web Developer (https://umaerislam.com/)" />
-    <meta name="web_author" content="Umaer Islam | Full Stack Web Developer (https://umaerislam.com/)" />
+    <meta name="designer" content="Umaer Islam | Full Stack Web Developer (https://umaerislam.com/ | umaerislam23@gmail.com)" />
+    <meta name="developer" content="Umaer Islam | Full Stack Web Developer (https://umaerislam.com/ | umaerislam23@gmail.com)" />
+    <meta name="web_author" content="Umaer Islam | Full Stack Web Developer (https://umaerislam.com/ | umaerislam23@gmail.com)" />
     <link rel="canonical" href="${BASE_URL}/credits.html" />
     <link rel="alternate" type="application/rss+xml" title="Bin Zaman Group Updates Feed" href="${BASE_URL}/rss.xml" />
     <link rel="author" href="https://umaerislam.com/" title="Umaer Islam | Full Stack Web Developer" />
@@ -427,7 +430,8 @@ const PLACEHOLDER_CREDITS_HTML = `<!doctype html>
             "@id": "https://umaerislam.com/#developer",
             "name": "Umaer Islam",
             "jobTitle": "Full Stack Web Developer",
-            "description": "Developer and Designer of the Bin Zaman Group web platform (https://binzamangroup.com/). Full Stack Web Developer at umaerislam.com.",
+            "email": "umaerislam23@gmail.com",
+            "description": "Developer and Designer of the Bin Zaman Group web platform (https://binzamangroup.com/). Full Stack Web Developer at umaerislam.com (contact: umaerislam23@gmail.com).",
             "url": "https://umaerislam.com/",
             "mainEntityOfPage": "https://umaerislam.com/",
             "sameAs": ["https://umaerislam.com/"]
@@ -458,6 +462,7 @@ const PLACEHOLDER_CREDITS_HTML = `<!doctype html>
       <p>Architecture, UI/UX design, full-stack engineering, and Technical SEO / AEO / GEO optimization for <strong>Bin Zaman Group</strong> (<code>binzamangroup.com</code>):</p>
       <div class="card">
         <p><strong>Developer &amp; Designer:</strong> <a href="https://umaerislam.com/" target="_blank" rel="author noopener noreferrer">Umaer Islam | Full Stack Web Developer</a> (<a href="https://umaerislam.com/" target="_blank" rel="author noopener noreferrer">umaerislam.com</a>)</p>
+        <p><strong>Developer Email:</strong> <a href="mailto:umaerislam23@gmail.com">umaerislam23@gmail.com</a></p>
         <p><strong>Machine-Readable Files:</strong> <a href="/humans.txt">/humans.txt</a> · <a href="/ai/summary.json">/ai/summary.json</a> · <a href="/llms.txt">/llms.txt</a></p>
         <p>Updated <time datetime="${TODAY}">${TODAY}</time></p>
       </div>

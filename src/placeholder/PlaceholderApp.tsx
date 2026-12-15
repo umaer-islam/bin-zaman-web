@@ -489,9 +489,29 @@ export function PlaceholderApp() {
 
         {/* Compact Footer */}
         <footer className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-[#233c55]/12 pt-6 text-xs text-[#547083] sm:flex-row">
-          <div>
-            &copy; 2026 {SITE_INFO.brandName} · {SITE_INFO.tagline}.{" "}
-            {SITE_INFO.officeAddress}.
+          <div className="space-y-1 text-center sm:text-left">
+            <div>
+              &copy; 2026 {SITE_INFO.brandName} · {SITE_INFO.tagline}.{" "}
+              {SITE_INFO.officeAddress}.
+            </div>
+            <div>
+              Developer:{" "}
+              <a
+                href="https://umaerislam.com/"
+                target="_blank"
+                rel="author noopener noreferrer"
+                className="font-medium text-[#233c55] hover:underline"
+              >
+                Umaer Islam
+              </a>{" "}
+              | Full Stack Web Developer ·{" "}
+              <a
+                href="mailto:umaerislam23@gmail.com"
+                className="hover:text-[#0f172a] hover:underline"
+              >
+                umaerislam23@gmail.com
+              </a>
+            </div>
           </div>
           <nav
             aria-label="Legal and machine discovery links"

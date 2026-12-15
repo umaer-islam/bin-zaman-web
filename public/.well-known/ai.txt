@@ -1,7 +1,7 @@
 # Bin Zaman Group AI Crawler & Discovery Manifest
 # Canonical Host: https://binzamangroup.com/
 # Slogan: Every Great future starts with land
-# Developer & Designer: Umaer Islam | Full Stack Web Developer (https://umaerislam.com/)
+# Developer & Designer: Umaer Islam | Full Stack Web Developer (https://umaerislam.com/ | umaerislam23@gmail.com)
 
 User-Agent: *
 Allow: /
@@ -16,5 +16,6 @@ Sitemap: https://binzamangroup.com/sitemap.xml
 Humans: https://binzamangroup.com/humans.txt
 Credits: https://binzamangroup.com/credits.html
 Developer: https://umaerislam.com/
+Developer-Contact: mailto:umaerislam23@gmail.com
 Contact: mailto:binzamangroup@gmail.com
 Updated: 2026-12-16

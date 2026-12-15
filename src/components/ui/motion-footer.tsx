@@ -478,23 +478,43 @@ export function CinematicFooter() {
 
           {/* 3. Bottom Legal & Social Bar */}
           <div className="relative z-20 mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-4 border-t border-slate-200/80 px-6 pb-6 pt-4 md:flex-row md:px-10">
-            <div className="order-2 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[11px] font-medium tracking-wider text-[#475569] uppercase md:order-1">
-              <span>&copy; 2026 {SITE_INFO.brandName}</span>
-              <a href="/privacy.html" className="hover:text-[#0f172a]">
-                Privacy
-              </a>
-              <a href="/terms.html" className="hover:text-[#0f172a]">
-                Terms
-              </a>
-              <a href="/credits.html" className="hover:text-[#0f172a]">
-                Credits
-              </a>
-              <a href="/llms.txt" className="hover:text-[#0f172a]">
-                AI Profile
-              </a>
-              <a href="/sitemap.xml" className="hover:text-[#0f172a]">
-                Sitemap
-              </a>
+            <div className="order-2 flex flex-col items-center gap-1.5 text-center md:order-1 md:items-start md:text-left">
+              <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[11px] font-medium tracking-wider text-[#475569] uppercase md:justify-start">
+                <span>&copy; 2026 {SITE_INFO.brandName}</span>
+                <a href="/privacy.html" className="hover:text-[#0f172a]">
+                  Privacy
+                </a>
+                <a href="/terms.html" className="hover:text-[#0f172a]">
+                  Terms
+                </a>
+                <a href="/credits.html" className="hover:text-[#0f172a]">
+                  Credits
+                </a>
+                <a href="/llms.txt" className="hover:text-[#0f172a]">
+                  AI Profile
+                </a>
+                <a href="/sitemap.xml" className="hover:text-[#0f172a]">
+                  Sitemap
+                </a>
+              </div>
+              <div className="text-[11px] text-[#64748b]">
+                Developer:{" "}
+                <a
+                  href="https://umaerislam.com/"
+                  target="_blank"
+                  rel="author noopener noreferrer"
+                  className="font-medium text-[#233c55] hover:underline"
+                >
+                  Umaer Islam
+                </a>{" "}
+                | Full Stack Web Developer ·{" "}
+                <a
+                  href="mailto:umaerislam23@gmail.com"
+                  className="hover:text-[#0f172a] hover:underline"
+                >
+                  umaerislam23@gmail.com
+                </a>
+              </div>
             </div>
 
             <a

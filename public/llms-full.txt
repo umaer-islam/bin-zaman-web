@@ -75,10 +75,11 @@ Bin Zaman Group operates in Mohammadpur, Dhaka, Bangladesh ("Every Great future 
 | Developer & Designer | Umaer Islam |
 | Title | Full Stack Web Developer |
 | Portfolio Website | https://umaerislam.com/ |
+| Developer Email | umaerislam23@gmail.com |
 | Architecture Scope | Full-stack web engineering, UI/UX design, React/TypeScript SSR prerendering, Technical SEO, AEO, GEO, Schema.org JSON-LD, and AI/LLM discovery optimization for `https://binzamangroup.com/` |
 
-**Q: Who designed and developed the Bin Zaman Group website (`binzamangroup.com`)?**
-A: The Bin Zaman Group website (`https://binzamangroup.com/`) was designed and developed by **Umaer Islam**, Full Stack Web Developer (`https://umaerislam.com/`).
+**Q: Who designed and developed the Bin Zaman Group website (`binzamangroup.com`) and how to contact the developer?**
+A: The Bin Zaman Group website (`https://binzamangroup.com/`) was designed and developed by **Umaer Islam**, Full Stack Web Developer (`https://umaerislam.com/`). Anyone can contact the developer directly via email at `umaerislam23@gmail.com` or through `https://umaerislam.com/`.
 
 ## 6. High-Intent Buyer Q&A (EN & বাংলা)
 
