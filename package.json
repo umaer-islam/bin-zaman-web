@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir dist/server && node scripts/prerender.mjs",
+    "build:placeholder": "tsc -b && node scripts/build-placeholder.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },
