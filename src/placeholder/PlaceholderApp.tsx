@@ -38,6 +38,11 @@ const PLACEHOLDER_FAQS = [
     answer:
       "Visit Sat–Thu 10:00 AM–10:00 PM at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207, call or WhatsApp +880 1954-220792 (Alt: +880 1840-465778), or email binzamangroup@gmail.com to arrange a guided Zam Zam City site visit.",
   },
+  {
+    question: "How do I join the Bin Zaman Group priority waitlist?",
+    answer:
+      "Submit your email address (and optional phone number or share note) in the Join Waitlist form on binzamangroup.com/#waitlist to receive priority alerts when the full platform launches, when new land shares open at Al Qamar Palace (৳4,70,000/share), or when upcoming projects release.",
+  },
 ] as const;
 
 const HIGHLIGHT_PILLS = [
@@ -458,7 +463,7 @@ export function PlaceholderApp() {
               </h2>
             </div>
             <p className="text-xs text-[#547083]">
-              Updated <time dateTime="2026-12-16">2026-12-16</time> ·{" "}
+              Updated <time dateTime="2026-12-23">2026-12-23</time> ·{" "}
               <span className="font-medium text-[#233c55]">
                 {SITE_INFO.editorialTeam}
               </span>

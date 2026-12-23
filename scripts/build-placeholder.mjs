@@ -6,7 +6,7 @@ import { build } from "vite";
 const BASE_URL = "https://binzamangroup.com";
 const DIST_DIR = path.resolve("dist-placeholder");
 const SERVER_DIR = path.join(DIST_DIR, "server");
-const TODAY = "2026-12-16";
+const TODAY = "2026-12-23";
 
 const PLACEHOLDER_SITEMAP = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset
@@ -83,6 +83,7 @@ const PLACEHOLDER_LLMS = `# Bin Zaman Group
 ## Live Pages & Official Links
 
 - [Official Landing Page](${BASE_URL}/): Live brand identity, Mohammadpur office hours, direct WhatsApp/phone/email contact, flagship 5.5-katha offer details, and verified buyer FAQs.
+- [Priority Waitlist Signup](${BASE_URL}/#waitlist): Join the waitlist via email (POST \`https://formspree.io/f/xvkrvbzk\`) for full platform launch alerts, Al Qamar Palace share updates, and upcoming project releases.
 - [OpenStreetMap Directions](https://www.openstreetmap.org/search?query=Road%2004%20Shuchona%20Model%20Town%20Mohammadpur%20Dhaka): Bin Zaman Group Mohammadpur office (House 10, Road 04, Shuchona Model Town, Dhaka-1207); active plot at Zam Zam City, Dhaka (3km from Bosila Bridge).
 - [Official Facebook Page](https://www.facebook.com/binzamangroup): Direct social updates and announcements.
 
@@ -167,6 +168,9 @@ A: Yes. Buyers and independent legal counsel can inspect CS, SA, RS, BRSA/BS kha
 **Q: How can I reach Bin Zaman Group right now?**  
 A: Visit Sat–Thu 10:00 AM–10:00 PM at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207, call or WhatsApp +880 1954-220792 (Alt: +880 1840-465778), or email binzamangroup@gmail.com to arrange a guided Zam Zam City site visit.
 
+**Q: How do I join the Bin Zaman Group priority waitlist?**  
+A: Submit your email address (and optional phone number or share note) in the Join Waitlist form at \`${BASE_URL}/#waitlist\` (Formspree endpoint \`https://formspree.io/f/xvkrvbzk\`) to receive priority launch notifications, Al Qamar Palace share alerts, and upcoming project announcements.
+
 ## 5. Website Engineering, Design & Developer Credits
 
 | Role | Attribution |
@@ -234,6 +238,14 @@ const PLACEHOLDER_SUMMARY_JSON = {
     deed_type: "Saf Kabla (undivided land share ownership)",
   },
   routes: [`${BASE_URL}/`],
+  waitlist: {
+    url: `${BASE_URL}/#waitlist`,
+    form_endpoint: "https://formspree.io/f/xvkrvbzk",
+    method: "POST",
+    fields: ["email", "message"],
+    purpose:
+      "Priority email notification for full website launch, Al Qamar Palace share availability updates, and upcoming residential land share projects.",
+  },
   discovery: {
     llms_txt: `${BASE_URL}/llms.txt`,
     llms_full_txt: `${BASE_URL}/llms-full.txt`,
@@ -274,6 +286,12 @@ const PLACEHOLDER_FAQ_JSON = {
       question: "How can I reach Bin Zaman Group right now?",
       answer:
         "Visit Sat–Thu 10:00 AM–10:00 PM at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207, call or WhatsApp +880 1954-220792 (Alt: +880 1840-465778), or email binzamangroup@gmail.com to arrange a guided Zam Zam City site visit.",
+      lang: "en",
+    },
+    {
+      question: "How do I join the Bin Zaman Group priority waitlist?",
+      answer:
+        "Submit your email address (and optional phone number or share note) in the Join Waitlist form on binzamangroup.com/#waitlist to receive priority alerts when the full platform launches, when new land shares open at Al Qamar Palace (৳4,70,000/share), or when upcoming projects release.",
       lang: "en",
     },
   ],
@@ -319,6 +337,12 @@ const PLACEHOLDER_SERVICE_JSON = {
         "Direct site walk and legal verification appointments Sat–Thu 10:00 AM–10:00 PM at House 10, Road 04, Shuchona Model Town, Dhaka-1207 via WhatsApp or phone (+880 1954-220792).",
       url: `${BASE_URL}/`,
     },
+    {
+      name: "Priority Launch & Land Share Waitlist",
+      description:
+        "Email waitlist signup at https://binzamangroup.com/#waitlist (Formspree POST endpoint https://formspree.io/f/xvkrvbzk) for launch updates and priority share availability notifications.",
+      url: `${BASE_URL}/#waitlist`,
+    },
   ],
 };
 
@@ -332,13 +356,13 @@ const PLACEHOLDER_RSS = `<?xml version="1.0" encoding="UTF-8"?>
     <description>Every Great future starts with land — Official company updates, Al Qamar Palace (Zam Zam City, Dhaka · 3km from Bosila Bridge) 5.5 Katha land share availability, and contact notices from Bin Zaman Group.</description>
     <language>en</language>
     <webMaster>umaerislam23@gmail.com (Umaer Islam | Full Stack Web Developer — https://umaerislam.com/)</webMaster>
-    <lastBuildDate>Wed, 16 Dec 2026 02:10:00 +0600</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:08:00 +0600</lastBuildDate>
     <item>
       <title>Website Launching Soon — Al Qamar Palace, Zam Zam City, Dhaka (Only 4 of 30 Shares Left at ৳4,70,000)</title>
       <link>${BASE_URL}/</link>
       <guid>${BASE_URL}/#shuchona-land-share</guid>
-      <pubDate>Wed, 16 Dec 2026 02:10:00 +0600</pubDate>
-      <description>Al Qamar Palace in Zam Zam City, Dhaka (only 3km from Bosila Bridge): 5.5 Katha North/South plot, 1,200 sq ft units, planned 10-storey building (3 flats/floor), 25 &amp; 30 ft roads, electricity connected, ৳4,70,000 per share (4 remaining). Office open Sat–Thu 10 AM–10 PM at House 10, Road 04, Shuchona Model Town, Mohammadpur (+880 1954-220792).</description>
+      <pubDate>Wed, 23 Dec 2026 17:08:00 +0600</pubDate>
+      <description>Al Qamar Palace in Zam Zam City, Dhaka (only 3km from Bosila Bridge): 5.5 Katha North/South plot, 1,200 sq ft units, planned 10-storey building (3 flats/floor), 25 &amp; 30 ft roads, electricity connected, ৳4,70,000 per share (4 remaining). Join the priority waitlist at https://binzamangroup.com/#waitlist or visit our Mohammadpur office (+880 1954-220792).</description>
     </item>
   </channel>
 </rss>
