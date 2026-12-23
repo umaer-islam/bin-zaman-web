@@ -1,7 +1,6 @@
 import { FormEvent, useState } from "react";
 import { SITE_INFO, buildWhatsAppLink } from "../data/site-data";
 import { ScrollSettle } from "./motion/ScrollSettle";
-import { WaitlistForm } from "./ui/WaitlistForm";
 
 export function VisitSection() {
   const [name, setName] = useState("");
@@ -220,9 +219,6 @@ export function VisitSection() {
             </div>
           </div>
         </ScrollSettle>
-      </div>
-      <div className="wrap" style={{ marginTop: "var(--s-7)" }}>
-        <WaitlistForm variant="main" id="waitlist" />
       </div>
     </section>
   );
