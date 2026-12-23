@@ -14,6 +14,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import MoltenMetal from "@/components/ui/MoltenMetal";
+import WaitlistForm from "@/components/ui/WaitlistForm";
 import { PROJECT_ROWS, SITE_INFO, buildWhatsAppLink } from "@/data/site-data";
 
 const PLACEHOLDER_FAQS = [
@@ -227,6 +228,14 @@ export function PlaceholderApp() {
             </a>
 
             <a
+              href="#waitlist"
+              className="inline-flex items-center gap-2.5 rounded-full border border-[#233c55]/25 bg-white/95 px-6 py-3.5 text-sm font-semibold text-[#233c55] shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-[#233c55] hover:bg-white sm:px-7"
+            >
+              <Mail size={16} className="text-[#3b74ad]" aria-hidden="true" />
+              <span>Join Waitlist</span>
+            </a>
+
+            <a
               href={SITE_INFO.phoneHref}
               className="inline-flex items-center gap-2.5 rounded-full border border-[#233c55]/20 bg-white/90 px-6 py-3.5 text-sm font-medium text-[#1e293b] shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-[#233c55]/45 hover:bg-white sm:px-7"
             >
@@ -425,6 +434,9 @@ export function PlaceholderApp() {
             </div>
           </div>
         </section>
+
+        {/* Priority Waitlist Form (Formspree) */}
+        <WaitlistForm variant="placeholder" id="waitlist" />
 
         {/* Verification & AEO Buyer Q&A Strip */}
         <section
