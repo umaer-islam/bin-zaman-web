@@ -8,7 +8,7 @@ import {
   ShieldAlert,
   Users,
 } from "lucide-react";
-import { apiRequest, setCsrfToken } from "@/lib/api";
+import { apiRequest, isDemoMode, setCsrfToken } from "@/lib/api";
 import { AdminUser } from "@/types";
 import { Button } from "@/components/ui/button";
 import { LoginView } from "@/components/LoginView";
@@ -111,6 +111,12 @@ export function App() {
           </aside>
 
           <main className="flex-1 p-5 md:p-8">
+            {isDemoMode() && (
+              <div className="mb-5 rounded-lg border border-amber-200 bg-amber-50 px-4 py-2.5 text-xs text-amber-900">
+                <strong>Vercel Preview Mode:</strong> Running with interactive sample data. Production on{" "}
+                <code>admin.binzamangroup.com</code> connects to your cPanel PHP 8.1 + MySQL API.
+              </div>
+            )}
             {tab === "overview" && <OverviewView />}
             {tab === "clients" && <ClientsView />}
             {tab === "projects" && <ProjectsView />}

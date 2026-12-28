@@ -11,6 +11,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir dist/server && node scripts/prerender.mjs",
+    "build:vercel": "npm run build && npm --prefix admin install && npm --prefix admin run build -- --base=/admin/ --outDir ../dist/admin --emptyOutDir",
     "lint": "eslint .",
     "preview": "vite preview"
   },

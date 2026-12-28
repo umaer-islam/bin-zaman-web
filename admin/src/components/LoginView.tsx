@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ShieldCheck, Lock } from "lucide-react";
-import { apiRequest, setCsrfToken } from "@/lib/api";
+import { apiRequest, isDemoMode, setCsrfToken } from "@/lib/api";
 import { AdminUser } from "@/types";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -44,6 +44,21 @@ export function LoginView({ onSuccess }: LoginViewProps) {
       }
     } catch (err) {
       setError(err instanceof Error ? err.message : "Sign in failed");
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function handleDemoEnter() {
+    setError("");
+    setLoading(true);
+    try {
+      const res = await apiRequest<{ user: AdminUser; csrf_token: string }>("/auth/login", {
+        method: "POST",
+        body: JSON.stringify({ email: "admin@binzamangroup.com", password: "demo" }),
+      });
+      setCsrfToken(res.csrf_token);
+      onSuccess(res.user);
     } finally {
       setLoading(false);
     }
@@ -108,6 +123,17 @@ export function LoginView({ onSuccess }: LoginViewProps) {
               <Lock className="h-4 w-4" />
               {loading ? "Authenticating..." : requiresTotp ? "Verify 2FA & Enter" : "Sign In"}
             </Button>
+            {isDemoMode() && (
+              <Button
+                type="button"
+                variant="outline"
+                className="w-full"
+                disabled={loading}
+                onClick={handleDemoEnter}
+              >
+                Enter Interactive Demo Preview
+              </Button>
+            )}
           </form>
         </CardContent>
       </Card>
