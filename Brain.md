@@ -48,6 +48,7 @@
   - Full brand, schema & SEO memory: [docs/CONTEXT-MEMORY.md](docs/CONTEXT-MEMORY.md)
   - UI/motion selection matrix: [docs/COMPONENT-LIBRARY.md](docs/COMPONENT-LIBRARY.md)
   - 9 prerendered routes & deployment: [docs/PROJECT-MAP.md](docs/PROJECT-MAP.md)
+  - Admin UI & dashboard rules: [docs/ADMIN-DESIGN-RULES.md](docs/ADMIN-DESIGN-RULES.md)
   - Graph summary: [graphify-out/GRAPH_REPORT.md](graphify-out/GRAPH_REPORT.md)
 
 ---

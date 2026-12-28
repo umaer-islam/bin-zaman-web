@@ -249,6 +249,15 @@ export async function handleMockRequest<T>(path: string, options: RequestInit = 
   if (path.startsWith("/projects/") && path.endsWith("/matrix")) {
     return { project: demoProject, units: demoUnits, legal_checklist: demoLegal, milestones: [] } as T;
   }
+  if (path.startsWith("/units/") && path.endsWith("/book") && method === "POST") {
+    const unitId = Number(path.split("/")[2]);
+    const body = JSON.parse(String(options.body || "{}"));
+    const unit = demoUnits.find((u) => u.id === unitId);
+    if (unit) {
+      unit.status = body.status || "booked";
+    }
+    return { ok: true, unit_id: unitId, status: body.status } as T;
+  }
   if (path.startsWith("/payments")) {
     return { items: demoPayments, next_cursor: null, has_more: false } as T;
   }
