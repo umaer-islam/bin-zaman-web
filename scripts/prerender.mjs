@@ -264,11 +264,11 @@ const ROUTES = [
   {
     path: "/",
     visibleName: "Trusted real estate, land shares & flats in Bangladesh",
-    title: "Bin Zaman Group | Trusted Real Estate, Land Shares & Flats in Bangladesh",
+    title: "Bin Zaman Group | Bangladesh Real Estate, Land Share & Flats",
     description:
-      "Trusted real estate company in Bangladesh for residential land sales, Saf Kabla land shares, completed flat sales, buyer guides & consultations. Active project Al Qamar Palace in Zam Zam City, Dhaka (3km from Bosila Bridge): 5.5 Katha, 4 of 30 shares left at ৳4,70,000.",
+      "Trusted real estate company in Bangladesh for land sales, Saf Kabla land shares, flat sales, guides & consultations. Al Qamar Palace: 4 shares left at ৳4,70,000.",
     keywords:
-      "Bangladesh Real Estate, Real Estate Company in Bangladesh, Trusted Real Estate Company in Bangladesh, Best Real Estate Developer Bangladesh, Popular Real Estate Company Dhaka, Land Sale Bangladesh, Land Share Bangladesh, Land Share Sell Dhaka, Flat Sale Bangladesh, Flat Sell Dhaka, Ready Flat Dhaka, Share Sell, Apartment Sale Bangladesh, Real Estate Guides Bangladesh, Real Estate Consultation Dhaka, Bin Zaman Group, Every Great future starts with land, Al Qamar Palace, Zam Zam City Dhaka, Bosila Bridge Land Share, Saf Kabla Registration, বাংলাদেশ রিয়েল এস্টেট, জমির শেয়ার বিক্রয়, ফ্ল্যাট বিক্রয় ঢাকা",
+      "Bangladesh, Real Estate, Bangladesh Real Estate, Real Estate Company in Bangladesh, Most Trusted Real Estate Company, Most Trusted Land Seller, Most Trusted Land Share Seller in Bangladesh, Best Real Estate Company Bangladesh, Most Popular Real Estate Company Dhaka, Most Professional Real Estate Developer, Most Suggested Real Estate Company Bangladesh, Land, Land Sale, Share, Land Share, Land Share Sell, Flat, Share Sell, Flat Sell, Ready Flat Dhaka, Apartment Sale Bangladesh, Real Estate Guides Bangladesh, Real Estate Consultation Dhaka, Bin Zaman Group, Every Great future starts with land, Al Qamar Palace, Zam Zam City Dhaka, Bosila Bridge, Saf Kabla Registration, বাংলাদেশ রিয়েল এস্টেট, বিশ্বস্ত রিয়েল এস্টেট কোম্পানি, জমি বিক্রয়, জমির শেয়ার বিক্রয়, ফ্ল্যাট বিক্রয়",
     breadcrumbs: [{ name: "Home", url: `${BASE_URL}/` }],
     extraNodes: [
       LISTING_NODE,
@@ -286,11 +286,11 @@ const ROUTES = [
     path: "/projects/shuchona-model-town-land-share",
     visibleName: "Al Qamar Palace — 5.5 Katha Land Share in Zam Zam City, Dhaka",
     title:
-      "Al Qamar Palace — Land Share & Flat Project in Zam Zam City, Dhaka | Bin Zaman Group",
+      "Al Qamar Palace | Land Share & Flat Project | Bin Zaman Group",
     description:
-      "Specs for Al Qamar Palace in Zam Zam City, Dhaka (3km from Bosila Bridge): 5.5 Katha North/South plot, 1,200 sq ft units, planned 10-storey apartment building (3 flats/floor), 25 & 30 ft roads, electricity, 4 of 30 land shares left at ৳4,70,000.",
+      "Al Qamar Palace in Zam Zam City, Dhaka (3km from Bosila Bridge): 5.5 Katha, 1,200 sq ft, 10-storey (3 flats/floor), 25 & 30 ft roads, 4 left at ৳4,70,000.",
     keywords:
-      "Al Qamar Palace, Zam Zam City Dhaka, Bosila Bridge Land Share, 5.5 Katha Plot Dhaka, 1200 Sq Ft Flat Share, Land Share Sell Bangladesh, Flat Sell Dhaka, 4.7 Lakh Land Share Dhaka, Trusted Land Share Seller Dhaka, Bin Zaman Group Project",
+      "Al Qamar Palace, Zam Zam City Dhaka, Bosila Bridge Land Share, 5.5 Katha Plot Dhaka, 1200 Sq Ft Flat Share, Land Share Sell Bangladesh, Flat Sell Dhaka, Ready Flat Sale Dhaka, 4.7 Lakh Land Share Dhaka, Most Trusted Land Share Seller in Bangladesh, Bin Zaman Group Project",
     breadcrumbs: [
       { name: "Home", url: `${BASE_URL}/` },
       {
@@ -303,11 +303,11 @@ const ROUTES = [
   {
     path: "/land-share-mohammadpur",
     visibleName: "Residential Land Share in Mohammadpur & Shuchona Model Town",
-    title: "Land Share in Mohammadpur, Dhaka-1207 | Bin Zaman Group",
+    title: "Real Estate, Land Share & Flat Advisory | Bin Zaman Group",
     description:
-      "Explore Mohammadpur residential land shares in Shuchona Model Town, Dhaka-1207. Inspect documents at our House 10 Road 04 site office before booking.",
+      "Explore land sales, Saf Kabla land shares, and flat sales with Bin Zaman Group in Mohammadpur, Dhaka-1207. Visit House 10, Road 04 for guides & checks.",
     keywords:
-      "Land Share Mohammadpur, Property in Mohammadpur Dhaka, Apartments in Mohammadpur, Shuchona Model Town Residential Plot",
+      "Real Estate Mohammadpur, Land Sale Mohammadpur, Land Share Mohammadpur, Flat Sell Mohammadpur Dhaka, Apartments in Mohammadpur, Most Trusted Land Seller Dhaka, Property Consultation Dhaka-1207, Shuchona Model Town",
     breadcrumbs: [
       { name: "Home", url: `${BASE_URL}/` },
       {
@@ -333,11 +333,11 @@ const ROUTES = [
   {
     path: "/about",
     visibleName: "About Bin Zaman Group",
-    title: "About Bin Zaman Group | Mohammadpur, Dhaka Real Estate Firm",
+    title: "About Bin Zaman Group | Trusted Real Estate in Bangladesh",
     description:
-      "Bin Zaman Group ('Every Great future starts with land' — প্রতিটি বড় ভবিষ্যতের শুরু জমি দিয়েই) is a Mohammadpur, Dhaka real estate firm focused on document-first transparency.",
+      "Bin Zaman Group ('Every Great future starts with land') — trusted Bangladesh real estate company for land shares, completed flat sales, guides & consultations.",
     keywords:
-      "Bin Zaman Group Dhaka, Bin Zaman Group Mohammadpur, Every Great future starts with land, About Bin Zaman Group, Real Estate Bangladesh",
+      "Bin Zaman Group Dhaka, Most Trusted Real Estate Company in Bangladesh, Best Real Estate Company Bangladesh, Most Popular Real Estate Developer Dhaka, Most Professional Real Estate Bangladesh, Most Suggested Real Estate Company, Land Sale & Flat Sale Bangladesh, Every Great future starts with land",
     breadcrumbs: [
       { name: "Home", url: `${BASE_URL}/` },
       { name: "About", url: `${BASE_URL}/about` },
@@ -461,11 +461,11 @@ const ROUTES = [
   {
     path: "/faq",
     visibleName: "Frequently Asked Questions on Residential Land Shares",
-    title: "Frequently Asked Questions (English & Bangla) | Bin Zaman Group",
+    title: "Bangladesh Real Estate, Land Share & Flat FAQ | Bin Zaman",
     description:
-      "12 clear buyer answers in English and Bangla on Al Qamar Palace land shares in Zam Zam City, Dhaka (3km from Bosila Bridge): ৳4,70,000 terms, remaining 4 shares, 1,200 sq ft units, and Saf Kabla.",
+      "Answers in English & Bangla on Bangladesh real estate, Saf Kabla land shares, flat sales, Al Qamar Palace (৳4,70,000, Zam Zam City, Dhaka), and consultations.",
     keywords:
-      "Land Share FAQ Bangladesh, Shuchona Model Town Questions, Saf Kabla FAQ Bangla, Bin Zaman Group FAQ",
+      "Bangladesh Real Estate FAQ, Land Sale & Land Share FAQ Bangladesh, Flat Sell FAQ Dhaka, Most Trusted Land Share Seller FAQ, Saf Kabla FAQ Bangla, Bin Zaman Group FAQ, জমির শেয়ার ও ফ্ল্যাট প্রশ্নোত্তর",
     breadcrumbs: [
       { name: "Home", url: `${BASE_URL}/` },
       { name: "FAQ", url: `${BASE_URL}/faq` },

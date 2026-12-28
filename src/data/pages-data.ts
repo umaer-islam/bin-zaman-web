@@ -99,11 +99,11 @@ export const ROUTE_METAS: Record<string, RouteMeta> = {
   },
   "/faq": {
     path: "/faq",
-    title: "Frequently Asked Questions (English & Bangla) | Bin Zaman Group",
+    title: "Bangladesh Real Estate, Land Share & Flat FAQ | Bin Zaman",
     description:
-      "12 clear buyer answers in English and Bangla on Al Qamar Palace land shares in Zam Zam City, Dhaka (3km from Bosila Bridge): ৳4,70,000 terms, remaining 4 shares, 1,200 sq ft units, and Saf Kabla.",
+      "Answers in English & Bangla on Bangladesh real estate, Saf Kabla land shares, flat sales, Al Qamar Palace (৳4,70,000, Zam Zam City, Dhaka), and consultations.",
     keywords:
-      "Land Share FAQ Bangladesh, Shuchona Model Town Questions, Saf Kabla FAQ Bangla, Bin Zaman Group FAQ, জমির শেয়ার প্রশ্নোত্তর",
+      "Bangladesh Real Estate FAQ, Land Sale & Land Share FAQ Bangladesh, Flat Sell FAQ Dhaka, Most Trusted Land Share Seller FAQ, Saf Kabla FAQ Bangla, Bin Zaman Group FAQ, জমির শেয়ার ও ফ্ল্যাট প্রশ্নোত্তর",
     schemaType: "FAQPage",
     breadcrumbName: "FAQ",
   },

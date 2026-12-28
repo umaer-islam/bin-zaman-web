@@ -9,10 +9,12 @@ export function ProcessSection() {
       <div className="wrap grid split-balanced">
         <ScrollSettle className="span-6">
           <div className="section-head">
-            <h2 id="process-h">Process from inspection to deed</h2>
+            <h2 id="process-h">Project lifecycle from land share to flat handover</h2>
             <p>
-              Every buyer follows one clear sequence from plot walk-through in
-              Mohammadpur to Sub-Registry Saf Kabla execution.
+              Every buyer follows one clear sequence from consultation and legal
+              checks at our Mohammadpur office and plot tour in Zam Zam City,
+              Dhaka to Saf Kabla land share registration, building completion,
+              and finished flat sales.
             </p>
           </div>
           <ul className="rows">
@@ -30,8 +32,8 @@ export function ProcessSection() {
         <ScrollSettle className="span-6 start-7" delay={0.08}>
           <div className="process-panel">
             <div className="process-panel__head">
-              <p className="t-label muted">Local &amp; Buyer Resources</p>
-              <h3>Explore how land shares work before booking</h3>
+              <p className="t-label muted">Real Estate Guides &amp; Consultations</p>
+              <h3>Explore land shares, flat sales &amp; buyer guides</h3>
             </div>
             <ul className="process-panel__links">
               <li>
