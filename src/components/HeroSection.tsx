@@ -19,7 +19,7 @@ export function HeroSection() {
               </p>
               <BlurText
                 as="h1"
-                text="Residential land shares in Mohammadpur"
+                text="Trusted real estate, land shares & flats in Bangladesh"
                 by="word"
                 blur={6}
                 duration={0.55}
@@ -28,7 +28,10 @@ export function HeroSection() {
                 className="text-balance"
               />
               <p className="hero__lead">
-                Own a registered undivided share in{" "}
+                A full-service Bangladeshi real estate developer &amp; advisory:
+                project-wise land shares first, completed residential flats
+                after construction, plus legal verification &amp; buyer
+                consultations. Active flagship:{" "}
                 <strong className="font-semibold text-[#0f172a]">
                   {SITE_INFO.projectName}
                 </strong>{" "}
@@ -40,10 +43,9 @@ export function HeroSection() {
                 >
                   Zam Zam City, Dhaka
                 </AnnotationText>{" "}
-                (only 3km from Bosila Bridge). 5.5-katha North/South-facing plot ·{" "}
-                1,200 sq ft units · 10-storey plan · only{" "}
+                (3km from Bosila Bridge · 5.5 Katha · 1,200 sq ft · only{" "}
                 {SITE_INFO.remainingShares} of {SITE_INFO.totalShares} shares
-                remaining at {SITE_INFO.sharePriceFormatted}.
+                left at {SITE_INFO.sharePriceFormatted}).
               </p>
               <div className="btn-row">
                 <a

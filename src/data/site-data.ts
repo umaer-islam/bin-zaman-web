@@ -30,7 +30,7 @@ export const SITE_INFO = {
   siteUrl: "https://binzamangroup.com",
   editorialTeam: "Bin Zaman Group Editorial & Advisory Team, Dhaka",
   datePublished: "2026-12-06",
-  dateModified: "2026-12-16",
+  dateModified: "2026-12-28",
   projectName: "Al Qamar Palace",
   projectLocation: "Zam Zam City, Dhaka",
   projectLandmark: "Only 3km away from Bosila Bridge",
@@ -155,10 +155,10 @@ export const PROCESS_ROWS: readonly ProcessStep[] = [
     timing: "Step 3",
   },
   {
-    step: "04 Plan construction",
-    title: "Co-owner design and at-cost execution",
+    step: "04 Build & handover / flat sales",
+    title: "Multi-storey construction & flat sales",
     summary:
-      "All 30 shareholders review residential building layout and share actual build costs.",
+      "After full project construction, shareholders take handover and remaining/finished apartments are offered for direct flat sale in Dhaka.",
     timing: "Step 4",
   },
 ];
@@ -188,6 +188,11 @@ export const HOME_QUESTIONS: readonly QuestionItem[] = [
     question: "How is a land share different from buying a ready apartment?",
     answer:
       "Buying a land share grants direct registered land title before construction starts, separating land cost from shared at-cost residential building construction.",
+  },
+  {
+    question: "How does Bin Zaman Group's project-wise land share and flat sale model work?",
+    answer:
+      "Bin Zaman Group is a full-service Bangladeshi real estate company working project-wise: first, buyers can acquire registered residential land shares via Saf Kabla deed; second, after building completion, finished residential flats and apartments are sold directly—alongside buyer guides, document verification, and real estate consultations.",
   },
   {
     question: "Where is Al Qamar Palace located and how do I visit?",

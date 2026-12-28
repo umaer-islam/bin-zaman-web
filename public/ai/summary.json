@@ -4,10 +4,29 @@
   "slogan": "Every Great future starts with land",
   "tagline": "Every Great future starts with land",
   "tagline_bn": "প্রতিটি বড় ভবিষ্যতের শুরু জমি দিয়েই",
-  "description": "Every Great future starts with land — Bin Zaman Group is a residential land share development company in Mohammadpur, Dhaka, Bangladesh focused on document-first buyer verification, direct Saf Kabla registration, and co-owner apartment planning.",
+  "description": "Every Great future starts with land — Trusted Bangladeshi real estate company offering residential land sales, Saf Kabla land shares, completed flat sales after construction, buyer guides, and consultations.",
   "url": "https://binzamangroup.com/",
   "language": ["en", "bn"],
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
+  "services": [
+    "Land Sale Bangladesh",
+    "Residential Land Share Sales (Saf Kabla)",
+    "Completed Flat & Apartment Sales",
+    "Real Estate Buyer Guides",
+    "Document Verification & Property Consultation"
+  ],
+  "keywords": [
+    "Bangladesh Real Estate",
+    "Real Estate Company in Bangladesh",
+    "Trusted Real Estate Company in Bangladesh",
+    "Land Sale Bangladesh",
+    "Land Share Sell Dhaka",
+    "Flat Sale Bangladesh",
+    "Ready Flat Dhaka",
+    "Real Estate Consultation Dhaka",
+    "Al Qamar Palace",
+    "Zam Zam City Dhaka"
+  ],
   "entity": {
     "type": "RealEstateAgent",
     "legal_name": "Bin Zaman Group",

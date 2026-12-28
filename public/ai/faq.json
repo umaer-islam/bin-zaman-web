@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "https://binzamangroup.com/faq",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "faqs": [
     {
       "question": "What does one land share include at Al Qamar Palace?",
@@ -41,6 +41,11 @@
     {
       "question": "Does Bin Zaman Group guarantee profit percentages or fixed resale returns?",
       "answer": "No. We never promise guaranteed return percentages, artificial valuations, or inflated claims—we focus strictly on verifiable land records, registered deed ownership, and transparent execution.",
+      "lang": "en"
+    },
+    {
+      "question": "What services does Bin Zaman Group offer as a Bangladeshi real estate company?",
+      "answer": "Bin Zaman Group provides end-to-end real estate services in Bangladesh: project-wise residential land sales and Saf Kabla land share allocations first, completed residential flat and apartment sales after building construction, plus buyer guides, legal title verification, and property consultations.",
       "lang": "en"
     },
     {

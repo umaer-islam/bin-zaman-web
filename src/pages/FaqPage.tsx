@@ -18,8 +18,14 @@ export function FaqPage() {
 
   const tabs: { key: LangFilter; label: string }[] = [
     { key: "all", label: `All (${ALL_FAQ_QUESTIONS.length})` },
-    { key: "en", label: "English (8)" },
-    { key: "bn", label: "বাংলা (4)" },
+    {
+      key: "en",
+      label: `English (${ALL_FAQ_QUESTIONS.filter((q) => q.lang !== "bn").length})`,
+    },
+    {
+      key: "bn",
+      label: `বাংলা (${ALL_FAQ_QUESTIONS.filter((q) => q.lang === "bn").length})`,
+    },
   ];
 
   return (

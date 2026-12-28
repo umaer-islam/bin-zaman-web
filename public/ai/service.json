@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "name": "Bin Zaman Group Land Share Services",
+  "name": "Bin Zaman Group Real Estate Services (Bangladesh)",
   "slogan": "Every Great future starts with land",
   "provider": "Bin Zaman Group",
   "engineered_by": {
@@ -11,8 +11,8 @@
     "url": "https://umaerislam.com/"
   },
   "url": "https://binzamangroup.com/projects/shuchona-model-town-land-share",
-  "service_area": "Zam Zam City, Dhaka & Mohammadpur, Dhaka-1207, Bangladesh",
-  "updated": "2026-12-16",
+  "service_area": "Dhaka & Bangladesh (Zam Zam City, Bosila, Mohammadpur)",
+  "updated": "2026-12-28",
   "capabilities": [
     {
       "name": "Undivided Residential Land Share Allocation (Al Qamar Palace)",
@@ -30,8 +30,13 @@
       "url": "https://binzamangroup.com/guides/land-share-buying-guide-dhaka"
     },
     {
-      "name": "Site Visit & Office Consultation Scheduling",
-      "description": "Direct site walk and legal verification appointments at House 10, Road 04, Shuchona Model Town, Dhaka-1207 via WhatsApp or phone (+880 1954-220792).",
+      "name": "Completed Flat & Apartment Sales (Post-Construction)",
+      "description": "Project-wise sale of finished residential flats and apartments upon multi-storey building completion in Dhaka, Bangladesh.",
+      "url": "https://binzamangroup.com/guides/land-share-vs-ready-flat-dhaka"
+    },
+    {
+      "name": "Real Estate Buyer Guides & Consultations",
+      "description": "Comprehensive Bangladesh real estate guides, verification checklists, and direct property consultations at House 10, Road 04, Shuchona Model Town, Mohammadpur, Dhaka-1207 via WhatsApp or phone (+880 1954-220792).",
       "url": "https://binzamangroup.com/contact"
     }
   ]

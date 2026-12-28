@@ -19,41 +19,41 @@ export interface RouteMeta {
 export const ROUTE_METAS: Record<string, RouteMeta> = {
   "/": {
     path: "/",
-    title: "Bin Zaman Group | Residential Land Shares in Dhaka (Al Qamar Palace)",
+    title: "Bin Zaman Group | Trusted Real Estate, Land Shares & Flats in Bangladesh",
     description:
-      "Registered 5.5-katha residential land shares at Al Qamar Palace in Zam Zam City, Dhaka (3km from Bosila Bridge). Only 4 of 30 shares open at ৳4,70,000 per share.",
+      "Trusted real estate company in Bangladesh for residential land sales, Saf Kabla land shares, completed flat sales, buyer guides & consultations. Active project Al Qamar Palace in Zam Zam City, Dhaka (3km from Bosila Bridge): 5.5 Katha, 4 of 30 shares left at ৳4,70,000.",
     keywords:
-      "Bin Zaman Group, Every Great future starts with land, Al Qamar Palace, Zam Zam City Dhaka, Bosila Bridge Land Share, Land Share Bangladesh, Land Share Mohammadpur Dhaka, 5.5 Katha Plot Dhaka, 1200 Sq Ft Flat Share Dhaka, 4.7 Lakh BDT Land Share, Saf Kabla Registration",
+      "Bangladesh Real Estate, Real Estate Company in Bangladesh, Trusted Real Estate Company in Bangladesh, Best Real Estate Developer Bangladesh, Popular Real Estate Company Dhaka, Land Sale Bangladesh, Land Share Bangladesh, Land Share Sell Dhaka, Flat Sale Bangladesh, Flat Sell Dhaka, Ready Flat Dhaka, Share Sell, Apartment Sale Bangladesh, Real Estate Guides Bangladesh, Real Estate Consultation Dhaka, Bin Zaman Group, Every Great future starts with land, Al Qamar Palace, Zam Zam City Dhaka, Bosila Bridge Land Share, Saf Kabla Registration, বাংলাদেশ রিয়েল এস্টেট, জমির শেয়ার বিক্রয়, ফ্ল্যাট বিক্রয় ঢাকা",
     schemaType: "Home",
     breadcrumbName: "Home",
   },
   "/projects/shuchona-model-town-land-share": {
     path: "/projects/shuchona-model-town-land-share",
-    title: "Al Qamar Palace — 5.5 Katha Land Share in Zam Zam City, Dhaka | Bin Zaman Group",
+    title: "Al Qamar Palace — Land Share & Flat Project in Zam Zam City, Dhaka | Bin Zaman Group",
     description:
-      "Specs for Al Qamar Palace in Zam Zam City, Dhaka (3km from Bosila Bridge): 5.5 Katha North/South plot, 1,200 sq ft units, 10-storey (3 flats/floor), 25 & 30 ft roads, electricity, 4 of 30 shares left at ৳4,70,000.",
+      "Specs for Al Qamar Palace in Zam Zam City, Dhaka (3km from Bosila Bridge): 5.5 Katha North/South plot, 1,200 sq ft units, planned 10-storey apartment building (3 flats/floor), 25 & 30 ft roads, electricity, 4 of 30 land shares left at ৳4,70,000.",
     keywords:
-      "Al Qamar Palace, Zam Zam City Dhaka, Bosila Bridge Land Share, 5.5 Katha Plot Dhaka, 1200 Sq Ft Flat Share, 4.7 Lakh Land Share Dhaka, Bin Zaman Group Project",
+      "Al Qamar Palace, Zam Zam City Dhaka, Bosila Bridge Land Share, 5.5 Katha Plot Dhaka, 1200 Sq Ft Flat Share, Land Share Sell Bangladesh, Flat Sell Dhaka, 4.7 Lakh Land Share Dhaka, Trusted Land Share Seller Dhaka, Bin Zaman Group Project",
     schemaType: "RealEstateListing",
     breadcrumbName: "Al Qamar Palace",
   },
   "/land-share-mohammadpur": {
     path: "/land-share-mohammadpur",
-    title: "Land Share in Mohammadpur, Dhaka-1207 | Bin Zaman Group",
+    title: "Real Estate, Land Share & Flat Consultation in Mohammadpur, Dhaka-1207 | Bin Zaman Group",
     description:
-      "Explore Mohammadpur residential land shares in Shuchona Model Town, Dhaka-1207. Inspect documents at our House 10 Road 04 site office before booking.",
+      "Explore residential land sales, Saf Kabla land shares, and flat sales with Bin Zaman Group in Mohammadpur, Dhaka-1207. Visit our House 10, Road 04, Shuchona Model Town office for guides & record checks.",
     keywords:
-      "Land Share Mohammadpur, Property in Mohammadpur Dhaka, Apartments in Mohammadpur, Shuchona Model Town Residential Plot, Dhaka-1207 Land Share",
+      "Real Estate Mohammadpur, Land Share Mohammadpur, Flat Sale Mohammadpur Dhaka, Apartments in Mohammadpur, Property Consultation Dhaka-1207, Trusted Real Estate Office Mohammadpur, Shuchona Model Town",
     schemaType: "LocalGuide",
     breadcrumbName: "Land Share Mohammadpur",
   },
   "/about": {
     path: "/about",
-    title: "About Bin Zaman Group | Mohammadpur, Dhaka Real Estate Firm",
+    title: "About Bin Zaman Group | Trusted Bangladeshi Real Estate Company",
     description:
-      "Bin Zaman Group ('Every Great future starts with land' — প্রতিটি বড় ভবিষ্যতের শুরু জমি দিয়েই) is a Mohammadpur, Dhaka real estate firm focused on document-first transparency.",
+      "Bin Zaman Group ('Every Great future starts with land' — প্রতিটি বড় ভবিষ্যতের শুরু জমি দিয়েই) is a trusted real estate company in Bangladesh offering land sales, land shares, completed flat sales, buyer guides, and consultations.",
     keywords:
-      "Bin Zaman Group Dhaka, Bin Zaman Group Mohammadpur, Every Great future starts with land, Bangladesh Real Estate Land Share Firm",
+      "Bin Zaman Group Dhaka, Trusted Real Estate Company in Bangladesh, Best Real Estate Company Bangladesh, Popular Land Share Seller Dhaka, Land Sale & Flat Sale Bangladesh, Every Great future starts with land, বাংলাদেশ বিশ্বস্ত রিয়েল এস্টেট কোম্পানি",
     schemaType: "About",
     breadcrumbName: "About",
   },
@@ -269,6 +269,12 @@ export const ALL_FAQ_QUESTIONS: readonly QuestionItem[] = [
     answer:
       "আল কামার প্যালেস প্রকল্পের মোট ৩০টি শেয়ারের মধ্যে ২৬টি বুকিং সম্পন্ন হয়েছে এবং বর্তমানে মাত্র ৪টি শেয়ার খালি রয়েছে। প্রতি শেয়ারের মূল্য ৳৪,৭০,০০০ টাকা।",
     lang: "bn",
+  },
+  {
+    question: "What services does Bin Zaman Group offer as a Bangladeshi real estate company?",
+    answer:
+      "Bin Zaman Group provides end-to-end real estate services in Bangladesh: project-wise residential land sales and Saf Kabla land share allocations first, completed residential flat and apartment sales after building construction, plus buyer guides, legal title verification, and property consultations.",
+    lang: "en",
   },
   {
     question: "অফিস ও প্রকল্পের লোকেশন কোথায় এবং দেখার সময় কখন?",

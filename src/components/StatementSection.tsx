@@ -17,15 +17,15 @@ export function StatementSection() {
               {SITE_INFO.tagline} ·{" "}
               <span lang="bn">{SITE_INFO.taglineBn}</span>
             </p>
-            <h2 id="statement-h">Direct land title before construction</h2>
+            <h2 id="statement-h">From verified land shares to finished residential flats</h2>
           </div>
         </ScrollSettle>
         <ScrollSettle className="span-6 start-7 statement__body" delay={0.06}>
           <HighlightText
-            text="Every buyer reviews the CS, SA, RS, and BS khatians plus mutation files before booking. Each undivided share transfers into the buyer's own name by Saf Kabla deed before collective building planning begins."
+            text="As a full-service Bangladeshi real estate company, we work project-wise: starting with registered Saf Kabla land shares and open CS, SA, RS, BS, and Namjari verification, continuing through multi-storey construction, and offering finished residential flats, guides, and consultations."
             highlights={[
-              "CS, SA, RS, and BS khatians",
-              "Saf Kabla deed",
+              "Saf Kabla land shares",
+              "finished residential flats",
             ]}
             color="rgba(35, 60, 85, 0.12)"
             duration={0.65}
