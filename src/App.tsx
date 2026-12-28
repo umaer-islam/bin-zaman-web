@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
+import { AnimateUIProvider } from "@animate-ui/react/provider";
 import { Preloader } from "./components/Preloader";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
@@ -50,7 +51,7 @@ function RouteEffects() {
 
 export function App() {
   return (
-    <>
+    <AnimateUIProvider>
       <Preloader />
       <RouteEffects />
       <Navbar />
@@ -84,7 +85,7 @@ export function App() {
         </Routes>
       </main>
       <Footer />
-    </>
+    </AnimateUIProvider>
   );
 }
 
