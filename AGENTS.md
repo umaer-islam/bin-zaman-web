@@ -41,9 +41,9 @@ npm run lint      # ESLint check
 npm run build     # tsc -b + client Vite build + SSR build + 9-route prerender
 ```
 
-- **Package Installs:** Use `--legacy-peer-deps` if needed (for `react-helmet-async` on React 19).
+- **Package Installs:** `.npmrc` sets `legacy-peer-deps=true` (for `react-helmet-async` on React 19 and Vercel preview builds).
 - **cPanel Package:** Zip the contents of `dist/` into `binzamangroup-cpanel-dist.zip` after `npm run build`.
-- **Verification:** Always run `npm run lint` and `npm run build` after edits before committing.
+- **Verification & Git:** Always run `npm run lint` and `npm run build` after edits, then `git commit` and `git push origin main` after every change.
 
 ## graphify
 

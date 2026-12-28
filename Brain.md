@@ -53,8 +53,9 @@
 ---
 
 ## 5. Build, SEO/Schema & Deployment Invariants
-- **Package Installs:** Pass `--legacy-peer-deps` when needed (`react-helmet-async` on React 19).
+- **Package Installs:** `.npmrc` sets `legacy-peer-deps=true` (required for `react-helmet-async` on React 19, including Vercel preview builds).
 - **Verification:** Always run `npm run lint` and `npm run build` before committing.
+- **Git Workflow:** Always `git commit` and `git push origin main` after every change.
 - **cPanel Package:** Zip the contents inside `dist/` (not the `dist/` folder itself) into `binzamangroup-cpanel-dist.zip`.
 - **Schema Guardrails:** Never add `designer` to `WebPage` or `address` directly to `RealEstateListing` (flagged by `validator.schema.org`).
 - **Placeholder Status:** Placeholder site development is retired; `binzamangroup-placeholder-cpanel.zip` is archived only. Focus is strictly on the main production site.
