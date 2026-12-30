@@ -19,6 +19,52 @@ const demoUser: AdminUser = {
   totp_enabled: false,
 };
 
+const demoProjects: ProjectSummary[] = [
+  {
+    id: 1,
+    slug: "al-qamar-palace",
+    name: "Al Qamar Palace",
+    location: "Zam Zam City, Dhaka",
+    landmark: "Only 3km away from Bosila Bridge",
+    description:
+      "5.5 Katha North/South-facing residential plot in Zam Zam City, Dhaka with planned 10-storey building (3 flats/floor, 1,200 sq ft each).",
+    plot_area: "5.5 Katha",
+    facing: "North / South Facing",
+    building_plan: "10-Storey · 3 Flats/Floor",
+    unit_size_sqft: 1200,
+    road_access: "25 ft & 30 ft Roads",
+    product_label: "Land Shares",
+    total_shares: 30,
+    share_price_bdt: "470000.00",
+    lifecycle_stage: "land_share_open",
+    available_count: 4,
+    booked_count: 2,
+    sold_count: 24,
+  },
+];
+
+const demoUnitsByProject: Record<number, ProjectUnit[]> = {
+  1: Array.from({ length: 30 }, (_, idx) => {
+    const num = idx + 1;
+    const status: ProjectUnit["status"] =
+      num <= 24 ? "sold_saf_kabla" : num <= 26 ? "booked" : "available";
+    return {
+      id: num,
+      project_id: 1,
+      unit_code: `AQP-S${String(num).padStart(2, "0")}`,
+      unit_type: "land_share",
+      floor_no: null,
+      size_sqft: 1200,
+      price_bdt: "470000.00",
+      status,
+      client_id: status === "available" ? null : 102,
+      client_name: status === "available" ? null : "Shareholder",
+      client_code: status === "available" ? null : "BZG-2612-7E12",
+      saf_kabla_no: status === "sold_saf_kabla" ? `SK-2026-${100 + num}` : null,
+    };
+  }),
+};
+
 const demoClients: ClientRow[] = [
   {
     id: 104,
@@ -26,9 +72,13 @@ const demoClients: ClientRow[] = [
     full_name: "Md. Tariqul Islam",
     phone: "+880 1711-482910",
     email: "tariqul.dhaka@example.com",
+    address: "House 14, Road 6, Mohammadpur, Dhaka-1207",
+    nid_number: "1988261094821",
+    referred_by: "Rafiqul Hasan (Senior Advisor)",
     area: "Mohammadpur",
     lead_source: "website",
     pipeline_stage: "booked",
+    primary_project_id: 1,
     next_follow_up_at: null,
     created_at: "2026-12-26 11:20:00",
     project_name: "Al Qamar Palace",
@@ -40,9 +90,13 @@ const demoClients: ClientRow[] = [
     full_name: "Farhana Yasmin",
     phone: "+880 1819-330142",
     email: "farhana.y@example.com",
+    address: "Flat 4B, Road 9A, Dhanmondi, Dhaka",
+    nid_number: "1992261088412",
+    referred_by: "Facebook Campaign",
     area: "Dhanmondi",
     lead_source: "facebook",
     pipeline_stage: "visit_scheduled",
+    primary_project_id: 1,
     next_follow_up_at: "2026-12-30 15:00:00",
     created_at: "2026-12-24 16:05:00",
     project_name: "Al Qamar Palace",
@@ -54,68 +108,19 @@ const demoClients: ClientRow[] = [
     full_name: "Engr. Kamrul Hasan",
     phone: "+880 1912-774519",
     email: "kamrul.eng@example.com",
+    address: "Sector 7, Uttara, Dhaka-1230",
+    nid_number: "1984261077104",
+    referred_by: "Existing Shareholder (Mr. Alam)",
     area: "Bosila",
     lead_source: "referral",
     pipeline_stage: "converted",
+    primary_project_id: 1,
     next_follow_up_at: null,
     created_at: "2026-12-19 10:40:00",
     project_name: "Al Qamar Palace",
     assigned_name: "Bin Zaman Demo Admin",
   },
-  {
-    id: 101,
-    client_code: "BZG-2612-18D4",
-    full_name: "Nusrat Jahan Chowdhury",
-    phone: "+880 1675-902311",
-    email: null,
-    area: "Uttara",
-    lead_source: "google",
-    pipeline_stage: "new",
-    next_follow_up_at: "2026-12-29 12:00:00",
-    created_at: "2026-12-15 14:15:00",
-    project_name: "Al Qamar Palace",
-    assigned_name: "Bin Zaman Demo Admin",
-  },
 ];
-
-const demoProject: ProjectSummary = {
-  id: 1,
-  slug: "al-qamar-palace",
-  name: "Al Qamar Palace",
-  location: "Zam Zam City, Dhaka",
-  landmark: "Only 3km away from Bosila Bridge",
-  plot_area: "5.5 Katha",
-  facing: "North / South Facing",
-  building_plan: "10-Storey · 3 Flats/Floor",
-  unit_size_sqft: 1200,
-  road_access: "25 ft & 30 ft Roads",
-  total_shares: 30,
-  share_price_bdt: "470000.00",
-  lifecycle_stage: "land_share_open",
-  available_count: 4,
-  booked_count: 2,
-  sold_count: 24,
-};
-
-const demoUnits: ProjectUnit[] = Array.from({ length: 30 }, (_, idx) => {
-  const num = idx + 1;
-  const status: ProjectUnit["status"] =
-    num <= 24 ? "sold_saf_kabla" : num <= 26 ? "booked" : "available";
-  return {
-    id: num,
-    project_id: 1,
-    unit_code: `AQP-S${String(num).padStart(2, "0")}`,
-    unit_type: "land_share",
-    floor_no: null,
-    size_sqft: 1200,
-    price_bdt: "470000.00",
-    status,
-    client_id: status === "available" ? null : 102,
-    client_name: status === "available" ? null : "Shareholder",
-    client_code: status === "available" ? null : "BZG-2612-7E12",
-    saf_kabla_no: status === "sold_saf_kabla" ? `SK-2026-${100 + num}` : null,
-  };
-});
 
 const demoLegal: LegalChecklistItem[] = [
   { id: 1, doc_name: "CS, SA, RS, and BS / BRSA Khatian Chain", doc_code: "KHATIAN_CHAIN", status: "verified", notes: "Verified" },
@@ -133,8 +138,18 @@ const demoPayments: PaymentRow[] = [
     client_id: 104,
     client_name: "Md. Tariqul Islam",
     client_code: "BZG-2612-A91F",
+    client_phone: "+880 1711-482910",
+    client_address: "House 14, Road 6, Mohammadpur, Dhaka-1207",
+    client_nid: "1988261094821",
+    referred_by: "Rafiqul Hasan (Senior Advisor)",
+    project_name: "Al Qamar Palace",
+    unit_id: 25,
     unit_code: "AQP-S25",
-    amount_bdt: "470000.00",
+    share_count: 1,
+    share_total_bdt: "470000.00",
+    amount_bdt: "250000.00",
+    total_paid_snapshot_bdt: "250000.00",
+    total_due_snapshot_bdt: "220000.00",
     method: "bank_transfer",
     reference_no: "DBBL-884192",
     paid_at: "2026-12-26 15:12:00",
@@ -145,8 +160,18 @@ const demoPayments: PaymentRow[] = [
     client_id: 102,
     client_name: "Engr. Kamrul Hasan",
     client_code: "BZG-2612-7E12",
+    client_phone: "+880 1912-774519",
+    client_address: "Sector 7, Uttara, Dhaka-1230",
+    client_nid: "1984261077104",
+    referred_by: "Existing Shareholder (Mr. Alam)",
+    project_name: "Al Qamar Palace",
+    unit_id: 24,
     unit_code: "AQP-S24",
+    share_count: 1,
+    share_total_bdt: "470000.00",
     amount_bdt: "470000.00",
+    total_paid_snapshot_bdt: "470000.00",
+    total_due_snapshot_bdt: "0.00",
     method: "cheque",
     reference_no: "IBBL-CHQ-40291",
     paid_at: "2026-12-19 12:40:00",
@@ -217,7 +242,8 @@ export async function handleMockRequest<T>(path: string, options: RequestInit = 
         !search ||
         c.full_name.toLowerCase().includes(search) ||
         c.phone.toLowerCase().includes(search) ||
-        c.client_code.toLowerCase().includes(search);
+        c.client_code.toLowerCase().includes(search) ||
+        (c.nid_number || "").includes(search);
       const matchStage = !stage || c.pipeline_stage === stage;
       return matchSearch && matchStage;
     });
@@ -227,39 +253,137 @@ export async function handleMockRequest<T>(path: string, options: RequestInit = 
     const body = JSON.parse(String(options.body || "{}"));
     const id = demoClients.length + 101;
     const code = `BZG-2612-${String(id).padStart(4, "0")}`;
+    const proj = demoProjects.find((p) => p.id === Number(body.primary_project_id)) || demoProjects[0];
     demoClients.unshift({
       id,
       client_code: code,
       full_name: body.full_name,
       phone: body.phone,
-      email: null,
+      email: body.email || null,
+      address: body.address || null,
+      nid_number: body.nid_number || null,
+      referred_by: body.referred_by || null,
       area: body.area || "Dhaka",
       lead_source: "website",
-      pipeline_stage: "new",
+      pipeline_stage: body.pipeline_stage || "booked",
+      primary_project_id: proj?.id ?? null,
       next_follow_up_at: null,
       created_at: new Date().toISOString().slice(0, 19).replace("T", " "),
-      project_name: "Al Qamar Palace",
+      project_name: proj?.name ?? null,
       assigned_name: demoUser.full_name,
     });
     return { id, client_code: code } as T;
   }
-  if (path === "/projects") {
-    return { items: [demoProject] } as T;
+  if (path === "/projects" && method === "GET") {
+    return { items: demoProjects } as T;
+  }
+  if (path === "/projects" && method === "POST") {
+    const body = JSON.parse(String(options.body || "{}"));
+    const id = demoProjects.length + 1;
+    const qty = Math.max(1, Number(body.total_shares || 30));
+    const price = Number(body.share_price_bdt || 470000);
+    const prefix = String(body.name || "BZP").replace(/[^a-zA-Z0-9]/g, "").slice(0, 3).toUpperCase() || "BZP";
+    const newProj: ProjectSummary = {
+      id,
+      slug: `project-${id}`,
+      name: body.name,
+      location: body.location,
+      landmark: null,
+      description: body.description || null,
+      plot_area: body.plot_area || "TBD",
+      facing: null,
+      building_plan: null,
+      unit_size_sqft: null,
+      road_access: null,
+      product_label: body.product_label || "Land Shares",
+      total_shares: qty,
+      share_price_bdt: price.toFixed(2),
+      lifecycle_stage: "land_share_open",
+      available_count: qty,
+      booked_count: 0,
+      sold_count: 0,
+    };
+    demoProjects.push(newProj);
+    demoUnitsByProject[id] = Array.from({ length: qty }, (_, idx) => ({
+      id: id * 1000 + idx + 1,
+      project_id: id,
+      unit_code: `${prefix}-${String(idx + 1).padStart(2, "0")}`,
+      unit_type: String(body.product_label || "").toLowerCase().includes("flat") ? "flat" : "land_share",
+      floor_no: null,
+      size_sqft: null,
+      price_bdt: price.toFixed(2),
+      status: "available",
+      client_id: null,
+      client_name: null,
+      client_code: null,
+      saf_kabla_no: null,
+    }));
+    return { id, slug: newProj.slug } as T;
   }
   if (path.startsWith("/projects/") && path.endsWith("/matrix")) {
-    return { project: demoProject, units: demoUnits, legal_checklist: demoLegal, milestones: [] } as T;
+    const pid = Number(path.split("/")[2]);
+    const project = demoProjects.find((p) => p.id === pid) || demoProjects[0];
+    return {
+      project,
+      units: demoUnitsByProject[pid] || [],
+      legal_checklist: demoLegal,
+      milestones: [],
+    } as T;
   }
   if (path.startsWith("/units/") && path.endsWith("/book") && method === "POST") {
     const unitId = Number(path.split("/")[2]);
     const body = JSON.parse(String(options.body || "{}"));
-    const unit = demoUnits.find((u) => u.id === unitId);
-    if (unit) {
-      unit.status = body.status || "booked";
+    for (const units of Object.values(demoUnitsByProject)) {
+      const unit = units.find((u) => u.id === unitId);
+      if (unit) {
+        unit.status = body.status || "booked";
+      }
     }
     return { ok: true, unit_id: unitId, status: body.status } as T;
   }
-  if (path.startsWith("/payments")) {
+  if (path.startsWith("/payments") && method === "GET") {
     return { items: demoPayments, next_cursor: null, has_more: false } as T;
+  }
+  if (path === "/payments" && method === "POST") {
+    const body = JSON.parse(String(options.body || "{}"));
+    const client = demoClients.find((c) => c.id === Number(body.client_id)) || demoClients[0];
+    const shareCount = Math.max(1, Number(body.share_count || 1));
+    const shareTotal = Number(body.share_total_bdt || 470000 * shareCount);
+    const paidAmount = Number(body.amount_bdt || 0);
+    const prevPaid = demoPayments
+      .filter((p) => p.client_id === client.id)
+      .reduce((acc, p) => acc + Number(p.amount_bdt), 0);
+    const totalPaid = prevPaid + paidAmount;
+    const totalDue = Math.max(0, shareTotal - totalPaid);
+    const receiptNo = `BZ-${new Date().toISOString().slice(0, 10).replaceAll("-", "")}-${String(demoPayments.length + 101)}`;
+    demoPayments.unshift({
+      id: demoPayments.length + 1,
+      receipt_no: receiptNo,
+      client_id: client.id,
+      client_name: client.full_name,
+      client_code: client.client_code,
+      client_phone: client.phone,
+      client_address: client.address,
+      client_nid: client.nid_number,
+      referred_by: client.referred_by,
+      project_name: body.project_name || client.project_name || "Al Qamar Palace",
+      unit_id: Number(body.unit_id || 27),
+      unit_code: body.unit_code || "AQP-S27",
+      share_count: shareCount,
+      share_total_bdt: shareTotal.toFixed(2),
+      amount_bdt: paidAmount.toFixed(2),
+      total_paid_snapshot_bdt: totalPaid.toFixed(2),
+      total_due_snapshot_bdt: totalDue.toFixed(2),
+      method: body.method || "bank_transfer",
+      reference_no: body.reference_no || null,
+      paid_at: new Date().toISOString().slice(0, 19).replace("T", " "),
+    });
+    return {
+      id: demoPayments.length,
+      receipt_no: receiptNo,
+      total_paid_snapshot_bdt: totalPaid,
+      total_due_snapshot_bdt: totalDue,
+    } as T;
   }
   if (path === "/audit-logs") {
     return { items: demoAuditLogs } as T;

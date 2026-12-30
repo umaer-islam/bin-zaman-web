@@ -72,6 +72,9 @@ if ($method === 'GET' && preg_match('#^/documents/(\d+)/download$#', $path, $m))
 if ($method === 'GET' && $path === '/projects') {
     ProjectsController::index($pdo, $session);
 }
+if ($method === 'POST' && $path === '/projects') {
+    ProjectsController::store($pdo, $session);
+}
 if ($method === 'GET' && preg_match('#^/projects/(\d+)/matrix$#', $path, $m)) {
     ProjectsController::matrix($pdo, $session, (int) $m[1]);
 }

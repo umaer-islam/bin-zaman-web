@@ -41,9 +41,9 @@ export function CommandPalette({
 
   const actions = [
     { id: "overview", label: "Go to Executive Analytics", icon: BarChart3, run: () => onNavigate("overview") },
-    { id: "clients", label: "Go to Clients & CRM Database", icon: Users, run: () => onNavigate("clients") },
-    { id: "projects", label: "Go to Projects & Share Matrix", icon: Building2, run: () => onNavigate("projects") },
-    { id: "payments", label: "Go to Payments & Receipts", icon: CreditCard, run: () => onNavigate("payments") },
+    { id: "projects", label: "Go to Projects & Inventory", icon: Building2, run: () => onNavigate("projects") },
+    { id: "clients", label: "Go to Clients & Orders", icon: Users, run: () => onNavigate("clients") },
+    { id: "payments", label: "Go to Accounts & Sell Memos", icon: CreditCard, run: () => onNavigate("payments") },
     { id: "audit", label: "Go to Security Audit Logs", icon: ShieldAlert, run: () => onNavigate("audit") },
     { id: "exp-clients", label: "Export Clients CSV", icon: Download, run: () => window.open(getExportUrl("clients"), "_blank") },
     { id: "exp-payments", label: "Export Payments CSV", icon: Download, run: () => window.open(getExportUrl("payments"), "_blank") },

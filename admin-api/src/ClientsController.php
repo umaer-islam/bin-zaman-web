@@ -48,8 +48,9 @@ final class ClientsController
         }
 
         $sql = sprintf(
-            'SELECT c.id, c.client_code, c.full_name, c.phone, c.email, c.area, c.lead_source,
-                    c.pipeline_stage, c.next_follow_up_at, c.created_at,
+            'SELECT c.id, c.client_code, c.full_name, c.phone, c.email, c.address, c.nid_number,
+                    c.referred_by, c.area, c.lead_source, c.pipeline_stage, c.primary_project_id,
+                    c.next_follow_up_at, c.created_at,
                     p.name AS project_name, u.full_name AS assigned_name
              FROM clients c
              LEFT JOIN projects p ON p.id = c.primary_project_id
@@ -103,9 +104,9 @@ final class ClientsController
 
         $code = 'BZG-' . date('ym') . '-' . strtoupper(bin2hex(random_bytes(3)));
         $stmt = $pdo->prepare(
-            'INSERT INTO clients (client_code, full_name, phone, alt_phone, email, nid_number, nominee_name,
+            'INSERT INTO clients (client_code, full_name, phone, alt_phone, email, nid_number, referred_by, nominee_name,
               nominee_relation, address, area, lead_source, pipeline_stage, primary_project_id, assigned_to, notes)
-             VALUES (:code, :name, :phone, :alt, :email, :nid, :nom_name, :nom_rel, :addr, :area, :src, :stage, :pid, :uid, :notes)'
+             VALUES (:code, :name, :phone, :alt, :email, :nid, :ref_by, :nom_name, :nom_rel, :addr, :area, :src, :stage, :pid, :uid, :notes)'
         );
         $stmt->execute([
             ':code' => $code,
@@ -114,6 +115,7 @@ final class ClientsController
             ':alt' => $data['alt_phone'] ?? null,
             ':email' => $data['email'] ?? null,
             ':nid' => $data['nid_number'] ?? null,
+            ':ref_by' => $data['referred_by'] ?? null,
             ':nom_name' => $data['nominee_name'] ?? null,
             ':nom_rel' => $data['nominee_relation'] ?? null,
             ':addr' => $data['address'] ?? null,

@@ -18,22 +18,24 @@ ON DUPLICATE KEY UPDATE `full_name` = VALUES(`full_name`);
 
 -- Flagship Project: Al Qamar Palace
 INSERT INTO `projects` (
-  `slug`, `name`, `location`, `landmark`, `plot_area`, `facing`,
-  `building_plan`, `unit_size_sqft`, `road_access`, `total_shares`, `share_price_bdt`, `lifecycle_stage`
+  `slug`, `name`, `location`, `landmark`, `description`, `plot_area`, `facing`,
+  `building_plan`, `unit_size_sqft`, `road_access`, `product_label`, `total_shares`, `share_price_bdt`, `lifecycle_stage`
 ) VALUES (
   'al-qamar-palace',
   'Al Qamar Palace',
   'Zam Zam City, Dhaka',
   'Only 3km away from Bosila Bridge',
+  '5.5 Katha North/South-facing residential plot in Zam Zam City, Dhaka with planned 10-storey building (3 flats/floor, 1,200 sq ft each), 25 ft & 30 ft roads, and electricity.',
   '5.5 Katha',
   'North / South Facing',
   '10-Storey · 3 Flats/Floor',
   1200,
   '25 ft & 30 ft Roads',
+  'Land Shares',
   30,
   470000.00,
   'land_share_open'
-) ON DUPLICATE KEY UPDATE `name` = VALUES(`name`);
+) ON DUPLICATE KEY UPDATE `name` = VALUES(`name`), `description` = VALUES(`description`), `product_label` = VALUES(`product_label`);
 
 -- Seed 30 Land Shares for Al Qamar Palace (26 sold, 4 available)
 INSERT IGNORE INTO `project_units` (`project_id`, `unit_code`, `unit_type`, `price_bdt`, `status`)

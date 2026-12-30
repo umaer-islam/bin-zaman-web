@@ -20,6 +20,74 @@ final class ProjectsController
         Response::json(['items' => $rows]);
     }
 
+    public static function store(PDO $pdo, array $session): void
+    {
+        Auth::requirePermission($session, 'units.book');
+        $data = Response::body();
+
+        $name = trim((string) ($data['name'] ?? ''));
+        $location = trim((string) ($data['location'] ?? ''));
+        $description = trim((string) ($data['description'] ?? ''));
+        $productLabel = trim((string) ($data['product_label'] ?? 'Land Shares')) ?: 'Land Shares';
+        $quantity = max(1, min(500, (int) ($data['total_shares'] ?? 1)));
+        $unitPrice = (float) ($data['share_price_bdt'] ?? 0);
+
+        if ($name === '' || $location === '' || $unitPrice <= 0) {
+            Response::error('name, location, and positive share_price_bdt are required.', 422);
+        }
+
+        $slug = strtolower(trim(preg_replace('/[^a-zA-Z0-9]+/', '-', $name) ?? '', '-'))
+            . '-' . substr(bin2hex(random_bytes(2)), 0, 4);
+        $prefix = strtoupper(substr(preg_replace('/[^a-zA-Z0-9]/', '', $name) ?? 'BZP', 0, 3));
+        $unitType = stripos($productLabel, 'flat') !== false ? 'flat' : 'land_share';
+
+        $pdo->beginTransaction();
+        try {
+            $stmt = $pdo->prepare(
+                'INSERT INTO projects (slug, name, location, description, plot_area, product_label, total_shares, share_price_bdt, lifecycle_stage)
+                 VALUES (:slug, :name, :loc, :desc, :area, :plabel, :qty, :price, :stage)'
+            );
+            $stmt->execute([
+                ':slug' => $slug,
+                ':name' => $name,
+                ':loc' => $location,
+                ':desc' => $description !== '' ? $description : null,
+                ':area' => trim((string) ($data['plot_area'] ?? 'TBD')) ?: 'TBD',
+                ':plabel' => $productLabel,
+                ':qty' => $quantity,
+                ':price' => $unitPrice,
+                ':stage' => $data['lifecycle_stage'] ?? 'land_share_open',
+            ]);
+
+            $projectId = (int) $pdo->lastInsertId();
+            $unitStmt = $pdo->prepare(
+                'INSERT INTO project_units (project_id, unit_code, unit_type, price_bdt, status)
+                 VALUES (:pid, :code, :utype, :price, "available")'
+            );
+            for ($i = 1; $i <= $quantity; $i++) {
+                $unitStmt->execute([
+                    ':pid' => $projectId,
+                    ':code' => sprintf('%s-%02d', $prefix, $i),
+                    ':utype' => $unitType,
+                    ':price' => $unitPrice,
+                ]);
+            }
+
+            AuditLog::record($pdo, (int) $session['id'], 'project_created', 'project', $projectId, null, [
+                'name' => $name,
+                'quantity' => $quantity,
+                'share_price_bdt' => $unitPrice,
+            ]);
+            $pdo->commit();
+            Response::json(['id' => $projectId, 'slug' => $slug], 201);
+        } catch (Throwable $e) {
+            if ($pdo->inTransaction()) {
+                $pdo->rollBack();
+            }
+            Response::error('Failed to create project: ' . $e->getMessage(), 500);
+        }
+    }
+
     public static function matrix(PDO $pdo, array $session, int $projectId): void
     {
         $projStmt = $pdo->prepare('SELECT * FROM projects WHERE id = :id LIMIT 1');

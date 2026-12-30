@@ -8,7 +8,8 @@ import {
 } from "@tanstack/react-table";
 import { Plus, Search, Users, X } from "lucide-react";
 import { apiRequest } from "@/lib/api";
-import { ClientRow } from "@/types";
+import { formatBdt } from "@/lib/utils";
+import { ClientRow, ProjectSummary } from "@/types";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -26,16 +27,30 @@ const STAGES = [
 
 export function ClientsView() {
   const [items, setItems] = useState<ClientRow[]>([]);
+  const [projects, setProjects] = useState<ProjectSummary[]>([]);
   const [nextCursor, setNextCursor] = useState<number | null>(null);
   const [hasMore, setHasMore] = useState(false);
   const [search, setSearch] = useState("");
   const [stage, setStage] = useState("");
   const [loading, setLoading] = useState(false);
+
+  // Order-style Customer Record Form
   const [showCreate, setShowCreate] = useState(false);
+  const [projectId, setProjectId] = useState("");
   const [fullName, setFullName] = useState("");
   const [phone, setPhone] = useState("");
+  const [address, setAddress] = useState("");
+  const [nidNumber, setNidNumber] = useState("");
+  const [referredBy, setReferredBy] = useState("");
   const [area, setArea] = useState("");
   const [formMsg, setFormMsg] = useState("");
+
+  useEffect(() => {
+    apiRequest<{ items: ProjectSummary[] }>("/projects").then((res) => {
+      setProjects(res.items);
+      if (res.items.length > 0) setProjectId(String(res.items[0].id));
+    });
+  }, []);
 
   const fetchClients = useCallback(
     async (cursorParam?: number | null, append = false) => {
@@ -75,10 +90,22 @@ export function ClientsView() {
     try {
       await apiRequest("/clients", {
         method: "POST",
-        body: JSON.stringify({ full_name: fullName, phone, area }),
+        body: JSON.stringify({
+          full_name: fullName,
+          phone,
+          address,
+          nid_number: nidNumber,
+          referred_by: referredBy,
+          area,
+          primary_project_id: projectId ? Number(projectId) : null,
+          pipeline_stage: "booked",
+        }),
       });
       setFullName("");
       setPhone("");
+      setAddress("");
+      setNidNumber("");
+      setReferredBy("");
       setArea("");
       setShowCreate(false);
       fetchClients(null, false);
@@ -102,16 +129,44 @@ export function ClientsView() {
         accessorKey: "full_name",
         header: "Client",
         cell: ({ row }) => (
-          <div className="flex items-center gap-2.5">
-            <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-100 text-[11px] font-semibold text-slate-700">
-              {row.original.full_name.slice(0, 2).toUpperCase()}
+          <div>
+            <div className="font-medium text-slate-900">{row.original.full_name}</div>
+            <div className="text-[11px] text-slate-500">
+              {row.original.address || row.original.area || "—"}
             </div>
-            <span className="font-medium text-slate-900">{row.original.full_name}</span>
           </div>
         ),
       },
-      { accessorKey: "phone", header: "Phone" },
-      { accessorKey: "area", header: "Area" },
+      {
+        accessorKey: "phone",
+        header: "Phone & NID",
+        cell: ({ row }) => (
+          <div>
+            <div className="text-xs font-medium text-slate-800">{row.original.phone}</div>
+            <div className="font-mono text-[11px] text-slate-500">
+              NID: {row.original.nid_number || "—"}
+            </div>
+          </div>
+        ),
+      },
+      {
+        accessorKey: "project_name",
+        header: "Project",
+        cell: ({ row }) => (
+          <span className="text-xs font-medium text-slate-800">
+            {row.original.project_name || "Unassigned"}
+          </span>
+        ),
+      },
+      {
+        accessorKey: "referred_by",
+        header: "Referred By (Record)",
+        cell: ({ row }) => (
+          <span className="text-xs text-slate-600">
+            {row.original.referred_by || "Direct"}
+          </span>
+        ),
+      },
       {
         accessorKey: "pipeline_stage",
         header: "Stage",
@@ -119,13 +174,6 @@ export function ClientsView() {
           <Badge variant="secondary" className="capitalize">
             {row.original.pipeline_stage.replace("_", " ")}
           </Badge>
-        ),
-      },
-      {
-        accessorKey: "lead_source",
-        header: "Source",
-        cell: ({ row }) => (
-          <span className="capitalize text-slate-600">{row.original.lead_source}</span>
         ),
       },
     ],
@@ -144,10 +192,10 @@ export function ClientsView() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-2xl font-semibold tracking-tight text-slate-900">
-            Client Database &amp; CRM
+            Client Database &amp; Project Orders
           </h1>
           <p className="text-xs text-slate-500">
-            Indexed MySQL search &amp; keyset pagination engineered for 100,000+ client records
+            Add customer records per project (with NID, Address, and internal Referred By tracking)
           </p>
         </div>
         <Button
@@ -156,7 +204,7 @@ export function ClientsView() {
           onClick={() => setShowCreate((v) => !v)}
         >
           {showCreate ? <X className="h-4 w-4" /> : <Plus className="h-4 w-4" />}
-          {showCreate ? "Close Form" : "Add Client / Lead"}
+          {showCreate ? "Close Form" : "Add Customer Record"}
         </Button>
       </div>
 
@@ -170,30 +218,75 @@ export function ClientsView() {
           >
             <Card className="rounded-2xl border-slate-200">
               <CardHeader>
-                <CardTitle>Create New Client / Lead</CardTitle>
+                <CardTitle>New Customer Order Record (Project-Linked)</CardTitle>
               </CardHeader>
               <CardContent>
-                <form onSubmit={handleCreateClient} className="grid gap-3 sm:grid-cols-4">
-                  <Input
-                    required
-                    placeholder="Full Name"
-                    value={fullName}
-                    onChange={(e) => setFullName(e.target.value)}
-                  />
-                  <Input
-                    required
-                    placeholder="+880 1XXX-XXXXXX"
-                    value={phone}
-                    onChange={(e) => setPhone(e.target.value)}
-                  />
-                  <Input
-                    placeholder="Area (e.g. Mohammadpur)"
-                    value={area}
-                    onChange={(e) => setArea(e.target.value)}
-                  />
-                  <Button type="submit" className="bg-slate-900 hover:bg-slate-800">
-                    Save Client
-                  </Button>
+                <form onSubmit={handleCreateClient} className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                  <div className="space-y-1">
+                    <label className="text-xs font-medium text-slate-600">Select Project</label>
+                    <select
+                      className="h-9 w-full rounded-lg border border-slate-200 bg-white px-3 text-sm"
+                      value={projectId}
+                      onChange={(e) => setProjectId(e.target.value)}
+                    >
+                      {projects.map((p) => (
+                        <option key={p.id} value={p.id}>
+                          {p.name} ({formatBdt(Number(p.share_price_bdt))}/share)
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                  <div className="space-y-1">
+                    <label className="text-xs font-medium text-slate-600">Client Name</label>
+                    <Input
+                      required
+                      placeholder="Full Name"
+                      value={fullName}
+                      onChange={(e) => setFullName(e.target.value)}
+                    />
+                  </div>
+                  <div className="space-y-1">
+                    <label className="text-xs font-medium text-slate-600">Phone</label>
+                    <Input
+                      required
+                      placeholder="+880 1XXX-XXXXXX"
+                      value={phone}
+                      onChange={(e) => setPhone(e.target.value)}
+                    />
+                  </div>
+                  <div className="space-y-1">
+                    <label className="text-xs font-medium text-slate-600">NID / National Reg No</label>
+                    <Input
+                      required
+                      placeholder="NID / Smart Card No"
+                      value={nidNumber}
+                      onChange={(e) => setNidNumber(e.target.value)}
+                    />
+                  </div>
+                  <div className="space-y-1">
+                    <label className="text-xs font-medium text-slate-600">Address</label>
+                    <Input
+                      required
+                      placeholder="Full Present / Permanent Address"
+                      value={address}
+                      onChange={(e) => setAddress(e.target.value)}
+                    />
+                  </div>
+                  <div className="space-y-1">
+                    <label className="text-xs font-medium text-slate-600">
+                      Referred By <span className="text-slate-400">(Internal Record Only)</span>
+                    </label>
+                    <Input
+                      placeholder="Agent / Referrer Name"
+                      value={referredBy}
+                      onChange={(e) => setReferredBy(e.target.value)}
+                    />
+                  </div>
+                  <div className="flex items-end sm:col-span-2 lg:col-span-3">
+                    <Button type="submit" className="bg-slate-900 hover:bg-slate-800">
+                      Save Customer Record
+                    </Button>
+                  </div>
                 </form>
                 {formMsg && <p className="mt-2 text-xs text-red-600">{formMsg}</p>}
               </CardContent>
@@ -259,9 +352,6 @@ export function ClientsView() {
                     <div className="text-sm font-medium text-slate-700">
                       No matching clients found
                     </div>
-                    <p className="mt-1 text-xs text-slate-500">
-                      Try clearing your search or switching the pipeline stage filter.
-                    </p>
                   </td>
                 </tr>
               ) : (

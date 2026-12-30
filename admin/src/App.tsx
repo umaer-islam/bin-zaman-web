@@ -23,14 +23,14 @@ import { LoginView } from "@/components/LoginView";
 import { OverviewView } from "@/components/OverviewView";
 import { ClientsView } from "@/components/ClientsView";
 import { ProjectsView } from "@/components/ProjectsView";
-import { PaymentsView } from "@/components/PaymentsView";
+import { AccountsView } from "@/components/AccountsView";
 import { AuditView } from "@/components/AuditView";
 
 const NAV_ITEMS: { id: AdminTabId; label: string; icon: typeof BarChart3 }[] = [
   { id: "overview", label: "Analytics", icon: BarChart3 },
-  { id: "clients", label: "Clients & CRM", icon: Users },
-  { id: "projects", label: "Projects & Shares", icon: Building2 },
-  { id: "payments", label: "Payments", icon: CreditCard },
+  { id: "projects", label: "Projects", icon: Building2 },
+  { id: "clients", label: "Clients", icon: Users },
+  { id: "payments", label: "Accounts", icon: CreditCard },
   { id: "audit", label: "Audit Logs", icon: ShieldAlert },
 ];
 
@@ -240,7 +240,7 @@ export function App() {
                   {tab === "overview" && <OverviewView />}
                   {tab === "clients" && <ClientsView />}
                   {tab === "projects" && <ProjectsView />}
-                  {tab === "payments" && <PaymentsView />}
+                  {tab === "payments" && <AccountsView />}
                   {tab === "audit" && <AuditView />}
                 </motion.div>
               </AnimatePresence>
